@@ -21,15 +21,20 @@ class _Button extends StatefulWidget {
   State<_Button> createState() => _ButtonState();
 }
 
-class _ButtonState extends State<_Button> {
+class _ButtonState extends State<_Button> with AutomaticKeepAliveClientMixin {
   // Aynı metinli iki düğme karışmasın diye her düğmenin kendi kimliği var.
   final _owner = Object();
   late final AppLifecycleListener _lifecycle;
+
+  /// Uzun derste metni izlemek için kaydırınca okuma kesilmesin.
+  @override
+  bool get wantKeepAlive => identical(Speech.speaking.value, _owner);
 
   @override
   void initState() {
     super.initState();
     _lifecycle = AppLifecycleListener(onHide: () => Speech.stop(_owner));
+    Speech.speaking.addListener(updateKeepAlive);
   }
 
   @override
@@ -46,6 +51,7 @@ class _ButtonState extends State<_Button> {
 
   @override
   void dispose() {
+    Speech.speaking.removeListener(updateKeepAlive);
     _lifecycle.dispose();
     _stopLater();
     super.dispose();
@@ -74,7 +80,9 @@ class _ButtonState extends State<_Button> {
   }
 
   @override
-  Widget build(BuildContext context) => ValueListenableBuilder(
+  Widget build(BuildContext context) {
+    super.build(context);
+    return ValueListenableBuilder(
         valueListenable: Speech.speaking,
         builder: (_, who, _) {
           final on = identical(who, _owner);
@@ -86,4 +94,5 @@ class _ButtonState extends State<_Button> {
           );
         },
       );
+  }
 }

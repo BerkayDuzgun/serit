@@ -48,7 +48,10 @@ class InlineAd extends StatelessWidget {
   const InlineAd({super.key});
 
   @override
-  Widget build(BuildContext context) => _whenAllowed(() => impl.banner(large: true));
+  Widget build(BuildContext context) => LayoutBuilder(
+      // Kutu 300 piksel genişliğindedir; dar ekranda kırpılmış reklam gösterilmez.
+      builder: (_, box) =>
+          box.maxWidth < 300 ? const SizedBox.shrink() : _whenAllowed(() => impl.banner(large: true)));
 }
 
 Widget _whenAllowed(Widget Function() ad) {

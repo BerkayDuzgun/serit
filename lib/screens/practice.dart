@@ -221,7 +221,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
                 ),
               ] else
                 FilledButton(onPressed: () => _close(context), child: const Text('Bitir')),
-              const SizedBox(height: 16),
+              const SizedBox(height: 36),
               const InlineAd(),
             ],
           ),

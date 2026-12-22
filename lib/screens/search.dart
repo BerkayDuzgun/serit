@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../core/ads.dart';
 import '../core/fold.dart';
 import '../core/store.dart';
 import '../data/lessons.dart';
@@ -151,10 +150,7 @@ class _SearchState extends State<_Search> {
         slivers: [
           for (final MapEntry(key: kind, value: found) in results.entries)
             if (found.isNotEmpty) ..._section(context, kind, found),
-          const SliverToBoxAdapter(
-            key: ValueKey('reklam'),
-            child: Padding(padding: EdgeInsets.fromLTRB(16, 20, 16, 16), child: InlineAd()),
-          ),
+          const SliverToBoxAdapter(child: SizedBox(height: 24)),
         ],
       );
 
@@ -327,7 +323,7 @@ class SolvedQuestionScreen extends StatelessWidget {
           child: PageWidth(
             child: SingleChildScrollView(
               padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
-              child: QuestionCard(q: q, seed: 0, selected: 0, reveal: true),
+              child: QuestionCard(q: q, seed: 0, selected: 0, reveal: true, solved: true),
             ),
           ),
         ),

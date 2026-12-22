@@ -116,7 +116,8 @@ class _Today extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final b = best, a = active;
-    void start() => startExam(context, ExamKind.gunun, dayCode(today));
+    // Ekran açıkken gece yarısı geçtiyse yeni günün sınavı başlar; yarım kalan kendi gününde sürer.
+    void start() => startExam(context, ExamKind.gunun, dayCode(a != null ? today : AppStore.I.now()));
     return Panel(
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Text(trDate(today), style: context.t.titleLarge),

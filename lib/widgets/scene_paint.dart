@@ -1006,7 +1006,8 @@ void drawFilm(Canvas c, Film film, List<Track> tracks, double t, bool moving) {
         Look(
           left: left,
           right: right,
-          brake: tracks[i].braking(t),
+          // Soru anında yanan fren lambası doğru cevabı ele verirdi.
+          brake: t > .01 && tracks[i].braking(t),
           flash: m.siren ? flash : -1,
           stopLamp: lastValue(m.lamp, t) > .5,
           walk: p.v < 1 ? 0 : (p.x + p.y) * .3,

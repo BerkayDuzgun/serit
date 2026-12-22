@@ -20,6 +20,7 @@ class QuestionCard extends StatelessWidget {
     required this.reveal,
     this.onSelect,
     this.instantFeedback = false,
+    this.solved = false,
   });
 
   final Question q;
@@ -30,6 +31,9 @@ class QuestionCard extends StatelessWidget {
 
   /// Alıştırmada titreşim cevabın doğruluğunu belli eder. Sınavda kapalı kalır.
   final bool instantFeedback;
+
+  /// Kullanıcının cevabı değil, çözümü gösterilen soru (arama sonucu).
+  final bool solved;
 
   void _tap(int original) {
     if (!instantFeedback) {
@@ -91,7 +95,7 @@ class QuestionCard extends StatelessWidget {
         ),
       if (reveal) ...[
         const SizedBox(height: 4),
-        Semantics(liveRegion: true, child: _Explanation(q: q, selected: selected, letter: correctLetter)),
+        Semantics(liveRegion: true, child: _Explanation(q: q, selected: selected, solved: solved, letter: correctLetter)),
       ],
     ]);
   }
@@ -105,16 +109,17 @@ class QuestionCard extends StatelessWidget {
 }
 
 class _Explanation extends StatelessWidget {
-  const _Explanation({required this.q, required this.selected, required this.letter});
+  const _Explanation({required this.q, required this.selected, required this.solved, required this.letter});
   final Question q;
   final int? selected;
+  final bool solved;
   final String letter;
 
   @override
   Widget build(BuildContext context) {
     final right = selected == 0;
     final color = right ? context.good : context.bad;
-    final title = selected == null ? 'Boş bırakıldı' : (right ? 'Doğru' : 'Yanlış');
+    final title = solved ? 'Doğru cevap $letter' : selected == null ? 'Boş bırakıldı' : (right ? 'Doğru' : 'Yanlış');
     return Panel(
       color: Color.alphaBlend(color.withValues(alpha: .08), context.c.surfaceContainerLowest),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

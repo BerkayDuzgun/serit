@@ -2,7 +2,6 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
-import '../core/ads.dart';
 import '../core/readiness.dart';
 import '../core/store.dart';
 import '../data/achievements.dart';
@@ -100,8 +99,6 @@ class ProgressTab extends StatelessWidget {
                 ]),
               ),
             ],
-            const SizedBox(height: 16),
-            const InlineAd(),
           ]),
         );
       },

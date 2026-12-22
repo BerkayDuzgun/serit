@@ -42,8 +42,14 @@ Future<bool> prepare(double rate) async {
 Future<bool> say(String text) async {
   final done = _done = Completer<bool>();
   _started = false;
-  await _engine.speak(text, focus: true);
-  return done.future;
+  // Motor okumayı sessizce reddederse düğme "Durdur"da takılı kalmasın.
+  final stuck = Timer(const Duration(seconds: 10), () {
+    if (!_started && identical(_done, done)) _finish(false);
+  });
+  unawaited(_engine.speak(text, focus: true).catchError((Object _) => _finish(false)));
+  final ok = await done.future;
+  stuck.cancel();
+  return ok;
 }
 
 Future<void> stop() async {

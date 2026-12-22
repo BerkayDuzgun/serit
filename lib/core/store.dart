@@ -170,6 +170,9 @@ class ExamClock {
 String dayKey(DateTime d) =>
     '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
 
+/// Direksiyon sınavı kontrol listesinin kayıt anahtarı.
+const drivingListKey = 'direksiyon_listesi';
+
 class AppStore extends ChangeNotifier {
   AppStore(this._prefs, this.bank, {DateTime Function()? clock}) : now = clock ?? DateTime.now {
     _read();
@@ -190,6 +193,9 @@ class AppStore extends ChangeNotifier {
 
   /// Konu testi kimliği -> en iyi doğru sayısı (10 üzerinden).
   Map<String, int> testBest = {};
+
+  /// Kazanılan rozetlerin adları.
+  Set<String> badges = {};
   ActiveExam? activeExam;
   DateTime? examDate;
   int dailyGoal = 30;
@@ -227,6 +233,7 @@ class AppStore extends ChangeNotifier {
         read(() => knownSigns = Set<String>.from(j['known']));
         // Konu testlerinden önceki kayıtlarda bu alan yoktur.
         read(() => testBest = Map<String, int>.from(j['tests'] ?? const {}));
+        read(() => badges = Set<String>.from(j['badges'] ?? const []));
         read(() => examDate = date('examDate'));
         read(() => dailyGoal = j['goal']);
         read(() => themeMode = ThemeMode.values[j['theme']]);
@@ -275,6 +282,7 @@ class AppStore extends ChangeNotifier {
           'read': readLessons.toList(),
           'known': knownSigns.toList(),
           'tests': testBest,
+          'badges': badges.toList(),
           'examDate': examDate?.millisecondsSinceEpoch,
           'goal': dailyGoal,
           'theme': themeMode.index,
@@ -348,6 +356,16 @@ class AppStore extends ChangeNotifier {
   }
 
   // --- İlerleme ---
+
+  String? _shownDay;
+
+  /// Uygulama arka plandayken gün değiştiyse günlük bilgileri yeniler.
+  void refreshDay() {
+    final k = dayKey(now());
+    final old = _shownDay;
+    _shownDay = k;
+    if (old != null && old != k) notifyListeners();
+  }
 
   TopicProgress progress(Topic t) {
     var seen = 0, known = 0, total = 0;
@@ -509,6 +527,8 @@ class AppStore extends ChangeNotifier {
     readLessons = {};
     knownSigns = {};
     testBest = {};
+    badges = {};
+    await _prefs.remove(drivingListKey);
     await saveActiveExam(null);
     await _prefs.remove('state_bozuk');
     _changed();

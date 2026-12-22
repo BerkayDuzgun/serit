@@ -174,7 +174,9 @@ String _describe(RoadScene s, bool answered) {
   if (s.rails) b.write(' Doğu batı yolunda tramvay hattı var.');
   if (s.median) b.write(' Doğu batı yolu bölünmüş yoldur.');
   if (s.crosswalk) b.write(' Güney kolundaki yaya geçidinden bir yaya geçiyor.');
-  for (final a in s.actors) {
+  // Çizimdeki araçlar geçiş sırasıyla kayıtlıdır; cevaptan önce sırayı söylememek için yöne göre okunur.
+  final actors = answered ? s.actors : ([...s.actors]..sort((a, b) => a.from.index.compareTo(b.from.index)));
+  for (final a in actors) {
     if (a.inside) {
       b.write(' ${a.name}: kavşağın içinde.');
     } else {

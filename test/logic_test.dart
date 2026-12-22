@@ -6,9 +6,11 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' show TimeOfDay;
 import 'package:serit/core/ad_policy.dart';
 import 'package:serit/core/backup.dart';
+import 'package:serit/core/haptics.dart';
 import 'package:serit/core/readiness.dart';
 import 'package:serit/core/reminder.dart';
 import 'package:serit/core/store.dart';
+import 'package:serit/data/achievements.dart';
 import 'package:serit/data/bank.dart';
 import 'package:serit/data/guide_text.dart';
 import 'package:serit/data/lessons.dart';
@@ -425,14 +427,41 @@ void main() {
       final q = bank.all.first;
       AppStore.I.answer(q.id, false);
       AppStore.I.toggleFavorite(q.id);
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setStringList(drivingListKey, ['kimlik']);
+      await Haptics.setEnabled(false);
       final text = await Backup.export();
       await fresh({});
+      await Haptics.setEnabled(true);
+      AppStore.I.recordTest('eski', 10, 10);
       expect(AppStore.I.favorites, isEmpty);
       final b = Backup.parse('İşte yedeğim: $text sağlıcakla');
       expect(b.questions, 1);
       await Backup.restore(b);
       expect(AppStore.I.favorites, contains(q.id));
       expect(AppStore.I.stats[q.id]!.seen, 1);
+      expect(AppStore.I.testBest, isEmpty);
+      expect(Haptics.enabled, isFalse);
+      expect((await SharedPreferences.getInstance()).getStringList(drivingListKey), ['kimlik']);
+      await Haptics.setEnabled(true);
+    });
+
+    test('kazanılan rozet geri alınmaz, veri silinince gider', () async {
+      await fresh({});
+      final s = AppStore.I;
+      final qs = bank.all.where((q) => q.scene != null).take(10).toList();
+      bool earned() => achievementStates(s).firstWhere((a) => a.badge.title == 'Yol ustası').earned;
+      expect(earned(), isFalse);
+      for (final q in qs) {
+        s.answer(q.id, true);
+      }
+      expect(earned(), isTrue);
+      s.answer(qs.first.id, false);
+      expect(earned(), isTrue);
+      await s.flush();
+      expect(AppStore(await SharedPreferences.getInstance(), bank).badges, contains('Yol ustası'));
+      await s.resetProgress();
+      expect(earned(), isFalse);
     });
 
     test('bozuk, yarım veya yabancı metin reddedilir', () async {

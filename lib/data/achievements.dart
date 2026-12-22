@@ -10,7 +10,7 @@ import 'models.dart';
 import 'signs.dart';
 import 'topic_tests.dart';
 
-/// Rozetlerin dayandığı sayılar. Tamamı [AppStore] kaydından hesaplanır, ayrı kayıt tutulmaz.
+/// Rozetlerin dayandığı sayılar. Tamamı [AppStore] kaydından hesaplanır.
 class AchievementData {
   AchievementData(AppStore s)
       : answered = s.stats.values.fold(0, (a, b) => a + b.seen),
@@ -79,16 +79,22 @@ class Achievement {
 
 /// Bir rozetin güncel durumu.
 class AchievementState {
-  const AchievementState(this.badge, this.current);
+  const AchievementState(this.badge, this.current, this.earned);
   final Achievement badge;
   final int current;
-  bool get earned => current >= badge.target;
+  final bool earned;
   double get ratio => (current / badge.target).clamp(0.0, 1.0);
 }
 
 List<AchievementState> achievementStates(AppStore s) {
   final d = AchievementData(s);
-  return [for (final a in achievements) AchievementState(a, a.value(d))];
+  // Kazanılan rozet geri alınmaz: sonradan yapılan bir yanlış sayıyı düşürse de kayıtta kalır.
+  // Bildirim gerekmez; bu liste her kayıt değişiminde yeniden hesaplanır ve ardından yazılır.
+  return [
+    for (final a in achievements)
+      if (a.value(d) case final v)
+        AchievementState(a, v, s.badges.contains(a.title) || (v >= a.target && s.badges.add(a.title))),
+  ];
 }
 
 const _yesil = Color(0xFF007F66), _kahve = Color(0xFFA85510), _mor = Color(0xFF8A3FA6);
@@ -130,7 +136,7 @@ final achievements = <Achievement>[
       (d) => d.lessons),
   Achievement('Tam puan', '10 konu testini hatasız bitir', Icons.checklist, GlyphShape.dikdortgen, Yol.mavi, 10,
       (d) => d.perfectTests),
-  Achievement('Kavşak ustası', '10 animasyonlu soruyu doğru cevapla', Icons.play_arrow, GlyphShape.baklava, Yol.sari,
+  Achievement('Yol ustası', '10 animasyonlu soruyu doğru cevapla', Icons.play_arrow, GlyphShape.baklava, Yol.sari,
       10, (d) => d.scenes),
   Achievement('Levha avcısı', 'Kartlarda 25 levhayı bil', Icons.priority_high, GlyphShape.ucgen, Yol.kirmizi, 25,
       (d) => d.signs),

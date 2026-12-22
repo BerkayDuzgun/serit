@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../core/store.dart';
 import '../data/guide_text.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -82,7 +83,7 @@ class _Checklist extends StatefulWidget {
 }
 
 class _ChecklistState extends State<_Checklist> {
-  static const _key = 'direksiyon_listesi';
+  static const _key = drivingListKey;
   Set<String> _done = {};
   bool _ready = false;
 

@@ -65,6 +65,7 @@ class _SeritAppState extends State<SeritApp> with WidgetsBindingObserver {
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused || state == AppLifecycleState.resumed) AppStore.I.refreshDay();
     if (state == AppLifecycleState.paused || state == AppLifecycleState.hidden) AppStore.I.flush();
     if (state == AppLifecycleState.paused) unawaited(Reminder.refresh(doneToday: _goalReached));
     if (state == AppLifecycleState.resumed) unawaited(Reminder.start(doneToday: _goalReached));

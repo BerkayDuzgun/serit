@@ -499,7 +499,7 @@ const yolSahneleri = <String, RoadScene>{
     stage: _darYol,
     cast: [
       Mover('Mavi', mavi, [P(-2, -165, 13), P(0, -86, 13), P(1, -34, 0), P(1.9, 36, 0), P(2.8, 100, 13), P(3.6, 155, 13)]),
-      Mover('Kamyon', turuncu, [P(-2, 150, -13), P(0, 84, -13), P(3.2, 84, -13), P(4.4, 34, 0), P(6.4, -90, -13)],
+      Mover('Kamyon', turuncu, [P(-2, 150, -13), P(0, 96, -13), P(1, 84, -13), P(3.2, 84, -13), P(4.4, 34, 0), P(6.4, -90, -13)],
           kind: Kind.truck),
     ],
   ),
@@ -510,7 +510,7 @@ const yolSahneleri = <String, RoadScene>{
     length: 6,
     stage: _darYol,
     cast: [
-      Mover('Otobüs', mavi, [P(-2, -145, 13), P(0, -84, 13), P(3.2, -84, 13), P(4.4, -34, 0), P(6.4, 90, 13)],
+      Mover('Otobüs', mavi, [P(-2, -145, 13), P(0, -96, 13), P(1, -84, 13), P(3.2, -84, 13), P(4.4, -34, 0), P(6.4, 90, 13)],
           kind: Kind.bus),
       Mover('Minibüs', sari, [P(-2, 165, -13), P(0, 86, -13), P(1, 34, 0), P(1.9, -36, 0), P(2.8, -104, -13), P(3.6, -160, -13)],
           kind: Kind.van),

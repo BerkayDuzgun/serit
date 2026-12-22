@@ -3,12 +3,14 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'haptics.dart';
+import 'speech.dart';
 import 'store.dart';
 
 /// Doğrulanmış, geri yüklenmeye hazır yedek.
 class BackupData {
-  BackupData._(this._state, this.date, this.questions, this.exams);
-  final Map<String, dynamic> _state;
+  BackupData._(this._state, this._extra, this.date, this.questions, this.exams);
+  final Map<String, dynamic> _state, _extra;
   final DateTime date;
   final int questions, exams;
 }
@@ -26,7 +28,17 @@ abstract class Backup {
     final prefs = await SharedPreferences.getInstance();
     final state = jsonDecode(prefs.getString('state')!) as Map<String, dynamic>;
     state.removeWhere((k, _) => _local.contains(k));
-    return jsonEncode({'serit': 1, 'tarih': DateTime.now().millisecondsSinceEpoch, 'veri': state});
+    await Future.wait([Haptics.load(), Speech.load()]);
+    return jsonEncode({
+      'serit': 1,
+      'tarih': DateTime.now().millisecondsSinceEpoch,
+      'veri': state,
+      'ek': {
+        'titresim': Haptics.enabled,
+        'hiz': Speech.rate,
+        'direksiyon': prefs.getStringList(drivingListKey) ?? const <String>[],
+      },
+    });
   }
 
   /// Metin geçerli bir Şerit yedeği değilse [FormatException] atar. Kayda dokunmaz.
@@ -54,10 +66,15 @@ abstract class Backup {
       check((s['days'] as Map).values.every((v) => v is int && v >= 0));
       // Eski yedeklerde konu testi sonuçları yoktur.
       check((s['tests'] as Map? ?? const {}).values.every((v) => v is int && v >= 0 && v <= 10));
+      check((s['badges'] as List? ?? const []).every((v) => v is String));
       check((s['goal'] as int) > 0);
       final scale = s['scale'] as num;
       check(scale >= .9 && scale <= 1.4);
-      return BackupData._(s, DateTime.fromMillisecondsSinceEpoch(j['tarih'] as int),
+      final x = j['ek'] as Map<String, dynamic>? ?? const {};
+      check(x['titresim'] is bool?);
+      check(x['hiz'] == null || Speech.rates.containsKey((x['hiz'] as num).toDouble()));
+      check((x['direksiyon'] as List? ?? const []).every((v) => v is String));
+      return BackupData._(s, x, DateTime.fromMillisecondsSinceEpoch(j['tarih'] as int),
           stats.where((q) => q.seen > 0).length, exams.length);
     } catch (_) {
       throw const FormatException('Geçerli bir Şerit yedeği değil');
@@ -74,6 +91,9 @@ abstract class Backup {
     final next = jsonEncode({
       for (final e in current.entries)
         e.key: !_local.contains(e.key) && b._state.containsKey(e.key) ? b._state[e.key] : e.value,
+      // Eski yedekte bu alanlar yoktur; cihazdaki sonuçlar yedeğinkilerle karışmasın.
+      'tests': b._state['tests'] ?? const <String, int>{},
+      'badges': b._state['badges'] ?? const <String>[],
     });
     // AppStore okuyamadığı kaydı 'state_bozuk' anahtarına kopyalar; sınama için boşaltılıp geri konur.
     final brokenBefore = prefs.getString('state_bozuk');
@@ -87,6 +107,10 @@ abstract class Backup {
     }
     if (brokenBefore != null) await prefs.setString('state_bozuk', brokenBefore);
     if (failed) throw const FormatException('Yedek okunamadı');
+    final x = b._extra;
+    if (x['titresim'] case final bool on) await Haptics.setEnabled(on);
+    if (x['hiz'] case final num rate) await Speech.setRate(rate.toDouble());
+    await prefs.setStringList(drivingListKey, List<String>.from(x['direksiyon'] ?? const []));
     AppStore.I = store;
     restored.value++;
   }
