@@ -1,12 +1,29 @@
 import 'dart:async';
 
+import 'package:flutter/services.dart' show SystemUiOverlayStyle;
 import 'package:material_ui/material_ui.dart';
 
 import '../core/ads.dart';
 import '../core/store.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/scene_view.dart';
 
+/// AppBar'ı olmayan ekranlarda durum ve gezinme çubuğu simgelerini temaya uydurur.
+/// [navBar], alt gezinme çubuğunun arkasında görünmesi gereken renktir.
+SystemUiOverlayStyle systemBars(BuildContext context, Color navBar) {
+  final icons = context.dark ? Brightness.light : Brightness.dark;
+  return SystemUiOverlayStyle(
+    statusBarColor: Colors.transparent,
+    statusBarIconBrightness: icons,
+    statusBarBrightness: Theme.of(context).brightness,
+    systemNavigationBarColor: navBar,
+    systemNavigationBarIconBrightness: icons,
+    systemNavigationBarContrastEnforced: false,
+  );
+}
+
+/// İlk açılış: tanıtım, reklam sözü, sınav tarihi ve günlük hedef.
 class Onboarding extends StatefulWidget {
   const Onboarding({super.key});
   @override
@@ -14,67 +31,297 @@ class Onboarding extends StatefulWidget {
 }
 
 class _OnboardingState extends State<Onboarding> {
+  static const pageCount = 3;
+
+  final pages = PageController();
+  int page = 0;
   DateTime? date;
   int goal = 30;
 
   @override
+  void dispose() {
+    pages.dispose();
+    super.dispose();
+  }
+
+  void _go(int to) {
+    if (MediaQuery.disableAnimationsOf(context)) {
+      pages.jumpToPage(to);
+    } else {
+      pages.animateToPage(to, duration: const Duration(milliseconds: 300), curve: Curves.easeOutCubic);
+    }
+  }
+
+  void _finish() {
+    AppStore.I.update(() {
+      AppStore.I
+        ..examDate = date
+        ..dailyGoal = goal
+        ..onboarded = true;
+    });
+    unawaited(Ads.init());
+  }
+
+  @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: SafeArea(
-        child: PageWidth(
-          child: Column(children: [
-            Expanded(
-              child: ListView(padding: const EdgeInsets.all(24), children: [
-                const SizedBox(height: 24),
-                Text('Şerit', style: context.t.displaySmall!.copyWith(fontSize: 52)),
-                const SizedBox(height: 12),
-                const RoadProgress(.7),
-                const SizedBox(height: 20),
-                Text('Ehliyet sınavına buradan hazırlan. Bütün sorular açık, internet gerekmez, üyelik yok.',
-                    style: context.t.bodyLarge),
-                const SizedBox(height: 28),
-                Text('Sınavın ne zaman?', style: context.t.titleMedium),
-                const SizedBox(height: 8),
-                OutlinedButton.icon(
-                  onPressed: () async {
-                    final d = await pickExamDate(context, date);
-                    if (d != null) setState(() => date = d);
-                  },
-                  icon: const Icon(Icons.event_outlined),
-                  label: Text(date == null ? 'Tarih seç (belli değilse geç)' : trDate(date!)),
+    final last = page == pageCount - 1;
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: systemBars(context, context.c.surface),
+      child: PopScope(
+        canPop: page == 0,
+        onPopInvokedWithResult: (did, _) {
+          if (!did) _go(page - 1);
+        },
+        child: Scaffold(
+          body: SafeArea(
+            child: PageWidth(
+              child: Column(children: [
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(24, 8, 12, 0),
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(minHeight: 48),
+                    child: Row(children: [
+                      Expanded(child: Text('Şerit', style: context.t.headlineMedium)),
+                      if (!last)
+                        TextButton(
+                          style: TextButton.styleFrom(minimumSize: const Size(64, 48)),
+                          onPressed: _finish,
+                          child: const Text('Atla'),
+                        ),
+                    ]),
+                  ),
                 ),
-                const SizedBox(height: 24),
-                Text('Günde kaç soru çözmek istersin?', style: context.t.titleMedium),
-                const SizedBox(height: 8),
-                GoalPicker(value: goal, onChanged: (v) => setState(() => goal = v)),
-                const SizedBox(height: 24),
-                Text(
-                    'Şerit bağımsız bir çalışma uygulamasıdır; Millî Eğitim Bakanlığı veya başka bir resmî kurumla bağlantısı yoktur.',
-                    style: context.t.bodyMedium!.copyWith(color: context.c.onSurfaceVariant)),
+                Expanded(
+                  child: PageView(
+                    controller: pages,
+                    onPageChanged: (i) => setState(() => page = i),
+                    children: [
+                      const _IntroPage(),
+                      const _PromisePage(),
+                      _PlanPage(
+                        date: date,
+                        goal: goal,
+                        onDate: (d) => setState(() => date = d),
+                        onGoal: (g) => setState(() => goal = g),
+                      ),
+                    ],
+                  ),
+                ),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(24, 12, 24, 16),
+                  child: Column(children: [
+                    _LaneDots(page, pageCount),
+                    const SizedBox(height: 16),
+                    SizedBox(
+                      width: double.infinity,
+                      child: FilledButton(
+                        onPressed: last ? _finish : () => _go(page + 1),
+                        child: Text(last ? 'Çalışmaya başla' : 'Devam'),
+                      ),
+                    ),
+                  ]),
+                ),
               ]),
             ),
-            Padding(
-              padding: const EdgeInsets.fromLTRB(24, 8, 24, 16),
-              child: SizedBox(
-                width: double.infinity,
-                child: FilledButton(
-                  onPressed: () {
-                    AppStore.I.update(() {
-                      AppStore.I
-                        ..examDate = date
-                        ..dailyGoal = goal
-                        ..onboarded = true;
-                    });
-                    unawaited(Ads.init());
-                  },
-                  child: const Text('Çalışmaya başla'),
-                ),
-              ),
-            ),
-          ]),
+          ),
         ),
       ),
     );
+  }
+}
+
+/// Sayfa göstergesi; şerit çizgisi gibi kesikli.
+class _LaneDots extends StatelessWidget {
+  const _LaneDots(this.page, this.count);
+  final int page, count;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+        label: 'Sayfa ${page + 1} / $count',
+        child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+          for (var i = 0; i < count; i++)
+            Container(
+              width: 24,
+              height: 5,
+              margin: const EdgeInsets.symmetric(horizontal: 4),
+              decoration: BoxDecoration(
+                  color: i == page ? context.c.primary : context.c.outline,
+                  borderRadius: BorderRadius.circular(2)),
+            ),
+        ]),
+      );
+}
+
+/// Sığarsa ortalanan, sığmazsa kayan sayfa gövdesi.
+class _PageBody extends StatelessWidget {
+  const _PageBody({required this.title, required this.children});
+  final String title;
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+        builder: (context, box) => SingleChildScrollView(
+          child: ConstrainedBox(
+            constraints: BoxConstraints(minHeight: box.maxHeight, minWidth: box.maxWidth),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Semantics(
+                      header: true,
+                      child: Text(title, style: context.t.displaySmall!.copyWith(fontSize: 34))),
+                  const SizedBox(height: 10),
+                  ...children,
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+}
+
+class _IntroPage extends StatefulWidget {
+  const _IntroPage();
+  @override
+  State<_IntroPage> createState() => _IntroPageState();
+}
+
+class _IntroPageState extends State<_IntroPage> {
+  Timer? timer;
+  bool play = false;
+
+  @override
+  void initState() {
+    super.initState();
+    // Araçlar yola çıkmadan önce kavşak bir an görülsün.
+    timer = Timer(const Duration(milliseconds: 900), () => setState(() => play = true));
+  }
+
+  @override
+  void dispose() {
+    timer?.cancel();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => _PageBody(title: 'Ehliyet sınavına görerek hazırlan', children: [
+        Text('Çözümlü sorular, deneme sınavları, ders özetleri ve trafik levhaları tek yerde.',
+            style: context.t.bodyLarge),
+        const SizedBox(height: 20),
+        Text('Eşit kavşakta sağdan gelen önce geçer', style: context.t.titleMedium),
+        const SizedBox(height: 8),
+        Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 420),
+            child: Column(children: [
+              SceneView('sagdan', play: play),
+              // "Tekrar izle" düğmesi gelince içerik kaymasın.
+              if (!play) const SizedBox(height: 48),
+            ]),
+          ),
+        ),
+      ]);
+}
+
+class _PromisePage extends StatelessWidget {
+  const _PromisePage();
+
+  @override
+  Widget build(BuildContext context) {
+    Widget row(IconData icon, String title, String text) => Padding(
+          padding: const EdgeInsets.symmetric(vertical: 16),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Icon(icon, color: context.c.primary, size: 28),
+            const SizedBox(width: 16),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(title, style: context.t.titleMedium),
+                const SizedBox(height: 2),
+                Text(text, style: context.t.bodyMedium!.copyWith(color: context.c.onSurfaceVariant)),
+              ]),
+            ),
+          ]),
+        );
+    return _PageBody(title: 'Soru çözerken reklam yok', children: [
+      Text('Şerit reklamla ücretsiz kalıyor, ama reklam çalışmanı bölmez.', style: context.t.bodyLarge),
+      const SizedBox(height: 16),
+      Panel(
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+        child: Column(children: [
+          row(Icons.do_not_disturb_on_outlined, 'Soru ve ders ekranı reklamsız',
+              'Reklam yalnızca ana sayfalarda ve bazı testlerin bitiminde çıkar.'),
+          const Divider(),
+          row(Icons.lock_open_outlined, 'Abonelik ve üyelik yok',
+              'Bütün sorular ve denemeler herkese açık. Ücretli bölüm yok.'),
+          const Divider(),
+          row(Icons.wifi_off_outlined, 'İnternet gerekmez',
+              'Sorular, dersler ve levhalar telefonunda durur.'),
+        ]),
+      ),
+    ]);
+  }
+}
+
+class _PlanPage extends StatelessWidget {
+  const _PlanPage({required this.date, required this.goal, required this.onDate, required this.onGoal});
+  final DateTime? date;
+  final int goal;
+  final ValueChanged<DateTime?> onDate;
+  final ValueChanged<int> onGoal;
+
+  String get _plan {
+    final d = date;
+    if (d == null) return 'İkisini de sonradan değiştirebilirsin.';
+    final now = DateTime.now();
+    final left = DateTime.utc(d.year, d.month, d.day)
+        .difference(DateTime.utc(now.year, now.month, now.day))
+        .inDays;
+    if (left <= 0) return 'Sınavın bugün. Başarılar.';
+    return 'Sınavına $left gün var. Günde $goal soruyla o güne kadar ${left * goal} soru çözersin.';
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final soft = context.t.bodyMedium!.copyWith(color: context.c.onSurfaceVariant);
+    return _PageBody(title: 'Çalışma planını kur', children: [
+      const SizedBox(height: 10),
+      Text('Sınavın ne zaman?', style: context.t.titleMedium),
+      const SizedBox(height: 8),
+      Row(children: [
+        Expanded(
+          child: OutlinedButton.icon(
+            onPressed: () async {
+              final d = await pickExamDate(context, date);
+              if (d != null) onDate(d);
+            },
+            icon: const Icon(Icons.event_outlined),
+            label: Text(date == null ? 'Tarih seç' : trDate(date!)),
+          ),
+        ),
+        if (date != null)
+          IconButton(
+            tooltip: 'Tarihi kaldır',
+            onPressed: () => onDate(null),
+            icon: const Icon(Icons.close),
+          ),
+      ]),
+      if (date == null) ...[
+        const SizedBox(height: 6),
+        Text('Belli değilse boş bırak.', style: soft),
+      ],
+      const SizedBox(height: 24),
+      Text('Günde kaç soru çözmek istersin?', style: context.t.titleMedium),
+      const SizedBox(height: 8),
+      GoalPicker(value: goal, onChanged: onGoal),
+      const SizedBox(height: 16),
+      Text(_plan, style: context.t.bodyLarge),
+      const SizedBox(height: 24),
+      Text(
+          'Şerit bağımsız bir çalışma uygulamasıdır; Millî Eğitim Bakanlığı veya başka bir resmî kurumla bağlantısı yoktur.',
+          style: soft),
+    ]);
   }
 }
 

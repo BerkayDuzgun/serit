@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -25,12 +26,25 @@ class QStat {
 }
 
 class ExamRecord {
-  ExamRecord(this.time, this.correct, this.wrong, this.blank, this.seconds, this.byTopic);
+  ExamRecord(this.time, this.correct, this.wrong, this.blank, this.seconds, this.byTopic,
+      {this.kind = ExamKind.yeni,
+      this.no,
+      this.total = examQuestionCount,
+      this.duration = examDuration});
   final DateTime time;
   final int correct, wrong, blank, seconds;
   final Map<Topic, int> byTopic;
-  int get score => correct * 2;
-  bool get passed => correct >= examPassCorrect;
+  final ExamKind kind;
+
+  /// Yalnızca sabit denemelerde: deneme numarası.
+  final int? no;
+  final int total;
+  final Duration duration;
+
+  int get score => total == 0 ? 0 : (correct * 100 / total).round();
+  int get passCorrect => passCorrectFor(total);
+  bool get passed => total > 0 && correct >= passCorrect;
+  String get title => kind.label(no);
 
   Map<String, dynamic> toJson() => {
         't': time.millisecondsSinceEpoch,
@@ -39,7 +53,13 @@ class ExamRecord {
         'b': blank,
         's': seconds,
         'k': {for (final e in byTopic.entries) e.key.name: e.value},
+        'kind': kind.name,
+        if (no != null) 'no': no,
+        'n': total,
+        'd': duration.inSeconds,
       };
+
+  /// Tür, soru sayısı ve süre alanları olmayan eski kayıtlar 50 soruluk deneme sayılır.
   factory ExamRecord.fromJson(Map<String, dynamic> j) => ExamRecord(
         DateTime.fromMillisecondsSinceEpoch(j['t']),
         j['c'],
@@ -47,6 +67,10 @@ class ExamRecord {
         j['b'],
         j['s'],
         {for (final t in Topic.values) t: (j['k'] as Map)[t.name] ?? 0},
+        kind: ExamKind.parse(j['kind']),
+        no: j['no'],
+        total: j['n'] ?? examQuestionCount,
+        duration: Duration(seconds: j['d'] ?? examDuration.inSeconds),
       );
 }
 
@@ -59,16 +83,29 @@ class ActiveExam {
     Map<String, int>? answers,
     Set<String>? marked,
     this.index = 0,
+    this.kind = ExamKind.yeni,
+    this.no,
+    this.duration = examDuration,
   })  : answers = answers ?? {},
         marked = marked ?? {};
   final List<String> ids;
   final int seed;
+  final ExamKind kind;
+
+  /// Yalnızca sabit denemelerde: deneme numarası.
+  final int? no;
+  final Duration duration;
+
+  /// Kalan süre (saniye).
   int remaining;
   int index;
 
   /// Soru kimliği -> seçilen şıkkın özgün sırası (0 doğru cevaptır).
   final Map<String, int> answers;
   final Set<String> marked;
+
+  int get total => ids.length;
+  String get title => kind.label(no);
 
   Map<String, dynamic> toJson() => {
         'ids': ids,
@@ -77,6 +114,9 @@ class ActiveExam {
         'i': index,
         'a': answers,
         'm': marked.toList(),
+        'kind': kind.name,
+        if (no != null) 'no': no,
+        'd': duration.inSeconds,
       };
   factory ActiveExam.fromJson(Map<String, dynamic> j) => ActiveExam(
         ids: List<String>.from(j['ids']),
@@ -85,7 +125,46 @@ class ActiveExam {
         index: j['i'],
         answers: Map<String, int>.from(j['a']),
         marked: Set<String>.from(j['m']),
+        kind: ExamKind.parse(j['kind']),
+        no: j['no'],
+        duration: Duration(seconds: j['d'] ?? examDuration.inSeconds),
       );
+}
+
+/// Sınav geri sayımı. Tik saymak yerine geçen süreyi ölçer, bu yüzden takılmalarda kaymaz.
+/// Varsayılan ölçü [Stopwatch]'tır; cihaz saatinin değiştirilmesinden etkilenmez.
+class ExamClock {
+  ExamClock(int seconds, {Duration Function()? elapsed})
+      : _left = Duration(seconds: seconds),
+        _elapsed = elapsed ?? _stopwatch();
+
+  static Duration Function() _stopwatch() {
+    final w = Stopwatch()..start();
+    return () => w.elapsed;
+  }
+
+  final Duration Function() _elapsed;
+  Duration _left;
+  Duration? _from;
+
+  Duration get left {
+    final f = _from;
+    final l = f == null ? _left : _left - (_elapsed() - f);
+    return l.isNegative ? Duration.zero : l;
+  }
+
+  /// Ekranda gösterilecek saniye; süre tam bitmeden 0 olmaz.
+  int get seconds => (left.inMicroseconds / Duration.microsecondsPerSecond).ceil();
+
+  /// Gösterilen saniyenin değişeceği ana kadar beklenecek süre.
+  Duration get untilNextSecond => Duration(milliseconds: left.inMilliseconds % 1000 + 5);
+
+  void start() => _from ??= _elapsed();
+
+  void pause() {
+    _left = left;
+    _from = null;
+  }
 }
 
 String dayKey(DateTime d) =>
@@ -150,7 +229,10 @@ class AppStore extends ChangeNotifier {
     if (ex != null) {
       try {
         final a = ActiveExam.fromJson(jsonDecode(ex));
-        if (a.ids.every(bank.byId.containsKey)) activeExam = a;
+        if (a.ids.isNotEmpty && a.ids.every(bank.byId.containsKey)) {
+          a.index = a.index.clamp(0, a.ids.length - 1);
+          activeExam = a;
+        }
       } catch (_) {
         _prefs.remove('exam');
       }
@@ -320,12 +402,33 @@ class AppStore extends ChangeNotifier {
       }
     }
     final rec = ExamRecord(
-        now(), correct, wrong, blank, examDuration.inSeconds - e.remaining, by);
+        now(), correct, wrong, blank, max(0, e.duration.inSeconds - e.remaining), by,
+        kind: e.kind, no: e.no, total: correct + wrong + blank, duration: e.duration);
     exams.add(rec);
     saveActiveExam(null);
     sessionFinished();
     flush();
     return rec;
+  }
+
+  /// Sabit denemenin bütün çözümleri, eskiden yeniye.
+  List<ExamRecord> fixedExamRecords(int no) =>
+      exams.where((e) => e.kind == ExamKind.sabit && e.no == no).toList();
+
+  /// [r] ile karşılaştırılacak önceki sınav: aynı numaralı deneme varsa o, yoksa aynı
+  /// uzunluktaki son sınav.
+  ExamRecord? previousExam(ExamRecord r) {
+    final i = exams.indexOf(r);
+    final before = (i < 0 ? exams : exams.sublist(0, i)).reversed;
+    if (r.kind == ExamKind.sabit) {
+      for (final e in before) {
+        if (e.kind == r.kind && e.no == r.no) return e;
+      }
+    }
+    for (final e in before) {
+      if (e.total == r.total) return e;
+    }
+    return null;
   }
 
   void sessionFinished() {

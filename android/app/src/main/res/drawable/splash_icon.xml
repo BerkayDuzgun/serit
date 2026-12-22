@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Açılış logosu (tool/ikon/on.svg). Yol rengi temaya göre değişir; koyu zeminde de okunur.
+     Logo, Android 12'nin 192 dp'lik görünür dairesinin içinde kalır.
+     VectorDrawable kesikli çizgi desteklemediği için şeritler tek tek çizilir. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <group
+        android:scaleX="0.36"
+        android:scaleY="0.36"
+        android:translateX="51.84"
+        android:translateY="51.84">
+        <path
+            android:pathData="M356,118C330,92 292,84 254,84C196,84 154,114 154,162C154,270 358,240 358,348C358,396 314,428 254,428C214,428 174,416 148,388"
+            android:strokeColor="@color/splash_road"
+            android:strokeWidth="84"/>
+        <path
+            android:pathData="M345.4,108.8C334.7 100.9 322.6 95.2 309.7 91.3M283.3,85.8C273.7 84.5 263.8 84 254 84C250.4 84 246.8 84.1 243.4 84.3M216.8,88.6C202.9 92.3 190.8 98.2 181 106M163.3,126.1C157.3 136.5 154 148.5 154 162C154 162.9 154 163.7 154 164.6M159.8,190.7C165.2 202.9 174.2 212.7 185.3 221M208.4,235C219.8 240.8 232.3 245.9 245.1 250.8M270.3,260.5C283 265.5 295.5 270.7 306.8 276.7M329.6,291.2C340.3 299.8 348.8 309.9 353.6 322.6M358,349C357.8 363.2 353.8 375.9 346.6 386.8M328.1,406.3C318.1 413.8 306 419.5 292.2 423.2M265.6,427.6C261.8 427.9 257.9 428 254 428C244.5 428 235 427.3 225.7 425.9M199.4,419.8C186.6 415.5 174.5 409.7 163.8 401.9"
+            android:strokeColor="@color/splash_lane"
+            android:strokeWidth="11"/>
+    </group>
+</vector>

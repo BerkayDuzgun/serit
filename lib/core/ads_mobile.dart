@@ -160,9 +160,14 @@ class _BannerState extends State<_Banner> {
 
   @override
   Widget build(BuildContext context) => loaded && ad != null
-      ? Center(
-          heightFactor: 1,
-          child: SizedBox(
-              width: ad!.size.width.toDouble(), height: ad!.size.height.toDouble(), child: AdWidget(ad: ad!)))
+      // Alt boşluk, gezinme çubuğuna dokunurken yanlışlıkla reklama basılmasını önler.
+      ? Padding(
+          padding: const EdgeInsets.only(top: 4, bottom: 10),
+          child: Center(
+              heightFactor: 1,
+              child: SizedBox(
+                  width: ad!.size.width.toDouble(),
+                  height: ad!.size.height.toDouble(),
+                  child: AdWidget(ad: ad!))))
       : const SizedBox.shrink();
 }

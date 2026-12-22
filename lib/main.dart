@@ -6,6 +6,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'core/ads.dart';
+import 'core/backup.dart';
+import 'core/reminder.dart';
 import 'core/store.dart';
 import 'data/bank.dart';
 import 'screens/home_shell.dart';
@@ -14,6 +16,7 @@ import 'theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  unawaited(SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge));
   LicenseRegistry.addLicense(() async* {
     yield LicenseEntryWithLineBreaks(['Barlow'], await rootBundle.loadString('assets/fonts/OFL.txt'));
     yield LicenseEntryWithLineBreaks(
@@ -22,7 +25,10 @@ Future<void> main() async {
   final prefs = await SharedPreferences.getInstance();
   AppStore.I = AppStore(prefs, await QuestionBank.load());
   runApp(const SeritApp());
+  unawaited(Reminder.start(prefs, doneToday: _goalReached));
 }
+
+bool get _goalReached => AppStore.I.solvedToday >= AppStore.I.dailyGoal;
 
 class SeritApp extends StatefulWidget {
   const SeritApp({super.key});
@@ -31,16 +37,31 @@ class SeritApp extends StatefulWidget {
 }
 
 class _SeritAppState extends State<SeritApp> with WidgetsBindingObserver {
+  // Yedek geri yüklenince uygulama yeni kayıtla baştan kurulur.
+  var _appKey = UniqueKey();
+  var _messenger = GlobalKey<ScaffoldMessengerState>();
+
+  void _onRestored() {
+    setState(() {
+      _appKey = UniqueKey();
+      _messenger = GlobalKey<ScaffoldMessengerState>();
+    });
+    WidgetsBinding.instance.addPostFrameCallback((_) =>
+        _messenger.currentState?.showSnackBar(const SnackBar(content: Text('Yedek geri yüklendi.'))));
+  }
+
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    Backup.restored.addListener(_onRestored);
     // Tanıtım ekranı reklam izni penceresiyle bölünmesin.
     if (AppStore.I.onboarded) unawaited(Ads.init());
   }
 
   @override
   void dispose() {
+    Backup.restored.removeListener(_onRestored);
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
@@ -48,6 +69,7 @@ class _SeritAppState extends State<SeritApp> with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.paused || state == AppLifecycleState.hidden) AppStore.I.flush();
+    if (state == AppLifecycleState.paused) unawaited(Reminder.refresh(doneToday: _goalReached));
   }
 
   @override
@@ -56,6 +78,8 @@ class _SeritAppState extends State<SeritApp> with WidgetsBindingObserver {
     return ListenableBuilder(
       listenable: s,
       builder: (_, _) => MaterialApp(
+        key: _appKey,
+        scaffoldMessengerKey: _messenger,
         title: 'Şerit',
         debugShowCheckedModeBanner: false,
         theme: buildTheme(Brightness.light),

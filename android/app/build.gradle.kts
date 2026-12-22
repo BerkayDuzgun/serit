@@ -14,10 +14,12 @@ val keyProps = Properties().apply {
 
 android {
     namespace = "com.berkayduzgun.serit"
-    compileSdk = flutter.compileSdkVersion
+    // flutter_local_notifications en az 37 istiyor; hedef sürüm (targetSdk) bundan bağımsız.
+    compileSdk = maxOf(37, flutter.compileSdkVersion)
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
+        isCoreLibraryDesugaringEnabled = true
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
@@ -60,4 +62,9 @@ kotlin {
 
 flutter {
     source = "../.."
+}
+
+dependencies {
+    // Zamanlanmış bildirimlerin eski Android sürümlerinde çalışması için gerekli.
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
 }

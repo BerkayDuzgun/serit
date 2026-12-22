@@ -1,9 +1,13 @@
+import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart' show TimeOfDay;
 import 'package:serit/core/ad_policy.dart';
+import 'package:serit/core/backup.dart';
 import 'package:serit/core/readiness.dart';
+import 'package:serit/core/reminder.dart';
 import 'package:serit/core/store.dart';
 import 'package:serit/data/bank.dart';
 import 'package:serit/data/lessons.dart';
@@ -113,6 +117,97 @@ void main() {
       final second = bank.buildExam(Random(2), seenCount: (id) => first.contains(id) ? 1 : 0);
       expect(second.where((q) => first.contains(q.id)).length, lessThan(5));
     });
+    test('mini sınav: 20 soru, 5-9-4-2, tekrar yok', () {
+      expect(ExamKind.mini.total, 20);
+      for (var s = 0; s < 20; s++) {
+        final e = bank.buildMiniExam(Random(s));
+        expect({for (final q in e) q.id}.length, 20);
+        for (final t in Topic.values) {
+          expect(e.where((q) => q.topic == t).length, ExamKind.mini.counts[t]);
+        }
+      }
+    });
+    test('tür dağılımları resmî tabloyla ve geçme sınırıyla uyumlu', () {
+      for (final k in [ExamKind.yeni, ExamKind.sabit]) {
+        expect(k.total, examQuestionCount);
+        for (final t in Topic.values) {
+          expect(k.counts[t], t.examCount);
+        }
+      }
+      expect(passCorrectFor(examQuestionCount), examPassCorrect);
+      expect(passCorrectFor(20), 14);
+    });
+    test('sabit denemeler resmî dağılımda ve her kuruluşta aynı', () {
+      final other = QuestionBank(bank.all.reversed.toList());
+      for (var no = 1; no <= fixedExamCount; no++) {
+        final e = bank.buildFixedExam(no);
+        expect({for (final q in e) q.id}.length, examQuestionCount);
+        for (final t in Topic.values) {
+          expect(e.where((q) => q.topic == t).length, t.examCount);
+        }
+        expect([for (final q in other.buildFixedExam(no)) q.id], [for (final q in e) q.id]);
+      }
+    });
+    test('sabit denemeler arasında tekrar az', () {
+      final exams = [
+        for (var no = 1; no <= fixedExamCount; no++) {for (final q in bank.buildFixedExam(no)) q.id}
+      ];
+      for (var i = 0; i < exams.length; i++) {
+        for (var j = i + 1; j < exams.length; j++) {
+          expect(exams[i].intersection(exams[j]).length, lessThanOrEqualTo(15), reason: '${i + 1} ve ${j + 1}');
+        }
+      }
+      // Bir soru, dersin bütün soruları eşit sayıda kullanılmadan yeniden gelmez.
+      for (final t in [Topic.ilkyardim, Topic.motor, Topic.adab]) {
+        final need = t.examCount * fixedExamCount;
+        final most = (need / min(need, bank.of(t).length)).ceil();
+        for (final q in bank.of(t)) {
+          expect(exams.where((e) => e.contains(q.id)).length, lessThanOrEqualTo(most), reason: q.id);
+        }
+      }
+    });
+    test('yeterli havuza yeni soru eklenince sabit denemeler değişmez ve tekrar olmaz', () {
+      QuestionBank synthetic(int n) => QuestionBank([
+            for (final t in Topic.values)
+              for (var i = 1; i <= n; i++)
+                Question(
+                    id: '${t.name}${i.toString().padLeft(3, '0')}',
+                    topic: t,
+                    sub: '',
+                    text: '$i',
+                    options: const ['a', 'b', 'c', 'd'],
+                    explanation: ''),
+          ]);
+      final a = synthetic(230), b = synthetic(1100);
+      final all = <String>[];
+      for (var no = 1; no <= fixedExamCount; no++) {
+        final ids = [for (final q in a.buildFixedExam(no)) q.id];
+        expect([for (final q in b.buildFixedExam(no)) q.id], ids);
+        all.addAll(ids);
+      }
+      expect(all.toSet().length, fixedExamCount * examQuestionCount);
+    });
+    test('sayaç geçen süreyi ölçer, duraklayınca durur', () {
+      var t = Duration.zero;
+      final c = ExamClock(100, elapsed: () => t)..start();
+      expect(c.seconds, 100);
+      t = const Duration(milliseconds: 1500);
+      expect(c.seconds, 99);
+      t = const Duration(seconds: 30); // geciken tik süre kaybettirmez
+      expect(c.seconds, 70);
+      c
+        ..pause()
+        ..pause();
+      t = const Duration(minutes: 10);
+      expect(c.seconds, 70);
+      c
+        ..start()
+        ..start();
+      t += const Duration(seconds: 69, milliseconds: 500);
+      expect(c.seconds, 1);
+      t += const Duration(seconds: 5);
+      expect(c.seconds, 0);
+    });
     test('şık sırası aynı oturumda sabit, doğru şık her harfe dağılıyor', () {
       final counts = [0, 0, 0, 0];
       for (final q in bank.all) {
@@ -185,6 +280,100 @@ void main() {
       expect(again.solvedToday, 40);
     });
 
+    test('mini sınav 100 üzerinden puanlanır, sınır 14 doğru', () async {
+      final s = await make();
+      ExamRecord solve(int correct) {
+        final qs = bank.buildMiniExam(Random(4));
+        return s.finishExam(ActiveExam(
+          ids: [for (final q in qs) q.id],
+          seed: 1,
+          remaining: 80,
+          kind: ExamKind.mini,
+          duration: ExamKind.mini.duration,
+          answers: {for (final (i, q) in qs.indexed) q.id: i < correct ? 0 : 1},
+        ));
+      }
+
+      final a = solve(13), b = solve(14);
+      expect((a.score, a.passed, a.total, a.seconds), (65, false, 20, 1000));
+      expect((b.score, b.passed), (70, true));
+      expect(s.previousExam(b), same(a));
+      expect(s.previousExam(a), isNull);
+      await s.flush();
+      final again = AppStore(prefs, bank, clock: () => t).exams.last;
+      expect((again.kind, again.total, again.score, again.passed), (ExamKind.mini, 20, 70, true));
+      expect(again.duration, ExamKind.mini.duration);
+    });
+
+    test('sabit deneme numarasıyla saklanır ve kendi önceki sonucuyla karşılaştırılır', () async {
+      final s = await make();
+      ActiveExam fixed(int no, int correct) {
+        final qs = bank.buildFixedExam(no);
+        return ActiveExam(
+          ids: [for (final q in qs) q.id],
+          seed: 1,
+          remaining: 60,
+          kind: ExamKind.sabit,
+          no: no,
+          answers: {for (final q in qs.take(correct)) q.id: 0},
+        );
+      }
+
+      await s.saveActiveExam(fixed(3, 40));
+      final active = AppStore(prefs, bank).activeExam!;
+      expect((active.kind, active.no, active.title), (ExamKind.sabit, 3, 'Deneme 3'));
+      final first = s.finishExam(active);
+      final other = s.finishExam(fixed(4, 45));
+      final second = s.finishExam(fixed(3, 30));
+      expect(s.previousExam(second), same(first));
+      expect(s.previousExam(other), same(first));
+      expect([for (final r in s.fixedExamRecords(3)) r.score], [80, 60]);
+      await s.flush();
+      expect(AppStore(prefs, bank).fixedExamRecords(3).length, 2);
+    });
+
+    test('tür bilgisi olmayan eski kayıtlar okunur', () async {
+      final ids = [for (final q in bank.buildExam(Random(5))) q.id];
+      SharedPreferences.setMockInitialValues({
+        'state': jsonEncode({
+          'stats': {ids.first: [2, 1, 1, -1, 0]},
+          'fav': [],
+          'days': {'2026-12-21': 50},
+          'exams': [
+            {
+              't': DateTime(2026, 12, 21).millisecondsSinceEpoch,
+              'c': 41,
+              'w': 6,
+              'b': 3,
+              's': 1800,
+              'k': {'trafik': 20, 'ilkyardim': 9, 'motor': 7, 'adab': 5},
+            }
+          ],
+          'read': [],
+          'known': [],
+          'examDate': null,
+          'goal': 30,
+          'theme': 0,
+          'scale': 1,
+          'onb': true,
+          'fin': 1,
+          'lastAd': null,
+          'adFree': null,
+          'adDays': {},
+        }),
+        'exam': jsonEncode({'ids': ids, 'seed': 9, 'rem': 700, 'i': 12, 'a': {ids.first: 0}, 'm': [ids.last]}),
+      });
+      final s = AppStore(await SharedPreferences.getInstance(), bank);
+      final r = s.exams.single;
+      expect((r.score, r.passed, r.total, r.kind, r.no), (82, true, 50, ExamKind.yeni, null));
+      expect(r.duration, examDuration);
+      expect(s.onboarded, isTrue);
+      final e = s.activeExam!;
+      expect((e.remaining, e.index, e.total, e.kind), (700, 12, 50, ExamKind.yeni));
+      expect(e.duration, examDuration);
+      expect(e.marked, {ids.last});
+    });
+
     test('bozuk kayıt uygulamayı çökertmez', () async {
       SharedPreferences.setMockInitialValues({'state': '{bozuk', 'exam': '['});
       final s = AppStore(await SharedPreferences.getInstance(), bank);
@@ -200,6 +389,56 @@ void main() {
     expect(passProbability(all(100, 40)), lessThan(.05));
     expect(passProbability(all(100, 95)), greaterThan(.98));
     expect(passProbability(all(100, 80)), greaterThan(passProbability(all(100, 70))));
+  });
+
+  test('levha şıkları birbirini kapsamaz ve her görselin kaynağı yazılı', () {
+    final byName = {for (final s in trafficSigns) s.name: s};
+    final sources = File('assets/levhalar/KAYNAKLAR.txt').readAsStringSync();
+    for (final s in trafficSigns) {
+      final d = signDistractors(s, 3);
+      expect(d.length, 3, reason: s.id);
+      expect(d.any((n) => signsOverlap(s, byName[n]!)), isFalse, reason: s.id);
+      expect(sources, contains('\n${s.id}.svg | '));
+    }
+  });
+
+  group('yedek', () {
+    Future<void> fresh(Map<String, Object> values) async {
+      SharedPreferences.setMockInitialValues(values);
+      AppStore.I = AppStore(await SharedPreferences.getInstance(), bank);
+    }
+
+    test('yedekle, sil, geri yükle: çalışma geri gelir', () async {
+      await fresh({});
+      final q = bank.all.first;
+      AppStore.I.answer(q.id, false);
+      AppStore.I.toggleFavorite(q.id);
+      final text = await Backup.export();
+      await fresh({});
+      expect(AppStore.I.favorites, isEmpty);
+      final b = Backup.parse('İşte yedeğim: $text sağlıcakla');
+      expect(b.questions, 1);
+      await Backup.restore(b);
+      expect(AppStore.I.favorites, contains(q.id));
+      expect(AppStore.I.stats[q.id]!.seen, 1);
+    });
+
+    test('bozuk, yarım veya yabancı metin reddedilir', () async {
+      await fresh({});
+      final text = await Backup.export();
+      for (final bad in ['', 'merhaba', '{}', '{"serit":2}', text.substring(0, text.length ~/ 2),
+          text.replaceFirst('"goal":', '"goal":-')]) {
+        expect(() => Backup.parse(bad), throwsFormatException, reason: bad);
+      }
+    });
+  });
+
+  test('hatırlatma: saat geçtiyse veya hedef tamamsa yarına kalır, ay sonunu aşar', () {
+    const t = TimeOfDay(hour: 20, minute: 0);
+    final before = DateTime(2026, 12, 31, 9), after = DateTime(2026, 12, 31, 21);
+    expect(nextReminder(before, t, doneToday: false), DateTime(2026, 12, 31, 20));
+    expect(nextReminder(before, t, doneToday: true), DateTime(2027, 1, 1, 20));
+    expect(nextReminder(after, t, doneToday: false), DateTime(2027, 1, 1, 20));
   });
 
   group('reklam sınırları', () {

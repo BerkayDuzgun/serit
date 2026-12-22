@@ -1,9 +1,14 @@
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
+import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../config.dart';
 import '../core/ads.dart';
+import '../core/backup.dart';
+import '../core/reminder.dart';
 import '../core/store.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -20,15 +25,103 @@ class _SettingsScreenState extends State<SettingsScreen> {
   late final Future<PackageInfo> info = PackageInfo.fromPlatform();
   bool loadingAd = false;
 
+  String _storeUrl(PackageInfo p) => 'https://play.google.com/store/apps/details?id=${p.packageName}';
+
   Future<void> _open(String url) => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
+
+  void _say(String text) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(text)));
+  }
+
+  bool get _goalReached => AppStore.I.solvedToday >= AppStore.I.dailyGoal;
+
+  Future<void> _setReminder(TimeOfDay? time) async {
+    try {
+      if (time == null) return await Reminder.disable();
+      if (!await Reminder.enable(time, doneToday: _goalReached)) {
+        _say('Bildirim izni verilmedi. Hatırlatma için telefonunun ayarlarından Şerit bildirimlerine izin ver.');
+      }
+    } catch (_) {
+      _say('Hatırlatma ayarlanamadı. Biraz sonra yeniden dene.');
+    }
+  }
+
+  Future<void> _pickReminderTime(TimeOfDay current) async {
+    final t = await showTimePicker(context: context, initialTime: current, helpText: 'Hatırlatma saati');
+    if (t != null) await _setReminder(t);
+  }
+
+  Future<void> _share(String text) async {
+    try {
+      await SharePlus.instance.share(ShareParams(text: text));
+    } catch (_) {
+      _say('Paylaşım açılamadı.');
+    }
+  }
+
+  Future<void> _backup() async {
+    final text = await Backup.export();
+    if (!mounted) return;
+    final share = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: const Text('Yedek al'),
+        content: const Text(
+            'Cevapların, sınav sonuçların ve ayarların tek bir metne dönüşür. Bu metni kendine gönder veya bir nota kaydet.'),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('Panoya kopyala')),
+          if (!kIsWeb) FilledButton(onPressed: () => Navigator.pop(c, true), child: const Text('Paylaş')),
+        ],
+      ),
+    );
+    if (share == null) return;
+    if (share) return _share(text);
+    try {
+      await Clipboard.setData(ClipboardData(text: text));
+      _say('Yedek panoya kopyalandı.');
+    } catch (_) {
+      _say('Yedek kopyalanamadı.');
+    }
+  }
+
+  Future<void> _restore() async {
+    final BackupData b;
+    try {
+      b = Backup.parse((await Clipboard.getData(Clipboard.kTextPlain))?.text ?? '');
+    } catch (_) {
+      return _say('Panoda geçerli bir yedek yok. Yedek metninin tamamını kopyalayıp yeniden dene.');
+    }
+    if (!mounted) return;
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: const Text('Yedek geri yüklensin mi?'),
+        content: Text('${trDate(b.date)} tarihli yedekte ${b.questions} çözülmüş soru ve ${b.exams} sınav sonucu var. '
+            'Bu cihazdaki çalışma verilerinin yerine geçer. Geri alınamaz.'),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('Vazgeç')),
+          FilledButton(onPressed: () => Navigator.pop(c, true), child: const Text('Geri yükle')),
+        ],
+      ),
+    );
+    if (ok != true) return;
+    try {
+      // Başarılı olursa uygulama ana ekrandan yeniden açılır ve bilgi orada gösterilir.
+      await Backup.restore(b);
+    } catch (_) {
+      _say('Yedek okunamadı. Mevcut kaydın değişmedi.');
+    }
+  }
 
   Future<void> _adFree() async {
     setState(() => loadingAd = true);
     final ok = await Ads.watchForAdFree();
     if (!mounted) return;
     setState(() => loadingAd = false);
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-        content: Text(ok ? '24 saat boyunca reklam görmeyeceksin.' : 'Şu an reklam yüklenemedi. Biraz sonra yeniden dene.')));
+    _say(ok ? '24 saat boyunca reklam görmeyeceksin.' : 'Şu an reklam yüklenemedi. Biraz sonra yeniden dene.');
   }
 
   Future<void> _reset() async {
@@ -48,9 +141,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
     );
     if (ok != true) return;
     await AppStore.I.resetProgress();
-    if (mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Çalışma verileri silindi.')));
-    }
+    _say('Çalışma verileri silindi.');
   }
 
   @override
@@ -81,6 +172,33 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ],
                 ]),
               ),
+              if (Reminder.supported) ...[
+                const SizedBox(height: 10),
+                Panel(
+                  padding: EdgeInsets.zero,
+                  child: ValueListenableBuilder(
+                    valueListenable: Reminder.time,
+                    builder: (context, time, _) => Column(children: [
+                      SwitchListTile(
+                        title: const Text('Günlük hatırlatma'),
+                        subtitle: const Text('Hedefini tamamladığın gün gelmez'),
+                        value: time != null,
+                        onChanged: (on) => _setReminder(on ? Reminder.defaultTime : null),
+                      ),
+                      if (time != null) ...[
+                        const Divider(),
+                        ListTile(
+                          title: const Text('Hatırlatma saati'),
+                          trailing: Text(
+                              '${time.hour.toString().padLeft(2, '0')}:${time.minute.toString().padLeft(2, '0')}',
+                              style: context.t.bodyLarge),
+                          onTap: () => _pickReminderTime(time),
+                        ),
+                      ],
+                    ]),
+                  ),
+                ),
+              ],
               h('Görünüm'),
               Panel(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -135,10 +253,43 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ]),
                 ),
               ],
+              h('Çalışma verileri'),
+              Panel(
+                padding: EdgeInsets.zero,
+                child: Column(children: [
+                  ListTile(
+                      title: const Text('Yedek al'),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: _backup),
+                  const Divider(),
+                  ListTile(
+                      title: const Text('Yedeği geri yükle'),
+                      subtitle: const Text('Önce yedek metnini kopyala'),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: _restore),
+                  const Divider(),
+                  ListTile(
+                      title: Text('Çalışma verilerini sil', style: TextStyle(color: context.c.error)),
+                      onTap: _reset),
+                ]),
+              ),
               h('Hakkında'),
               Panel(
                 padding: EdgeInsets.zero,
                 child: Column(children: [
+                  if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android) ...[
+                    ListTile(
+                        title: const Text('Uygulamayı puanla'),
+                        trailing: const Icon(Icons.open_in_new, size: 19),
+                        onTap: () async => _open(_storeUrl(await info))),
+                    const Divider(),
+                    ListTile(
+                        title: const Text('Uygulamayı paylaş'),
+                        trailing: const Icon(Icons.share_outlined, size: 19),
+                        onTap: () async =>
+                            _share('Şerit ile ehliyet sınavına ücretsiz çalışabilirsin: ${_storeUrl(await info)}')),
+                    const Divider(),
+                  ],
                   ListTile(
                       title: const Text('Kaynak kodu'),
                       subtitle: const Text('Soru eklemek ve hata bildirmek herkese açık'),
@@ -159,10 +310,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                           showLicensePage(context: context, applicationName: 'Şerit', applicationVersion: v.version);
                         }
                       }),
-                  const Divider(),
-                  ListTile(
-                      title: Text('Çalışma verilerini sil', style: TextStyle(color: context.c.error)),
-                      onTap: _reset),
                 ]),
               ),
               const SizedBox(height: 18),

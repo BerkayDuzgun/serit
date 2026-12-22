@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="ic_bg">#FFFFFF</color>
+    <!-- lib/theme.dart içindeki surface ile aynı olmalı; yoksa ilk karede renk zıplar. -->
     <color name="splash_bg">#F1F3F6</color>
+    <color name="splash_road">#1B222C</color>
+    <color name="splash_lane">#FFC21F</color>
 </resources>

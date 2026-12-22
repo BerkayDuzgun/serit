@@ -35,9 +35,9 @@
 @ mt005 motor
 ? Triger kayışı koparsa aşağıdakilerden hangisi meydana gelir?
 + Motor durur ve supaplar zarar görebilir
-- Yalnızca farlar söner
-- Direksiyon kilitlenir
-- Lastiklerin havası iner
+- Farlar söner ama motor çalışmaya devam eder
+- Direksiyon kilitlenir ve araç yana çeker
+- Lastiklerin havası yavaş yavaş iner
 ! Triger kayışı krank ile kam milini eş zamanlı çalıştırır. Üreticinin belirttiği aralıkta değiştirilmelidir.
 
 @ mt006 motor
@@ -50,10 +50,10 @@
 
 @ mt007 motor
 ? Dizel motorda yanma nasıl gerçekleşir?
-+ Sıkıştırılarak ısınan havanın üzerine yakıt püskürtülmesiyle
-- Bujinin kıvılcım çakmasıyla
-- Distribütörün akım dağıtmasıyla
-- Karbüratörün karışım hazırlamasıyla
++ Sıkışıp ısınan havaya yakıt püskürtülmesiyle
+- Bujinin yakıt-hava karışımına kıvılcım çakmasıyla
+- Distribütörün bujilere sırayla akım dağıtmasıyla
+- Karbüratörün hazırladığı karışımın tutuşturulmasıyla
 ! Dizelde yalnızca hava sıkıştırılır; ısınan havaya enjektörle püskürtülen motorin kendiliğinden tutuşur.
 
 @ mt008 motor
@@ -68,9 +68,9 @@
 ? Dizel araçta kızdırma bujisi uyarı ışığı yanarken sürücü ne yapmalıdır?
 light: kizdirma
 + Işık sönünceye kadar bekleyip sonra marş yapmalıdır
-- Hemen marşa basmalıdır
-- Farları yakmalıdır
-- Aracı iterek çalıştırmalıdır
+- Işık yanarken gaza basıp hemen marş yapmalıdır
+- Farları yakıp ışığın sönmesini sağlamalıdır
+- Vitesi boşa alıp aracı iterek çalıştırmalıdır
 ! Işığın sönmesi yanma odasının yeterince ısındığını gösterir; özellikle soğuk havada önemlidir.
 
 @ mt010 motor
@@ -83,10 +83,10 @@ light: kizdirma
 
 @ mt011 motor
 ? Hava filtresi tıkalı bir araçta aşağıdakilerden hangisi görülür?
-+ Motorun çekişten düşmesi ve yakıt tüketiminin artması
-- Fren mesafesinin kısalması
-- Akünün fazla şarj olması
-- Lastik ömrünün uzaması
++ Çekişin düşmesi ve yakıt tüketiminin artması
+- Fren mesafesinin kısalması ve pedalın sertleşmesi
+- Akünün fazla şarj olması ve ısınması
+- Lastiklerin ortadan aşınması
 ! Yeterli hava alamayan motorda yanma bozulur, egzozdan siyah duman çıkabilir.
 
 @ mt012 yaglama
@@ -99,11 +99,11 @@ light: kizdirma
 
 @ mt013 yaglama
 ? Motor yağı seviyesi nasıl kontrol edilir?
-+ Araç düz zemindeyken, motor durdurulup bir süre beklendikten sonra yağ çubuğuyla
-- Araç yokuştayken, motor çalışırken
-- Araç hareket hâlindeyken göstergeden
-- Yağ filtresi sökülerek
-! Seviye, yağ çubuğundaki iki çizgi (MIN-MAX) arasında olmalıdır.
++ Düz zeminde, motor durdurulup biraz beklendikten sonra
+- Yokuşta, motor yüksek devirde çalışırken yağ çubuğuyla
+- Araç hareket hâlindeyken hız göstergesinden
+- Yağ filtresi sökülüp içindeki yağ ölçülerek
+! Yağın kartere süzülmesi beklenir. Seviye, yağ çubuğundaki iki çizgi (MIN-MAX) arasında olmalıdır.
 
 @ mt014 yaglama
 ? Yağ çubuğunda motor yağının seviyesi nerede olmalıdır?
@@ -117,9 +117,9 @@ light: kizdirma
 ? Seyir hâlindeyken bu uyarı ışığı yanarsa ne yapılmalıdır?
 light: yag
 + Araç güvenli yerde durdurulup motor hemen kapatılmalıdır
-- Servise kadar aynı hızla sürülmelidir
-- Motor devri yükseltilmelidir
-- Soğutma suyu boşaltılmalıdır
+- Servise kadar aynı hızla, durmadan gidilmelidir
+- Basıncı artırmak için motor devri yükseltilmelidir
+- Motor çalışırken soğutma suyu boşaltılmalıdır
 ! Bu ışık yağ basıncının düştüğünü bildirir. Motor çalışmaya devam ederse parçalar yağsız kalır ve ağır hasar oluşur.
 
 @ mt016 yaglama
@@ -149,26 +149,26 @@ light: yag
 @ mt019 sogutma
 ? Seyir hâlinde bu uyarı ışığı yanarsa sürücü ne yapmalıdır?
 light: hararet
-+ Aracı güvenli yere çekip motoru durdurmalı ve soğumasını beklemelidir
++ Güvenli yerde durup motorun soğumasını beklemelidir
 - Hızını artırıp motoru rüzgârla soğutmalıdır
-- Radyatör kapağını hemen açmalıdır
-- Motorun üzerine soğuk su dökmelidir
+- Durup radyatör kapağını hemen açmalıdır
+- Sıcak motorun üzerine soğuk su dökmelidir
 ! Hararet uyarısında sürüşe devam edilmez. Sıcakken kapak açılırsa kaynar su ve buhar yakar.
 
 @ mt020 sogutma
 ? Hararet yapmış bir motorda radyatör kapağının hemen açılması neden tehlikelidir?
-+ Basınçlı kaynar su ve buhar fışkırıp yanığa neden olabilir
-- Yakıt deposu patlar
-- Akü biter
-- Yağ donar
++ Kaynar su ve buhar fışkırıp yanığa yol açabilir
+- Yakıt deposu ısınıp patlayabilir
+- Akü kısa devre yapıp boşalabilir
+- Motor yağı aniden soğuyup donabilir
 ! Soğutma sistemi basınçlıdır. Motorun soğuması beklenmelidir.
 
 @ mt021 sogutma
 ? Soğutma suyuna antifriz katılmasının amacı nedir?
 + Suyun donmasını önlemek ve paslanmayı azaltmak
-- Yakıt tüketimini artırmak
-- Motor yağını inceltmek
-- Fren gücünü artırmak
+- Suyun daha çabuk kaynamasını ve buharlaşmasını sağlamak
+- Motor yağını inceltip akışını kolaylaştırmak
+- Fren hidroliğinin eksilmesini önlemek
 ! Antifriz donma noktasını düşürür, kaynama noktasını yükseltir ve sistemi korozyondan korur.
 
 @ mt022 sogutma
@@ -230,10 +230,10 @@ light: aku
 
 @ mt029 elektrik
 ? Marşa basıldığında "tık" sesi geliyor fakat motor dönmüyorsa en olası neden hangisidir?
-+ Akünün boşalmış ya da kutup başlarının gevşemiş olması
-- Yağ filtresinin yeni olması
-- Lastik havasının inik olması
-- Silecek lastiğinin aşınması
++ Akünün zayıf ya da kutup başlarının gevşek olması
+- Yağ filtresinin yeni değiştirilmiş olması
+- Lastik hava basıncının önerilenden düşük olması
+- Silecek lastiklerinin aşınmış ve sertleşmiş olması
 ! Farlar ve korna da zayıf çalışıyorsa akü sorunu düşünülür; kutup başları kontrol edilir.
 
 @ mt030 elektrik
@@ -242,7 +242,7 @@ light: aku
 - 40 - 50
 - 60 - 90
 - 100 - 120
-! Uzun marş, aküyü boşaltır ve marş motorunu ısıtır. Denemeler arasında kısa süre beklenmelidir.
+! Uzun marş, aküyü boşaltır ve marş motorunu ısıtır. Motor çalışmazsa yeniden denemeden önce kısa süre beklenmelidir; kılavuzda daha kısa süre verilmişse ona uyulur.
 
 @ mt031 elektrik
 ? Aküsü biten araç takviye kablosuyla çalıştırılırken kablolar nasıl bağlanır?
@@ -250,7 +250,7 @@ light: aku
 - Artı (+) eksiye, eksi (-) artıya
 - Yalnızca artı kutuplar
 - Yalnızca eksi kutuplar
-! Kutuplar ters bağlanırsa elektrik sistemi zarar görür. Akülerin gerilimleri de aynı olmalıdır.
+! Kutuplar ters bağlanırsa elektrik sistemi zarar görür. Gerilimler aynı olmalıdır. Önce artı uçlar bağlanır; son eksi uç, kıvılcım riskine karşı boş aküden uzakta metal bir noktaya da bağlanabilir.
 
 @ mt032 elektrik
 ? Akü sökülürken önce hangi kutup başı çıkarılır?
@@ -270,11 +270,11 @@ light: aku
 
 @ mt034 elektrik
 ? Araçta sigorta attığında ne yapılmalıdır?
-+ Arıza giderilip aynı amper değerinde yeni sigorta takılmalıdır
-- Daha yüksek amperli sigorta takılmalıdır
-- Tel sarılarak kullanılmalıdır
-- Sigortasız bağlantı yapılmalıdır
-! Yüksek amperli sigorta veya tel, devreyi korumaz ve yangına yol açabilir.
++ Aynı amper değerinde yeni sigorta takılmalıdır
+- Daha yüksek amperli bir sigorta takılmalıdır
+- Sigortanın üzerine ince tel sarılmalıdır
+- Sigorta yuvası kabloyla köprülenmelidir
+! Sigorta yeniden atıyorsa devredeki arıza giderilmelidir. Yüksek amperli sigorta veya tel, devreyi korumaz ve yangına yol açabilir.
 
 @ mt035 elektrik
 ? Araçta sigortanın görevi nedir?
@@ -303,11 +303,11 @@ light: fren
 
 @ mt038 fren
 ? ABS fren sisteminin en önemli faydası hangisidir?
-+ Ani frende tekerleklerin kilitlenmesini önleyip direksiyon hâkimiyetini korumak
-- Yakıt tüketimini azaltmak
-- Motorun gücünü artırmak
-- Lastik havasını ayarlamak
-! ABS'li araçta ani durumlarda fren pedalına sonuna kadar basılı tutulur ve direksiyonla engelden kaçılabilir.
++ Ani frende direksiyon hâkimiyetini korumak
+- Fren balatalarının aşınmasını tamamen önlemek
+- Motorun gücünü ve çekişini artırmak
+- Lastiklerin hava basıncını ayarlamak
+! ABS tekerleklerin kilitlenmesini önler. Acil durumda fren pedalına sonuna kadar basılı tutulur ve direksiyonla engelden kaçılabilir.
 
 @ mt039 fren
 ? Fren pedalına basıldığında pedal süngerimsi ve yumuşaksa en olası neden nedir?
@@ -323,7 +323,7 @@ light: fren
 - Vites boşa alınmalıdır
 - Kontak kapatılmalıdır
 - El freni sürekli çekili tutulmalıdır
-! Sürekli frenleme balataları ısıtıp etkisini azaltır. Boş viteste inmek hem tehlikeli hem yasaktır.
+! Sürekli frenleme balataları ısıtıp etkisini azaltır. Boş viteste inişte motor freni kaybolur; bütün yük frenlere biner ve tehlike artar.
 
 @ mt041 fren
 ? El freninin görevi aşağıdakilerden hangisidir?
@@ -336,8 +336,8 @@ light: fren
 @ mt042 fren
 ? El freni çekili hâlde sürüş yapılırsa ne olur?
 + Balatalar ısınır ve fren zayıflar
-- Yakıt tüketimi azalır
-- Motor daha hızlı ısınır ve güçlenir
+- Yakıt tüketimi belirgin azalır
+- Motorun çekiş gücü artar
 - Akü daha iyi şarj olur
 ! Kampana ve balatalar aşırı ısınır, koku gelir, yakıt tüketimi artar.
 
@@ -383,18 +383,18 @@ light: fren
 
 @ mt048 lastik
 ? Islak yolda lastik ile yol arasında su tabakası oluşup aracın kontrolünün kaybolmasına ne denir?
-+ Su yastığı (kızaklama)
-- Fren zayıflaması
-- Savrulma açısı
-- Rot kaçıklığı
++ Suda kızaklama (su yastığı)
+- Fren zayıflaması (ısınma)
+- Yanal savrulma açısı
+- Rot ayarı kaçıklığı
 ! Hız arttıkça ve lastik dişi azaldıkça risk artar. Ayak gazdan çekilir, ani fren ve direksiyon hareketi yapılmaz.
 
 @ mt049 lastik
 ? Lastik değiştirmeden önce ilk olarak ne yapılmalıdır?
-+ Araç düz ve güvenli zeminde sabitlenmeli, el freni çekilmelidir
-- Bijonlar tamamen sökülmelidir
-- Kriko sonuna kadar kaldırılmalıdır
-- Motor çalıştırılmalıdır
++ Araç düz zeminde sabitlenip el freni çekilmelidir
+- Bijonlar araç yerdeyken tamamen sökülmelidir
+- Kriko sonuna kadar kaldırılıp beklenmelidir
+- Motor çalıştırılıp araç vitese takılmalıdır
 ! Reflektör konur, takoz kullanılır. Bijonlar araç yerdeyken gevşetilir, sonra kriko ile kaldırılır.
 
 @ mt050 lastik
@@ -419,7 +419,7 @@ light: fren
 - 15 °C
 - 20 °C
 - 25 °C
-! Yaz lastiğinin hamuru düşük sıcaklıkta sertleşir. Kış lastiği 7 °C'nin altında esnekliğini korur.
+! Yaz lastiğinin hamuru düşük sıcaklıkta sertleşir. Kış lastiği yaklaşık 7 °C'nin altında da esnekliğini korur.
 
 @ mt053 lastik
 ? Kar zinciri hangi tekerleklere takılır?
@@ -427,7 +427,7 @@ light: fren
 - Yalnızca sağdaki tekerleklere
 - Yedek tekerleğe
 - Her zaman arka tekerleklere
-! Önden çekişli araçta öne, arkadan itişli araçta arkaya takılır.
+! Önden çekişli araçta öne, arkadan itişli araçta arkaya takılır. Dört çeker araçlarda kullanım kılavuzuna uyulur.
 
 @ mt054 aktarma
 ? Motorun hareketini vites kutusuna ileten ya da kesen parça hangisidir?
@@ -443,7 +443,7 @@ light: fren
 - Vites kutusu - Kavrama - Aks - Şaft - Diferansiyel
 - Şaft - Diferansiyel - Kavrama - Aks - Vites kutusu
 - Diferansiyel - Aks - Şaft - Kavrama - Vites kutusu
-! Bu sıra arkadan itişli araçlar içindir. Önden çekişli araçlarda şaft bulunmaz.
+! Bu sıra arkadan itişli araçlar içindir. Önden çekişli araçlarda şaft bulunmaz; diferansiyel vites kutusuyla birliktedir.
 
 @ mt056 aktarma
 ? Virajda iç ve dış tekerleklerin farklı hızda dönmesini sağlayan parça hangisidir?
@@ -479,25 +479,25 @@ light: fren
 
 @ mt060 suspansiyon
 ? Düz yolda direksiyon bırakıldığında araç sürekli bir yana çekiyorsa öncelikle ne kontrol edilmelidir?
-+ Rot ayarı ve lastik hava basınçları
-- Akü ve sigortalar
-- Buji ve bobin
-- Klima ve kalorifer
++ Rot ayarı ve lastik basınçları
+- Akü bağlantıları ve sigortalar
+- Buji ve ateşleme bobini
+- Klima gazı ve kalorifer
 ! Ön düzen ayarı bozukluğu ya da lastik basınçlarının farklı olması aracı bir yana çektirir.
 
 @ mt061 egzoz
 ? Katalitik konvertörün görevi aşağıdakilerden hangisidir?
 + Egzoz gazındaki zararlı maddeleri azaltmak
-- Motorun sesini yükseltmek
-- Yakıtı süzmek
-- Yağı soğutmak
+- Egzozdan çıkan gazın sesini yükseltmek
+- Yakıtın içindeki su ve pisliği süzmek
+- Motor yağını soğutarak ömrünü uzatmak
 ! Karbonmonoksit, hidrokarbon ve azot oksitleri daha az zararlı gazlara dönüştürür.
 
 @ mt062 egzoz
 ? Egzoz susturucusunun delik olması aşağıdakilerden hangisine neden olur?
-+ Gürültü kirliliğine ve kabine gaz sızma riskine
++ Gürültüye ve kabine gaz sızma riskine
 - Motorun daha soğuk çalışmasına
-- Fren gücünün artmasına
+- Fren gücünün gereğinden fazla artmasına
 - Akünün şarj olmamasına
 ! Kabine sızan karbonmonoksit zehirlenmeye yol açabilir; derhâl onarılmalıdır.
 
@@ -512,18 +512,18 @@ light: fren
 @ mt064 gosterge
 ? Bu uyarı ışığı motor çalışırken yanıyorsa ne anlama gelir?
 light: motor
-+ Motor yönetim veya emisyon sisteminde arıza vardır
-- Kapılardan biri açıktır
-- Cam suyu bitmiştir
-- Uzun farlar yanmaktadır
++ Motor veya emisyon sisteminde arıza vardır
+- Kapılardan biri ya da bagaj açık kalmıştır
+- Cam yıkama suyu bitmek üzeredir
+- Uzun farlar açık unutulmuştur
 ! Sarı motor ikazında araç kısa sürede servise götürülmelidir. Yanıp sönüyorsa yük azaltılıp durulmalıdır.
 
 @ mt065 gosterge
 ? Gösterge panelinde kırmızı renkli bir uyarı ışığı yanması genel olarak ne ifade eder?
-+ Aracın güvenli yerde durdurulmasını gerektiren ciddi bir durumu
-- Sistemin normal çalıştığını
-- Yalnızca bilgilendirmeyi
-- Konfor donanımının açık olduğunu
++ Aracın durdurulmasını gerektirebilen ciddi bir durumu
+- İlgili sistemin normal ve sorunsuz çalıştığını
+- Yalnızca bilgi veren, önemsiz bir durumu
+- Klima gibi bir konfor donanımının açık olduğunu
 ! Kırmızı tehlike, sarı dikkat/kontrol, yeşil ve mavi ise bilgi amaçlıdır.
 
 @ mt066 gosterge
@@ -538,11 +538,11 @@ light: uzunfar
 @ mt067 gosterge
 ? Şekildeki uyarı ışığı seyir hâlinde yanıyorsa ne anlama gelir?
 light: abs
-+ ABS sisteminde arıza vardır, normal fren çalışmaya devam eder
-- Frenler tamamen devre dışıdır
-- El freni çekilidir
-- Lastik havası inmiştir
-! ABS ikazı yandığında tekerlekler ani frende kilitlenebilir; servise başvurulmalıdır.
++ ABS devre dışıdır, normal fren çalışır
+- Frenler tamamen devre dışı kalmıştır
+- El freni çekili unutulmuştur
+- Lastiklerden birinin havası inmiştir
+! ABS ikazı yandığında tekerlekler ani frende kilitlenebilir; servise başvurulmalıdır. Kırmızı fren ışığı da yanıyorsa araç durdurulmalıdır.
 
 @ mt068 gosterge
 ? Şekildeki uyarı ışığı neyi hatırlatır?
@@ -597,11 +597,11 @@ light: airbag
 
 @ mt074 yakit
 ? LPG'li araçta gaz kokusu alındığında ne yapılmalıdır?
-+ Araç durdurulup kontak kapatılmalı, tüpün vanası kapatılmalıdır
++ Kontak ve tüpün vanası kapatılmalıdır
 - Camlar kapatılıp yola devam edilmelidir
-- Çakmakla kaçak aranmalıdır
-- Motor devri yükseltilmelidir
-! LPG havadan ağırdır ve zeminde birikir; ateş ve kıvılcımdan uzak durulmalıdır.
+- Çakmak yakılarak kaçağın yeri aranmalıdır
+- Motor devri yükseltilip gaz bitirilmelidir
+! Araç güvenli yerde durdurulur, içindekiler uzaklaştırılır. LPG havadan ağırdır ve zeminde birikir; ateş ve kıvılcımdan uzak durulmalıdır.
 
 @ mt075 bakim
 ? Aracın günlük kontrollerinden biri aşağıdakilerden hangisidir?
@@ -629,16 +629,16 @@ light: airbag
 
 @ mt078 bakim
 ? Aracın kullanım kılavuzunda belirtilen aralıklarla bakım yaptırılmasının en önemli yararı nedir?
-+ Arızaların önceden tespit edilip güvenli sürüş sağlanması
-- Aracın renginin değişmesi
-- Hız sınırının yükselmesi
-- Muayene zorunluluğunun kalkması
++ Arızaların büyümeden fark edilmesi
+- Aracın yasal hız sınırının yükselmesi
+- Muayene zorunluluğunun ortadan kalkması
+- Lastiklerin hiç aşınmaması
 ! Düzenli bakım güvenliği artırır, yakıt tüketimini ve çevre kirliliğini azaltır.
 
 @ mt079 bakim
 ? Motor soğukken ilk çalıştırıldığında yapılması doğru olan hangisidir?
-+ Kısa süre sonra düşük devirle yumuşak şekilde hareket etmek
-- Hemen tam gaz vermek
++ Düşük devirle, yumuşak biçimde hareket etmek
+- Hemen tam gaz vererek motoru ısıtmak
 - Uzun süre yüksek devirde bekletmek
 - Kontağı art arda açıp kapatmak
 ! Soğuk yağ parçalara tam ulaşmadan yüksek devir aşınmayı artırır.
@@ -650,3 +650,545 @@ light: airbag
 - Direksiyon sistemi
 - Süspansiyon sistemi
 ! Tam elektrikli araçta içten yanmalı motor olmadığından yakıt ve egzoz sistemi yoktur.
+
+@ mt081 motor
+? Piston segmanlarının temel görevi aşağıdakilerden hangisidir?
++ Yanma odasının sızdırmazlığını sağlamak
+- Supapların açılma zamanını ayarlamak
+- Yakıtı silindirlere eşit püskürtmek
+- Soğutma suyunu motorda dolaştırmak
+! Segmanlar piston ile silindir arasını kapatır. Aşınırlarsa motor güçten düşer ve yağ yakmaya başlar.
+
+@ mt082 motor
+? Volanın motordaki görevi aşağıdakilerden hangisidir?
++ Krank milinin düzenli dönmesini sağlamak
+- Yağı karterden emip motora basmak
+- Silindirlere giren havayı süzmek
+- Egzoz gazlarını dışarı yönlendirmek
+! Volan, iş zamanında aldığı hareketi depolayıp diğer zamanlarda geri verir. Marş motoru da ilk hareketi volan dişlisine verir.
+
+@ mt083 motor
+? Motorun, araç dururken ve gaz pedalına basılmazken en düşük devirde çalışmasına ne denir?
++ Rölanti
+- Avans
+- Vuruntu
+- Kavrama
+! Rölantide gereksiz bekleme yakıt harcar ve havayı kirletir. Rölanti düzensizse motor kontrol ettirilmelidir.
+
+@ mt084 motor
+? Silindir kapak contası yanan bir motorda aşağıdakilerden hangisi görülebilir?
++ Soğutma suyunun yağa karışması
+- Lastiklerin ortadan aşınması
+- Farların daha parlak yanması
+- Direksiyonda boşluk oluşması
+! Conta, silindir kapağı ile blok arasında sızdırmazlık sağlar. Yanarsa su eksilir, yağa su karışabilir ve motor hararet yapar.
+
+@ mt085 motor
+? Turbo (aşırı doldurma) sisteminin görevi nedir?
++ Silindirlere daha fazla hava göndermek
+- Egzoz gazındaki kurumu yakmak
+- Motor yağını soğutup süzmek
+- Yakıt deposunun basıncını düşürmek
+! Turbo, egzoz gazının gücüyle döner ve havayı sıkıştırarak motora gönderir. Böylece motorun gücü artar.
+
+@ mt086 yaglama
+? Motor yağını karterden emip motor parçalarına basınçla gönderen parça hangisidir?
++ Yağ pompası
+- Devirdaim pompası
+- Yakıt pompası
+- Yağ çubuğu
+! Yağ pompası çalışmazsa yağ basıncı düşer, parçalar yağsız kalır ve motor kısa sürede hasar görür.
+
+@ mt087 yaglama
+? Yağ çubuğundaki yağın sütlü kahve renginde ve köpüklü olması neyi düşündürür?
++ Yağa su karıştığını
+- Yağın yeni değiştirildiğini
+- Yağ filtresinin yeni olduğunu
+- Yağın seviyesinin doğru olduğunu
+! Su karışan yağ yağlama özelliğini kaybeder. Araç kullanılmadan servise başvurulmalıdır.
+
+@ mt088 yaglama
+? Motora konulacak yağın türü ve kalınlığı neye göre seçilmelidir?
++ Araç üreticisinin kullanım kılavuzunda verdiği değere
+- Piyasadaki en ucuz ya da en pahalı ürün olmasına
+- Aracın dış rengine ve kapı sayısına
+- Lastiğin ebadına ve hava basıncına
+! Yağın kalınlığı (viskozitesi) motora uygun değilse soğukta yağlama gecikir veya sıcakta yağ filmi zayıflar.
+
+@ mt089 yaglama
+? Park yerinden ayrılırken aracın altında taze yağ birikintisi gören sürücü ne yapmalıdır?
++ Yağ seviyesini kontrol edip sızıntıyı gidertmelidir
+- Birikintiyi silip yolculuğa normal şekilde devam etmelidir
+- Motoru yüksek devirde çalıştırıp sızıntıyı kurutmalıdır
+- Yağ çubuğunu çıkarıp aracı çubuksuz kullanmalıdır
+! Sızıntı conta, keçe veya karter tapasından olabilir. Yağ seviyesi düşükken motor çalıştırılmamalıdır.
+
+@ mt090 sogutma
+? Motorda ısınan soğutma suyunun ısısını havaya vererek soğumasını sağlayan parça hangisidir?
++ Radyatör
+- Termostat
+- Karter
+- Manifold
+! Sıcak su radyatörün ince kanallarından geçerken hava akımıyla soğur. Petekler kirlenip tıkanırsa motor hararet yapar.
+
+@ mt091 sogutma
+? Soğutma suyu seviyesi en güvenli şekilde ne zaman kontrol edilir?
++ Motor soğukken
+- Uzun yoldan hemen sonra
+- Hararet ışığı yanarken
+- Motor yüksek devirdeyken
+! Seviye, genleşme kabındaki MIN ve MAX çizgileri arasında olmalıdır. Eksikse uygun antifrizli karışım eklenir.
+
+@ mt092 sogutma
+? Termostat sürekli açık kalırsa ne olur?
++ Motor geç ısınır ve yakıt tüketimi artar
+- Motor çok çabuk ısınır ve hararet yapar
+- Akü şarj olmaz ve kırmızı ışık yanar
+- Fren pedalı sertleşir ve durma mesafesi uzar
+! Su sürekli radyatörde dolaştığı için motor çalışma sıcaklığına geç ulaşır. Kapalı kalan termostat ise hararete yol açar.
+
+@ mt093 sogutma
+? Aşağıdakilerden hangisi hava soğutmalı motorda bulunmaz?
++ Radyatör
+- Piston
+- Karter
+- Silindir
+! Hava soğutmalı motorlarda ısı, silindirlerin çevresindeki kanatçıklardan havaya verilir; soğutma suyu ve radyatör yoktur.
+
+@ mt094 elektrik
+? Akü gerilimini, bujide kıvılcım oluşturacak yüksek gerilime çeviren parça hangisidir?
++ Ateşleme (endüksiyon) bobini
+- Şarj dinamosu (alternatör)
+- Voltaj regülatörü
+- Marş motoru
+! Bobin, akünün 12 voltluk gerilimini binlerce volta yükseltir. Bu gerilim buji tırnakları arasında kıvılcım oluşturur.
+
+@ mt095 elektrik
+? Benzinli motorda bujilerden birinin ateşleme yapmaması neye yol açar?
++ Motorun sarsıntılı ve düzensiz çalışmasına
+- Lastik hava basınçlarının yükselmesine
+- Fren hidroliğinin eksilmesine
+- Soğutma suyunun donmasına
+! Bir silindirde yanma olmayınca motor tekler, çekişten düşer ve yakıt tüketimi artar.
+
+@ mt096 elektrik
+? Akü kutup başlarında oksitlenme (beyaz-yeşil tabaka) görülürse ne yapılmalıdır?
++ Kutup başları temizlenip sıkıca takılmalıdır
+- Üzerine antifriz dökülüp beklenmelidir
+- Kutup başları gevşek bırakılmalıdır
+- Daha yüksek amperli sigorta takılmalıdır
+! Oksitlenme akımın geçişini zorlaştırır. Temizlikten sonra kutup başlarına ince bir vazelin tabakası sürülebilir.
+
+@ mt097 elektrik
+? Motor çalışırken yeniden marş yapılırsa ne olur?
++ Marş ve volan dişlileri zarar görebilir
+- Akü iki kat hızlı şarj olur
+- Motorun rölanti devri kalıcı olarak düşer
+- Yağ basıncı yükselerek motoru korur
+! Dönmekte olan volana marş dişlisi çarpar. Motor çalışır çalışmaz kontak anahtarı bırakılmalıdır.
+
+@ mt098 elektrik
+? Fren pedalına basıldığı hâlde fren lambalarının hiçbiri yanmıyorsa öncelikle ne kontrol edilmelidir?
++ Sigorta ve fren lambası şalteri
+- Hava filtresi ve buji
+- Radyatör ve termostat
+- Amortisör ve yaylar
+! Fren lambası yanmayan araç, arkadan çarpma riskini artırır. Arıza giderilmeden yola çıkılmamalıdır.
+
+@ mt099 elektrik
+? Çok soğuk havalarda marşın zayıflamasının başlıca nedeni nedir?
++ Akünün verebileceği gücün azalması
+- Lastik diş derinliğinin artması
+- Soğutma suyunun hızla kaynaması
+- Fren hidroliğinin tükenmesi
+! Soğukta akü performansı düşer, yağ da koyulaşıp motorun dönmesini zorlaştırır. Kıştan önce akü kontrol ettirilmelidir.
+
+@ mt100 elektrik
+? Far ayarının gereğinden yüksek olması hangi sakıncayı doğurur?
++ Karşıdan gelen sürücünün gözünün kamaşması
+- Akünün kısa sürede tamamen boşalması
+- Farların gündüz kendiliğinden sönmesi
+- Motorun daha fazla ısınması
+! Çok yüksek ayar başkalarının gözünü alır, çok alçak ayar ise görüş mesafesini kısaltır. Yük durumu da far yüksekliğini etkiler.
+
+@ mt101 yakit
+? Yakıtı yanma için ince zerreler hâlinde püskürten parça hangisidir?
++ Enjektör
+- Supap
+- Buji
+- Karter
+! Enjektörler tıkanır ya da bozulursa yanma kötüleşir, motor düzensiz çalışır ve yakıt tüketimi artar.
+
+@ mt102 yakit
+? Yakıt filtresinin tıkanması aşağıdakilerden hangisine yol açar?
++ Motorun çekişten düşmesine ve teklemesine
+- Akünün aşırı şarj olmasına ve ısınmasına
+- Fren pedalının kendiliğinden inmesine
+- Direksiyonun bir yana çekmesine
+! Filtre, yakıttaki kir ve suyu tutar. Tıkanınca motora yeterli yakıt gitmez; bakım aralığında değiştirilmelidir.
+
+@ mt103 yakit
+? Yakıtı tamamen biten bir dizel araçta, yakıt konulduktan sonra motor çalışmıyorsa en olası neden nedir?
++ Yakıt sistemine hava girmesi
+- Bujilerin kıvılcım çakmaması
+- Radyatörün suyla dolu olması
+- Lastiklerin havasının inmesi
+! Dizel yakıt sistemine giren hava, yakıtın enjektörlere ulaşmasını engeller. Sistemin havası alınmalıdır.
+
+@ mt104 yakit
+? Çok soğuk bölgelerde dizel araçlarda kışlık motorin kullanılmasının nedeni nedir?
++ Motorinin soğukta akıcılığını koruması
+- Motorun buji ateşlemesine geçmesi
+- Yağ değişimine gerek kalmaması
+- Soğutma suyunun donmasının önlenmesi
+! Yazlık motorin çok düşük sıcaklıkta koyulaşıp filtreyi tıkayabilir. Kışlık motorin daha düşük sıcaklığa dayanır.
+
+@ mt105 yakit
+? LPG deposunun tamamen doldurulmayıp bir miktar boşluk bırakılmasının nedeni nedir?
++ Isınan sıvı gazın genleşmesine yer bırakmak
+- Aracın toplam ağırlığını yasal sınırda tutmak
+- Gazın kokusunun dışarı çıkmasını sağlamak
+- Benzin deposunun dolmasını kolaylaştırmak
+! Sıvı LPG sıcaklık arttıkça genleşir. Depodaki valf bu yüzden dolumu belirli bir oranda keser.
+
+@ mt106 fren
+? Hidrolik frenlerde pedala uygulanan kuvveti tekerleklerdeki fren düzenine ne iletir?
++ Fren hidroliği
+- Motor yağı
+- Soğutma suyu
+- Çelik zincir
+! Sıvılar sıkıştırılamadığı için basıncı iletir. Sızıntı olursa basınç düşer ve fren zayıflar.
+
+@ mt107 fren
+? Disk frende yavaşlama nasıl sağlanır?
++ Balataların dönen diski iki yandan sıkmasıyla
+- Balataların kampananın iç yüzeyine açılmasıyla
+- Lastiğin havasının kısmen boşaltılmasıyla
+- Şaftın vites kutusundan ayrılmasıyla
+! Kampanalı frende ise pabuçlar açılarak kampananın iç yüzeyine sürtünür. Disk frenler ısıyı daha kolay atar.
+
+@ mt108 fren
+? Derin su birikintisinden geçen sürücü frenlerin etkisini geri kazanmak için ne yapmalıdır?
++ Güvenli bir yerde düşük hızda frene hafifçe basmalıdır
+- El frenini çekili bırakarak yüksek hızda ilerlemelidir
+- Kontağı kapatıp aracı kendi hâline bırakmalıdır
+- Hızlanıp ani fren yaparak suyu atmalıdır
+! Islanan balata ve diskin tutuşu azalır. Hafif frenleme oluşan ısıyla yüzeyleri kurutur.
+
+@ mt109 fren
+? Motoru çalışmayan bir araç çekilirken fren pedalının sertleşmesinin nedeni nedir?
++ Fren servosunun destek vermemesi
+- Fren balatalarının yeni takılmış olması
+- Lastik diş derinliğinin fazla olması
+- Fren lambalarının sönük olması
+! Servo, pedala uygulanan kuvveti artırır ve gücünü çalışan motordan alır. Motor durunca pedala çok daha kuvvetli basmak gerekir.
+
+@ mt110 fren
+? Fren yapıldığında araç bir yana çekiyorsa neden ne olabilir?
++ Tekerleklerdeki fren kuvvetinin eşit olmaması
+- Motor yağının üst çizgide olması
+- Yakıt deposunun yarıya inmesi
+- Kabin hava filtresinin kirlenmesi
+! Bir taraftaki balatanın yağlanması veya fren düzeninin sıkışması buna yol açar. Lastik basınçları da kontrol edilmelidir.
+
+@ mt111 fren
+? Fren hidroliği neden belirli aralıklarla değiştirilir?
++ Zamanla nem çekip özelliğini kaybettiği için
+- Rengi açılıp görünmez hâle geldiği için
+- Balataları kalınlaştırıp ağırlaştırdığı için
+- Motor yağıyla birlikte yanıp azaldığı için
+! Nem alan hidroliğin kaynama noktası düşer. Frenler ısındığında buhar oluşur ve pedal boşa gidebilir.
+
+@ mt112 lastik
+? Yanağında "205/55 R 16" yazan lastikte 16 sayısı neyi belirtir?
++ Jant çapını (inç)
+- Lastiğin taban genişliğini (cm)
+- Diş derinliğini (mm)
+- Tavsiye edilen hava basıncını
+! 205 lastiğin mm olarak genişliğini, 55 yanak yüksekliğinin genişliğe oranını (%), R ise radyal yapıyı gösterir.
+
+@ mt113 lastik
+? Yanağında balon (şişlik) oluşan lastik için ne yapılmalıdır?
++ Lastik değiştirilmelidir
+- Lastiğin havası artırılmalıdır
+- Şişlik iğneyle söndürülmelidir
+- Lastik arka tekerleğe alınıp kullanılmalıdır
+! Şişlik, lastiğin iç yapısının koptuğunu gösterir. Böyle bir lastik seyir hâlinde aniden patlayabilir.
+
+@ mt114 lastik
+? Lastik yanağındaki DOT kodunun sonunda "3523" yazıyorsa lastik ne zaman üretilmiştir?
++ 2023 yılının 35. haftasında
+- 2035 yılının 23. haftasında
+- 35 Mart 2023 tarihinde
+- 2023 yılından 35 ay önce
+! Dört rakamın ilk ikisi üretim haftasını, son ikisi yılı gösterir. Lastik, dişleri iyi görünse de yaşlandıkça sertleşir.
+
+@ mt115 lastik
+? İnce tip (geçici kullanımlık) yedek lastik takılan araç nasıl kullanılmalıdır?
++ Üzerinde yazan hız sınırı aşılmadan en yakın lastikçiye kadar
+- Normal lastikten farkı olmadığı için her hızda ve sürekli
+- Yalnızca otoyolda ve yüksek hızda
+- Yeni lastik eskiyene kadar aylarca
+! Geçici yedek lastiğin yol tutuşu ve dayanımı sınırlıdır. İlk fırsatta normal lastik takılmalıdır.
+
+@ mt116 lastik
+? Lastik yanağında ok işareti ve "ROTATION" yazısı bulunması ne anlama gelir?
++ Lastik ok yönünde dönecek şekilde takılmalıdır
+- Lastik yalnızca yedek tekerlek olarak kullanılabilir
+- Lastiğin havası ok yönünde boşaltılmalıdır
+- Lastik sadece arka aksa takılabilir
+! Yönlü desenler suyu dışarı atacak biçimde tasarlanır. Ters takılırsa ıslak zeminde yol tutuşu azalır.
+
+@ mt117 lastik
+? Aynı aks (dingil) üzerindeki iki lastik nasıl olmalıdır?
++ Ebatları ve desenleri aynı olmalıdır
+- Biri yazlık, diğeri kışlık olmalıdır
+- Sağdaki daha geniş olmalıdır
+- Hava basınçları belirgin farklı olmalıdır
+! Farklı lastikler farklı tutunur; araç frende ve virajda dengesini kaybedebilir.
+
+@ mt118 aktarma
+? Vites kutusunun görevi aşağıdakilerden hangisidir?
++ Motorun gücünü yol ve hız koşullarına göre ayarlamak
+- Yolun durumuna göre lastiklerin havasını ayarlamak
+- Motor sıcaklığını istenen değerde tutmak
+- Akünün gerilimini yükseltmek
+! Küçük vitesler çekiş gücü, büyük vitesler hız sağlar. Geri hareket de vites kutusuyla elde edilir.
+
+@ mt119 aktarma
+? Gaza basıldığında motor devri yükseliyor fakat araç aynı ölçüde hızlanmıyorsa en olası neden nedir?
++ Debriyajın kaçırması
+- Akünün boşalması
+- Rot ayarının bozulması
+- Egzozun soğuk olması
+! Aşınan veya yağlanan debriyaj balatası kayar ve motorun gücünü tam iletemez.
+
+@ mt120 aktarma
+? Yokuş çıkarken motor zorlanıp devri düşüyorsa sürücü ne yapmalıdır?
++ Bir küçük vitese geçmelidir
+- Bir büyük vitese geçmelidir
+- Vitesi boşa alıp beklemelidir
+- El frenini kademeli çekmelidir
+! Yüksek viteste düşük devir motoru zorlar ve vuruntuya yol açar. Küçük vites çekiş gücünü artırır.
+
+@ mt121 aktarma
+? Otomatik vitesli araçta "P" konumu ne zaman kullanılır?
++ Araç tamamen durduktan sonra park ederken
+- Yokuş aşağı inerken yakıt tasarrufu için
+- Hareket hâlinde hızlı yavaşlamak için
+- Kırmızı ışığa yaklaşırken araç yuvarlanırken
+! P konumu aktarmayı kilitler. Araç hareket hâlindeyken seçilirse aktarma organları zarar görür. Park freni de ayrıca çekilir.
+
+@ mt122 aktarma
+? Otomatik vitesli araçta "D" konumundan "R" konumuna geçmeden önce ne yapılmalıdır?
++ Frene basılıp aracın tam durması beklenmelidir
+- Gaza basılıp motor devri yükseltilmelidir
+- Araç yavaşça ileri giderken kol çekilmelidir
+- Kontak kapatılıp yeniden açılmalıdır
+! Araç ilerlerken geri vitese geçmek vites kutusuna zarar verir ve aracın beklenmedik hareketine yol açar.
+
+@ mt123 aktarma
+? Arkadan itişli araçta vites kutusundan çıkan hareketi diferansiyele ileten parça hangisidir?
++ Şaft
+- Aks
+- Volan
+- Rot kolu
+! Şaft, uçlarındaki mafsallar sayesinde sarsıntılı yolda da hareketi kesintisiz iletir.
+
+@ mt124 suspansiyon
+? Tümsekten geçen aracın uzun süre yaylanmaya devam etmesi neyi gösterir?
++ Amortisörlerin görevini yapmadığını
+- Yayların yeni değiştirildiğini
+- Lastiklerin kışlık olduğunu
+- Motorun rölantide olduğunu
+! Sağlam amortisör salınımı hemen durdurur. Zayıf amortisörde lastiğin yolla teması azalır.
+
+@ mt125 suspansiyon
+? Direksiyon boşluğunun normalden fazla olması aşağıdakilerden hangisinden kaynaklanabilir?
++ Rot başlarının aşınmasından
+- Silecek lastiğinin sertleşmesinden
+- Yakıt filtresinin yenilenmesinden
+- Yağ filtresinin tıkanmasından
+! Boşluk arttıkça araç direksiyona geç tepki verir. Direksiyon düzeni gecikmeden kontrol ettirilmelidir.
+
+@ mt126 suspansiyon
+? Hidrolik direksiyonlu araçta direksiyon ağırlaştıysa öncelikle ne kontrol edilmelidir?
++ Direksiyon hidroliği seviyesi
+- Fren balatalarının kalınlığı
+- Soğutma suyunun antifriz oranı
+- Bujilerin tırnak aralığı
+! Hidrolik eksilir veya pompanın kayışı koparsa destek kaybolur. Direksiyon yine döner ama daha çok kuvvet ister.
+
+@ mt127 egzoz
+? Dizel araçlardaki partikül filtresinin görevi nedir?
++ Egzoz gazındaki kurumu tutmak
+- Motora giren havadaki tozu tutmak
+- Yakıttaki suyu ayırmak
+- Kabine giren polenleri süzmek
+! Filtrede biriken kurum, sıcaklık yükseldiğinde yakılarak temizlenir. Sürekli kısa mesafe kullanımı filtrenin tıkanmasına yol açabilir.
+
+@ mt128 gosterge
+? Şekildeki gösterge ışığı yanıyorsa aşağıdakilerden hangisi doğrudur?
+light: sisarka
++ Arka sis lambası açıktır
+- Uzun farlar açıktır
+- Fren lambası ampulü yanmıştır
+- Geri vites lambası açıktır
+! Arka sis lambası çok parlaktır. Görüş düzelince kapatılmazsa arkadaki sürücünün gözünü alır.
+
+@ mt129 gosterge
+? Şekildeki gösterge ışığı hangi lambaların açık olduğunu bildirir?
+light: sison
++ Ön sis lambalarının
+- Uzun farların
+- Dörtlü ikaz lambalarının
+- İç aydınlatma lambalarının
+! Ön sis lambaları aracın hemen önünü ve yol kenarını aydınlatır. Görüş normale dönünce kapatılmalıdır.
+
+@ mt130 gosterge
+? Hızlanırken şekildeki ışığın yanıp sönmesi neyi bildirir?
+light: esp
++ Denge ya da patinaj kontrolünün devreye girdiğini
+- Motor yağının kritik seviyenin altına indiğini
+- Lastiklerden birinin havasının tamamen boşaldığını
+- Fren balatalarının değişme zamanının geldiğini
+! Işık zeminin kaygan olduğunu haber verir; gaz azaltılmalıdır. Sürekli yanıyorsa sistem kapalı ya da arızalıdır.
+
+@ mt131 gosterge
+? Yola çıkmadan önce şekildeki uyarı ışığı yanıyorsa sürücü ne yapmalıdır?
+light: kapi
++ Kapı ve bagajın tam kapandığını kontrol etmelidir
+- Emniyet kemerini çözüp yeniden takmalıdır
+- Motor yağını tamamlayıp yeniden marş yapmalıdır
+- Işığın sönmesi için hızını artırmalıdır
+! Tam kapanmamış kapı seyir hâlinde açılabilir. Araç bütün kapılar kapandıktan sonra hareket ettirilmelidir.
+
+@ mt132 gosterge
+? Şekildeki gösterge yanıp sönüyorsa hangi lambalar çalışmaktadır?
+light: dortlu
++ Sağ ve sol sinyal lambalarının tümü
+- Yalnızca sağ taraftaki sinyal lambaları
+- Fren ve geri vites lambaları
+- Uzun farlar ve sis lambaları
+! Dörtlü ikaz, arıza ve tehlike durumlarında diğer sürücüleri uyarmak için kullanılır.
+
+@ mt133 gosterge
+? Şekildeki uyarı ışığı yandığında sürücünün yapması gereken nedir?
+light: yakit
++ En yakın istasyondan yakıt almak
+- Motora yağ eklemek
+- Motoru hemen durdurup soğumasını beklemek
+- Radyatöre su eklemek
+! Işık, yakıtın yedek seviyeye indiğini gösterir. Yakıtın seyir hâlinde bitmesi aracı yolda tehlikeli biçimde bırakabilir.
+
+@ mt134 gosterge
+? Gösterge panelindeki devir saati (takometre) neyi gösterir?
++ Motorun dakikadaki devir sayısını
+- Aracın saatteki hızını
+- Aracın toplam gittiği yolu
+- Motorun çalışma sıcaklığını
+! Sürücü vites değiştirme zamanını devir saatinden izleyebilir. İbre kırmızı bölgeye sokulmamalıdır.
+
+@ mt135 bakim
+? Yağmurlu havada camların içi buğulandığında ne yapılmalıdır?
++ Hava cama yönlendirilip klima ya da buğu çözücü çalıştırılmalıdır
+- İç hava dolaşımı sürekli açık tutulup camlar tamamen kapatılmalıdır
+- Ön cam dıştan silecekle daha hızlı silinmelidir
+- Camın iç yüzeyine su sıkılmalıdır
+! Klima havanın nemini alır. İç hava dolaşımı açık kalırsa nem içeride birikir ve buğu artar.
+
+@ mt136 bakim
+? Kışın cam yıkama suyu deposuna ne konulmalıdır?
++ Donmaya dayanıklı cam suyu
+- Yalnızca saf su
+- Fren hidroliği
+- Akü asidi
+! Donan su, depoya ve fıskiyelere zarar verir, ihtiyaç anında cam temizlenemez.
+
+@ mt137 bakim
+? Klima ve havalandırmadan kabine gelen hava azaldı ve kötü kokuyorsa öncelikle ne kontrol edilmelidir?
++ Polen (kabin) filtresi
+- Yağ filtresi
+- Yakıt filtresi
+- Katalitik konvertör
+! Polen filtresi kabine giren havadaki toz ve poleni tutar. Tıkanırsa hava akışı azalır, camlar daha kolay buğulanır.
+
+@ mt138 hibrit
+? Elektrikli ve hibrit araçlarda rejeneratif frenleme ne sağlar?
++ Yavaşlarken oluşan enerjinin bataryaya geri kazandırılmasını
+- Fren sistemine hiçbir zaman ihtiyaç duyulmamasını
+- Bataryanın sürüş sırasında soğuk havayla temizlenmesini
+- Fren lambalarının daha az elektrik harcamasını
+! Yavaşlarken elektrik motoru jeneratör gibi çalışır. Ani duruşlar için normal fren sistemi yine gereklidir.
+
+@ mt139 hibrit
+? Hibrit araç aşağıdakilerden hangisidir?
++ İçten yanmalı motor ile elektrik motorunu birlikte kullanan araç
+- Yalnızca bataryadan aldığı elektrikle çalışan ve egzozu olmayan araç
+- Hem benzin hem LPG ile çalışan araç
+- Hem yolcu hem yük taşıyabilen araç
+! Hibrit araçta iki güç kaynağı duruma göre ayrı ayrı ya da birlikte çalışır. Özellikle şehir içinde yakıt tasarrufu sağlar.
+
+@ mt140 hibrit
+? Elektrikli araçlarda çoğunlukla turuncu renkli olan kalın kablolar için hangisi doğrudur?
++ Yüksek gerilim taşır, bunlara dokunulmamalıdır
+- Radyo anteni kablosudur, sökülmesi zararsızdır
+- Takviye kablosudur, sürücü kullanabilir
+- Cam suyu hortumudur, elle sıkılabilir
+! Bu sistemdeki işlemler yalnızca eğitimli personel tarafından yapılır. Kazadan sonra da açıkta kalan kablolara dokunulmaz.
+
+@ mt141 hibrit
+? Elektrikli araçların düşük hızda çok sessiz olması nedeniyle sürücü özellikle neye dikkat etmelidir?
++ Yayaların aracı fark etmeyebileceğine
+- Motorun durmuş olabileceğine
+- Farların kendiliğinden söneceğine
+- Fren mesafesinin sıfıra ineceğine
+! Özellikle görme engelliler ve çocuklar araç sesine güvenir. Yaya bölgelerinde ve park yerlerinde daha dikkatli olunmalıdır.
+
+@ mt142 hibrit
+? Elektrikli araçta çok soğuk havanın etkisi aşağıdakilerden hangisidir?
++ Menzilin kısalması
+- Menzilin iki katına çıkması
+- Egzoz dumanının artması
+- Motor yağının donması
+! Soğukta batarya verimi düşer, ısıtma da enerji harcar. Yolculuk planı ve şarj buna göre yapılmalıdır.
+
+@ mt143 destek
+? Şerit takip desteği açık olan araçta sürücü nasıl davranmalıdır?
++ Eli direksiyonda, dikkati yolda olmalıdır
+- Direksiyonu tamamen araca bırakmalıdır
+- Şerit değiştirirken sinyal vermeyi bırakmalıdır
+- Telefonla ilgilenerek dinlenmelidir
+! Sistem yalnızca yardımcıdır; silik çizgi, kar veya yoğun yağmurda şeridi göremeyebilir. Sorumluluk sürücüdedir.
+
+@ mt144 destek
+? Uyarlanabilir (adaptif) hız sabitleyici, normal hız sabitleyiciden farklı olarak ne yapar?
++ Öndeki araca göre hızı ayarlayıp mesafeyi korur
+- Hız sınırını sürücünün isteğine göre yükseltir
+- Kırmızı ışıkta geçiş önceliği sağlar
+- Yakıt bitince aracı elektrikle sürer
+! Normal hız sabitleyici yalnızca seçilen hızı korur. İki sistemde de sürücü her an fren yapmaya hazır olmalıdır.
+
+@ mt145 destek
+? Hız sabitleyicinin kullanılması hangi durumda uygun değildir?
++ Yol karlı, buzlu ya da çok ıslakken
+- Yol kuru, düz ve trafik seyrekken
+- Otoyolda sabit hızla gidilirken
+- Hava açık ve görüş genişken
+! Kaygan yolda sistem hızı korumak için güç vermeye devam eder ve tekerlekler patinaj yapabilir.
+
+@ mt146 destek
+? Otomatik acil fren sisteminin amacı nedir?
++ Çarpışma tehlikesinde sürücüyü uyarıp gerekirse fren yapmak
+- Park hâlindeki aracın frenini belirli aralıklarla kontrol etmek
+- Takip mesafesi bırakma gereğini ortadan kaldırmak
+- Fren balatalarının aşınmasını tamamen önlemek
+! Sistem çarpışmayı önleyebilir ya da şiddetini azaltabilir, fakat her durumda çalışması garanti değildir.
+
+@ mt147 destek
+? Yokuş kalkış desteği ne işe yarar?
++ Fren bırakıldığında aracın geri kaymasını kısa süre önler
+- Yokuş boyunca aracı sürücü gaz vermeden yukarı çıkarır
+- Park hâlindeki aracı saatlerce el freni olmadan tutar
+- Yokuş aşağı inerken vitesi kendiliğinden boşa alır
+! Destek yalnızca birkaç saniye sürer. Sürücü bu sürede gaza basarak hareket etmeli, park ederken el frenini çekmelidir.

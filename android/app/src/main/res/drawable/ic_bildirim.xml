@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ufka uzanan yol ve orta şerit. Durum çubuğu simgesi tek renk olmak zorunda. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M8.5,3h7L21,21H3ZM11.4,5.5v3h1.2v-3ZM11.2,11v3.5h1.6V11ZM11,17v4h2v-4Z"/>
+</vector>
