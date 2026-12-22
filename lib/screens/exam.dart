@@ -202,7 +202,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
               onPressed: () => Navigator.pop(c, _FinishChoice.firstBlank),
               child: const Text('İlk boş soruya git'),
             ),
-          FilledButton(onPressed: () => Navigator.pop(c, _FinishChoice.finish), child: const Text('Devam et')),
+          FilledButton(onPressed: () => Navigator.pop(c, _FinishChoice.finish), child: const Text('Evet, bitir')),
         ],
       ),
     );

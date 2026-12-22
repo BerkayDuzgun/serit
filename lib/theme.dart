@@ -33,6 +33,7 @@ ThemeData buildTheme(Brightness b) {
     onSurface: dark ? const Color(0xFFE8ECF1) : Yol.asfalt,
     onSurfaceVariant: dark ? const Color(0xFFA9B4C2) : const Color(0xFF566273),
     surfaceContainerLowest: dark ? const Color(0xFF1B222C) : Colors.white,
+    surfaceContainerHigh: dark ? const Color(0xFF232C38) : const Color(0xFFE9EDF1),
     surfaceContainerHighest: dark ? const Color(0xFF2A3340) : const Color(0xFFE2E7ED),
     outline: dark ? const Color(0xFF4C586A) : const Color(0xFFB4BDC9),
     outlineVariant: dark ? const Color(0xFF2F3947) : const Color(0xFFD9DFE6),
@@ -50,6 +51,7 @@ ThemeData buildTheme(Brightness b) {
     labelLarge: base.labelLarge!.copyWith(fontSize: 16, fontWeight: FontWeight.w600, letterSpacing: 0),
   );
   final shape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(12));
+  final dialogColor = cs.brightness == Brightness.dark ? cs.surfaceContainerHigh : cs.surface;
   return ThemeData(
     useMaterial3: true,
     colorScheme: cs,
@@ -77,6 +79,20 @@ ThemeData buildTheme(Brightness b) {
           color: st.contains(WidgetState.selected) ? cs.onPrimaryContainer : cs.onSurfaceVariant)),
     ),
     dividerTheme: DividerThemeData(color: cs.outlineVariant, space: 1, thickness: 1),
+    // Koyu temada pencere, arkasındaki sayfadan açık tonla ayrılır.
+    dialogTheme: DialogThemeData(
+      backgroundColor: dialogColor,
+      surfaceTintColor: Colors.transparent,
+      titleTextStyle: tt.titleLarge,
+      contentTextStyle: tt.bodyLarge,
+    ),
+    datePickerTheme: DatePickerThemeData(backgroundColor: dialogColor, surfaceTintColor: Colors.transparent),
+    timePickerTheme: TimePickerThemeData(backgroundColor: dialogColor),
+    bottomSheetTheme: BottomSheetThemeData(
+      backgroundColor: dialogColor,
+      modalBackgroundColor: dialogColor,
+      surfaceTintColor: Colors.transparent,
+    ),
     snackBarTheme: const SnackBarThemeData(behavior: SnackBarBehavior.floating),
   );
 }
