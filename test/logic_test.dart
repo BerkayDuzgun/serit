@@ -439,6 +439,9 @@ void main() {
     expect(nextReminder(before, t, doneToday: false), DateTime(2026, 12, 31, 20));
     expect(nextReminder(before, t, doneToday: true), DateTime(2027, 1, 1, 20));
     expect(nextReminder(after, t, doneToday: false), DateTime(2027, 1, 1, 20));
+    final all = reminderTimes(before, t, doneToday: true);
+    expect(all.first, DateTime(2027, 1, 1, 20));
+    expect(all.last, DateTime(2027, 1, 14, 20));
   });
 
   group('reklam sınırları', () {

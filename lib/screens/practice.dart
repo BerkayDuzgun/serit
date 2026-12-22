@@ -30,6 +30,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
   final wrong = <Question>[];
   int? selected;
   bool done = false;
+  bool leaving = false;
 
   @override
   void dispose() {
@@ -49,13 +50,17 @@ class _PracticeScreenState extends State<PracticeScreen> {
     if (q.scene != null) return;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (scroll.hasClients) {
-        scroll.animateTo(scroll.position.maxScrollExtent,
-            duration: const Duration(milliseconds: 250), curve: Curves.easeOut);
+        scroll.animateTo(
+          scroll.position.maxScrollExtent,
+          duration: const Duration(milliseconds: 250),
+          curve: Curves.easeOut,
+        );
       }
     });
   }
 
   void _next() {
+    if (selected == null) return;
     if (i + 1 >= widget.questions.length) {
       AppStore.I.sessionFinished();
       setState(() => done = true);
@@ -72,51 +77,55 @@ class _PracticeScreenState extends State<PracticeScreen> {
   Widget build(BuildContext context) {
     if (widget.questions.isEmpty) {
       return Scaffold(
-          appBar: AppBar(title: Text(widget.title)),
-          body: const Center(child: Text('Burada henüz soru yok.')));
+        appBar: AppBar(title: Text(widget.title)),
+        body: const Center(child: Text('Burada henüz soru yok.')),
+      );
     }
     if (done) return _summary(context);
     final q = widget.questions[i];
     return Scaffold(
-      appBar: AppBar(title: Text(widget.title), actions: [
-        QuestionActions(q),
-        const SizedBox(width: 4),
-      ]),
+      appBar: AppBar(title: Text(widget.title), actions: [QuestionActions(q), const SizedBox(width: 4)]),
       body: SafeArea(
         child: PageWidth(
-          child: Column(children: [
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
-              child: Row(children: [
-                Expanded(child: Bar((i + (selected == null ? 0 : 1)) / widget.questions.length)),
-                const SizedBox(width: 12),
-                Text('${i + 1} / ${widget.questions.length}', style: context.t.labelLarge),
-              ]),
-            ),
-            Expanded(
-              child: SingleChildScrollView(
-                controller: scroll,
-                padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
-                child: QuestionCard(
+          child: Column(
+            children: [
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                child: Row(
+                  children: [
+                    Expanded(child: Bar((i + (selected == null ? 0 : 1)) / widget.questions.length)),
+                    const SizedBox(width: 12),
+                    Text('${i + 1} / ${widget.questions.length}', style: context.t.labelLarge),
+                  ],
+                ),
+              ),
+              Expanded(
+                child: SingleChildScrollView(
+                  controller: scroll,
+                  padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+                  child: QuestionCard(
                     key: ValueKey(q.id),
                     q: q,
                     seed: seed,
                     selected: selected,
                     reveal: selected != null,
-                    onSelect: selected == null ? _select : null),
+                    onSelect: selected == null ? _select : null,
+                  ),
+                ),
               ),
-            ),
-            if (selected != null)
+              // Cevaptan önce de yerini korur; çift dokunuş yeni sorunun şıkkına denk gelmez.
               Padding(
                 padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
                 child: SizedBox(
                   width: double.infinity,
                   child: FilledButton(
-                      onPressed: _next,
-                      child: Text(i + 1 >= widget.questions.length ? 'Sonucu gör' : 'Sonraki soru')),
+                    onPressed: selected == null ? null : _next,
+                    child: Text(i + 1 >= widget.questions.length ? 'Sonucu gör' : 'Sonraki soru'),
+                  ),
                 ),
               ),
-          ]),
+            ],
+          ),
         ),
       ),
     );
@@ -128,33 +137,42 @@ class _PracticeScreenState extends State<PracticeScreen> {
       appBar: AppBar(title: Text(widget.title), automaticallyImplyLeading: false),
       body: SafeArea(
         child: PageWidth(
-          child: ListView(padding: const EdgeInsets.all(16), children: [
-            Text('$n soruda $correct doğru', style: context.t.displaySmall),
-            const SizedBox(height: 14),
-            RoadProgress(correct / n),
-            const SizedBox(height: 14),
-            Text(
+          child: ListView(
+            padding: const EdgeInsets.all(16),
+            children: [
+              Text('$n soruda $correct doğru', style: context.t.displaySmall),
+              const SizedBox(height: 14),
+              RoadProgress(correct / n),
+              const SizedBox(height: 14),
+              Text(
                 wrong.isEmpty
                     ? 'Hepsi doğru.'
                     : '${wrong.length} yanlışın tekrar listene eklendi. Farklı günlerde iki kez doğru yapınca listeden çıkar.',
-                style: context.t.bodyLarge),
-            const SizedBox(height: 24),
-            if (wrong.isNotEmpty) ...[
-              FilledButton(
-                onPressed: () => Navigator.of(context).pushReplacement(MaterialPageRoute<void>(
-                    builder: (_) => PracticeScreen(title: 'Yanlışları tekrar', questions: List.of(wrong)))),
-                child: const Text('Yanlışları şimdi tekrar çöz'),
+                style: context.t.bodyLarge,
               ),
-              const SizedBox(height: 10),
+              const SizedBox(height: 24),
+              if (wrong.isNotEmpty) ...[
+                FilledButton(
+                  onPressed: () => Navigator.of(context).pushReplacement(
+                    MaterialPageRoute<void>(
+                      builder: (_) => PracticeScreen(title: 'Yanlışları tekrar', questions: List.of(wrong)),
+                    ),
+                  ),
+                  child: const Text('Yanlışları şimdi tekrar çöz'),
+                ),
+                const SizedBox(height: 10),
+              ],
+              OutlinedButton(
+                onPressed: () async {
+                  if (leaving) return;
+                  leaving = true;
+                  await Ads.afterSession(n);
+                  if (context.mounted) Navigator.of(context).pop();
+                },
+                child: const Text('Bitir'),
+              ),
             ],
-            OutlinedButton(
-              onPressed: () async {
-                await Ads.afterSession(n);
-                if (context.mounted) Navigator.of(context).pop();
-              },
-              child: const Text('Bitir'),
-            ),
-          ]),
+          ),
         ),
       ),
     );
@@ -168,29 +186,34 @@ class QuestionActions extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
-        listenable: AppStore.I,
-        builder: (context, _) {
-          final fav = AppStore.I.favorites.contains(q.id);
-          return Row(mainAxisSize: MainAxisSize.min, children: [
-            IconButton(
-              tooltip: 'Bu soruda hata bildir',
-              icon: const Icon(Icons.flag_outlined),
-              onPressed: () async {
-                final v = (await PackageInfo.fromPlatform()).version;
-                final ok = await launchUrl(reportUrl(q.id, v), mode: LaunchMode.externalApplication)
-                    .catchError((_) => false);
-                if (!ok && context.mounted) {
-                  ScaffoldMessenger.of(context)
-                      .showSnackBar(SnackBar(content: Text('Tarayıcı açılamadı. Soru kodu: ${q.id}')));
-                }
-              },
-            ),
-            IconButton(
-              tooltip: fav ? 'Favorilerden çıkar' : 'Favorilere ekle',
-              icon: Icon(fav ? Icons.star : Icons.star_border, color: fav ? const Color(0xFFE0A100) : null),
-              onPressed: () => AppStore.I.toggleFavorite(q.id),
-            ),
-          ]);
-        },
+    listenable: AppStore.I,
+    builder: (context, _) {
+      final fav = AppStore.I.favorites.contains(q.id);
+      return Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          IconButton(
+            tooltip: 'Bu soruda hata bildir',
+            icon: const Icon(Icons.flag_outlined),
+            onPressed: () async {
+              final v = (await PackageInfo.fromPlatform()).version;
+              final ok = await launchUrl(
+                reportUrl(q.id, v),
+                mode: LaunchMode.externalApplication,
+              ).catchError((_) => false);
+              if (!ok && context.mounted) {
+                ScaffoldMessenger.of(context)
+                    .showSnackBar(SnackBar(content: Text('Tarayıcı açılamadı. Soru kodu: ${q.id}')));
+              }
+            },
+          ),
+          IconButton(
+            tooltip: fav ? 'Favorilerden çıkar' : 'Favorilere ekle',
+            icon: Icon(fav ? Icons.star : Icons.star_border, color: fav ? const Color(0xFFE0A100) : null),
+            onPressed: () => AppStore.I.toggleFavorite(q.id),
+          ),
+        ],
       );
+    },
+  );
 }

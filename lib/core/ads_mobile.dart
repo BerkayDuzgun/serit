@@ -28,28 +28,46 @@ bool get supported =>
 final ready = ValueNotifier(false);
 InterstitialAd? _loaded;
 
-Future<void> init() async {
-  final done = Completer<void>();
-  void finish() {
-    if (!done.isCompleted) done.complete();
-  }
+bool _starting = false;
 
-  ConsentInformation.instance.requestConsentInfoUpdate(
-    ConsentRequestParameters(),
-    () async {
-      await ConsentForm.loadAndShowConsentFormIfRequired((_) {});
-      finish();
-    },
-    (_) => finish(),
-  );
-  await done.future;
-  if (!await ConsentInformation.instance.canRequestAds()) return;
-  await MobileAds.instance
-      .updateRequestConfiguration(RequestConfiguration(maxAdContentRating: MaxAdContentRating.pg));
-  await MobileAds.instance.initialize();
-  ready.value = true;
-  _loadInterstitial();
+/// Onay bilgisini günceller, gerekirse formu gösterir ve SDK'yı açar. İnternet yoksa sessizce
+/// çıkar; hazır olana kadar yeniden çağrılabilir. Form yalnızca [canShow] izin verirken açılır.
+Future<void> init(bool Function() canShow) async {
+  if (ready.value || _starting) return;
+  _starting = true;
+  try {
+    final info = ConsentInformation.instance;
+    final updated = Completer<void>();
+    info.requestConsentInfoUpdate(ConsentRequestParameters(), updated.complete, (_) => updated.complete());
+    await updated.future;
+    if (await info.getConsentStatus() == ConsentStatus.required) await _askConsent(canShow);
+    if (!await info.canRequestAds()) return;
+    await MobileAds.instance
+        .updateRequestConfiguration(RequestConfiguration(maxAdContentRating: MaxAdContentRating.pg));
+    await MobileAds.instance.initialize();
+    ready.value = true;
+    _loadInterstitial();
+  } catch (e) {
+    debugPrint('Reklam hazırlanamadı: $e');
+  } finally {
+    _starting = false;
+  }
 }
+
+Future<void> _askConsent(bool Function() canShow) {
+  final closed = Completer<void>();
+  ConsentForm.loadConsentForm((form) {
+    // Form inerken kullanıcı soru ekranına geçtiyse sonraki uygun ana kalır.
+    if (!canShow()) {
+      form.dispose();
+      return closed.complete();
+    }
+    form.show((_) => closed.complete());
+  }, (_) => closed.complete());
+  return closed.future;
+}
+
+bool get _foreground => WidgetsBinding.instance.lifecycleState == AppLifecycleState.resumed;
 
 void _loadInterstitial() {
   InterstitialAd.load(
@@ -70,48 +88,66 @@ Future<bool> showInterstitial() async {
     _loadInterstitial();
     return false;
   }
-  final done = Completer<bool>();
-  ad.fullScreenContentCallback = FullScreenContentCallback(
-    onAdDismissedFullScreenContent: (ad) {
-      ad.dispose();
-      _loadInterstitial();
-      done.complete(true);
-    },
-    onAdFailedToShowFullScreenContent: (ad, _) {
-      ad.dispose();
-      _loadInterstitial();
-      done.complete(false);
-    },
-  );
-  await ad.show();
-  return done.future;
+  if (!_foreground) {
+    _loaded = ad;
+    return false;
+  }
+  return _show(ad, (c) => ad.fullScreenContentCallback = c, ad.show).whenComplete(_loadInterstitial);
 }
 
-Future<bool> showRewarded() async {
-  if (!ready.value) return false;
+/// Tam ekran reklamı gösterir; kapanınca true döner. Açılamazsa çağıran ekran beklemede kalmaz.
+Future<bool> _show<T extends Ad>(
+    T ad, void Function(FullScreenContentCallback<T>) listen, Future<void> Function() show) async {
   final done = Completer<bool>();
+  void finish(bool shown) {
+    if (done.isCompleted) return;
+    ad.dispose();
+    done.complete(shown);
+  }
+
+  // Süre yalnızca açılış içindir; izleme süresi sınırlanmaz.
+  final notOpened = Timer(const Duration(seconds: 8), () => finish(false));
+  listen(FullScreenContentCallback(
+    onAdShowedFullScreenContent: (_) => notOpened.cancel(),
+    onAdDismissedFullScreenContent: (_) => finish(true),
+    onAdFailedToShowFullScreenContent: (_, _) => finish(false),
+  ));
+  try {
+    await show();
+  } catch (e) {
+    debugPrint('Reklam açılamadı: $e');
+    finish(false);
+  }
+  return done.future.whenComplete(notOpened.cancel);
+}
+
+/// Kullanıcının isteğiyle açılan ödüllü reklam. Yüklenene kadar başka ekrana geçildiyse gösterilmez.
+Future<bool> showRewarded(bool Function() canShow) async {
+  await init(canShow);
+  if (!ready.value) return false;
+  final loading = Completer<RewardedAd?>();
   await RewardedAd.load(
     adUnitId: _rewardedId,
     request: const AdRequest(),
     rewardedAdLoadCallback: RewardedAdLoadCallback(
-      onAdFailedToLoad: (_) => done.complete(false),
-      onAdLoaded: (ad) {
-        var earned = false;
-        ad.fullScreenContentCallback = FullScreenContentCallback(
-          onAdDismissedFullScreenContent: (ad) {
-            ad.dispose();
-            done.complete(earned);
-          },
-          onAdFailedToShowFullScreenContent: (ad, _) {
-            ad.dispose();
-            done.complete(false);
-          },
-        );
-        ad.show(onUserEarnedReward: (_, _) => earned = true);
+      onAdFailedToLoad: (_) {
+        if (!loading.isCompleted) loading.complete(null);
       },
+      onAdLoaded: (ad) => loading.isCompleted ? ad.dispose() : loading.complete(ad),
     ),
   );
-  return done.future.timeout(const Duration(minutes: 3), onTimeout: () => false);
+  final ad = await loading.future.timeout(const Duration(seconds: 30), onTimeout: () {
+    loading.complete(null);
+    return null;
+  });
+  if (ad == null) return false;
+  if (!canShow() || !_foreground) {
+    await ad.dispose();
+    return false;
+  }
+  var earned = false;
+  await _show(ad, (c) => ad.fullScreenContentCallback = c, () => ad.show(onUserEarnedReward: (_, _) => earned = true));
+  return earned;
 }
 
 Future<bool> privacyOptionsRequired() async =>
@@ -132,10 +168,15 @@ class _Banner extends StatefulWidget {
 class _BannerState extends State<_Banner> {
   BannerAd? ad;
   bool loaded = false;
+  Timer? retry;
 
   @override
   void initState() {
     super.initState();
+    _load();
+  }
+
+  void _load() {
     ad = BannerAd(
       adUnitId: _bannerId,
       size: AdSize.banner,
@@ -146,7 +187,12 @@ class _BannerState extends State<_Banner> {
         },
         onAdFailedToLoad: (a, _) {
           a.dispose();
-          ad = null;
+          if (!mounted) return;
+          setState(() {
+            ad = null;
+            loaded = false;
+          });
+          retry = Timer(const Duration(minutes: 2), _load);
         },
       ),
     )..load();
@@ -154,6 +200,7 @@ class _BannerState extends State<_Banner> {
 
   @override
   void dispose() {
+    retry?.cancel();
     ad?.dispose();
     super.dispose();
   }

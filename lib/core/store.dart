@@ -202,28 +202,38 @@ class AppStore extends ChangeNotifier {
   void _read() {
     final raw = _prefs.getString('state');
     if (raw != null) {
-      try {
-        final j = jsonDecode(raw) as Map<String, dynamic>;
-        DateTime? date(String k) => j[k] == null ? null : DateTime.fromMillisecondsSinceEpoch(j[k]);
-        stats = {for (final e in (j['stats'] as Map).entries) e.key: QStat.fromJson(e.value)};
-        favorites = Set<String>.from(j['fav']);
-        days = Map<String, int>.from(j['days']);
-        exams = [for (final e in j['exams']) ExamRecord.fromJson(e)];
-        readLessons = Set<String>.from(j['read']);
-        knownSigns = Set<String>.from(j['known']);
-        examDate = date('examDate');
-        dailyGoal = j['goal'];
-        themeMode = ThemeMode.values[j['theme']];
-        textScale = (j['scale'] as num).toDouble();
-        onboarded = j['onb'];
-        finishedSessions = j['fin'];
-        lastInterstitial = date('lastAd');
-        adFreeUntil = date('adFree');
-        interstitialDays = Map<String, int>.from(j['adDays']);
-      } catch (e) {
-        // Bozuk kayıt uygulamayı açılamaz hâle getirmesin; kopyası saklanır.
-        _prefs.setString('state_bozuk', raw);
+      var broken = false;
+      void read(void Function() f) {
+        try {
+          f();
+        } catch (_) {
+          broken = true;
+        }
       }
+
+      // Alanlar ayrı okunur: biri bozuksa ötekiler kaybolmaz.
+      var j = const <String, dynamic>{};
+      read(() => j = jsonDecode(raw) as Map<String, dynamic>);
+      if (!broken) {
+        DateTime? date(String k) => j[k] == null ? null : DateTime.fromMillisecondsSinceEpoch(j[k]);
+        read(() => stats = {for (final e in (j['stats'] as Map).entries) e.key: QStat.fromJson(e.value)});
+        read(() => favorites = Set<String>.from(j['fav']));
+        read(() => days = Map<String, int>.from(j['days']));
+        read(() => exams = [for (final e in j['exams']) ExamRecord.fromJson(e)]);
+        read(() => readLessons = Set<String>.from(j['read']));
+        read(() => knownSigns = Set<String>.from(j['known']));
+        read(() => examDate = date('examDate'));
+        read(() => dailyGoal = j['goal']);
+        read(() => themeMode = ThemeMode.values[j['theme']]);
+        read(() => textScale = (j['scale'] as num).toDouble());
+        read(() => onboarded = j['onb']);
+        read(() => finishedSessions = j['fin']);
+        read(() => lastInterstitial = date('lastAd'));
+        read(() => adFreeUntil = date('adFree'));
+        read(() => interstitialDays = Map<String, int>.from(j['adDays']));
+      }
+      // Bozuk kayıt uygulamayı açılamaz hâle getirmesin; kopyası saklanır.
+      if (broken) _prefs.setString('state_bozuk', raw);
     }
     final ex = _prefs.getString('exam');
     if (ex != null) {
@@ -468,6 +478,7 @@ class AppStore extends ChangeNotifier {
     readLessons = {};
     knownSigns = {};
     await saveActiveExam(null);
+    await _prefs.remove('state_bozuk');
     _changed();
     await flush();
   }

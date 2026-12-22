@@ -10,13 +10,15 @@ Ehliyet teorik sınavına hazırlık uygulaması. Bütün sorular açık, üyeli
 
 ## Özellikler
 
-- Sınavla aynı dağılımda denemeler: 50 soru, 45 dakika, geçme notu 70. Vakit azsa 20 soruluk mini sınav
+- 830 açıklamalı soru: trafik 249, ilk yardım 165, araç tekniği 147, trafik adabı 100, levha 169
+- 31 kısa ders
+- Sınavla aynı dağılımda denemeler: 50 soru, 45 dakika, geçme notu 70. 10 sabit deneme, her seferinde yeni deneme ve 20 soruluk mini sınav
 - Her soruda açıklama, yanlışları tekrar çözme ve favoriler
 - Geçiş önceliğini gösteren hareketli kavşaklar
 - Levhalar ve gösterge ışıkları için liste, kart ve test
-- Konu anlatımları ve sınav günü rehberi
+- Sınav günü rehberi
 - Günlük hedef, ilerleme ve geçme tahmini
-- İsteğe bağlı günlük hatırlatma ve elle alınan yedek; ikisi de sunucu kullanmaz
+- İsteğe bağlı günlük hatırlatma ve dosyaya alınan yedek; ikisi de sunucu kullanmaz
 - Koyu tema ve yazı boyutu ayarı
 
 ## Reklam ilkeleri
@@ -49,7 +51,7 @@ Sorular düz metin dosyalarındadır, kod bilmeden de düzeltebilirsin. [Katkı 
 ## Lisans
 
 - Kod: [MIT](LICENSE)
-- Levha görselleri: Wikimedia Commons, CC BY-SA 4.0. Kaynaklar [`KAYNAKLAR.txt`](assets/levhalar/KAYNAKLAR.txt) içinde.
+- Levha görselleri: Wikimedia Commons, çoğu CC BY-SA 4.0. Her görselin sahibi ve lisansı [`KAYNAKLAR.txt`](assets/levhalar/KAYNAKLAR.txt) içinde.
 - Barlow yazı tipi: [SIL Open Font License 1.1](assets/fonts/OFL.txt)
 
 Kişisel verilerle ilgili bilgi: [Gizlilik politikası](PRIVACY.md)

@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:flutter/services.dart' show SystemUiOverlayStyle;
 import 'package:material_ui/material_ui.dart';
 
-import '../core/ads.dart';
 import '../core/store.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -59,7 +58,6 @@ class _OnboardingState extends State<Onboarding> {
         ..dailyGoal = goal
         ..onboarded = true;
     });
-    unawaited(Ads.init());
   }
 
   @override

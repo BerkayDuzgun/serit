@@ -1,3 +1,6 @@
+import 'dart:convert';
+
+import 'package:file_selector/file_selector.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
@@ -49,14 +52,19 @@ class _SettingsScreenState extends State<SettingsScreen> {
     }
   }
 
+  Future<void> _toggleReminder(bool on) async =>
+      _setReminder(on ? await Reminder.savedTime() ?? Reminder.defaultTime : null);
+
   Future<void> _pickReminderTime(TimeOfDay current) async {
     final t = await showTimePicker(context: context, initialTime: current, helpText: 'Hatırlatma saati');
     if (t != null) await _setReminder(t);
   }
 
-  Future<void> _share(String text) async {
+  Future<void> _share(String text) => _send(ShareParams(text: text));
+
+  Future<void> _send(ShareParams params) async {
     try {
-      await SharePlus.instance.share(ShareParams(text: text));
+      await SharePlus.instance.share(params);
     } catch (_) {
       _say('Paylaşım açılamadı.');
     }
@@ -68,17 +76,26 @@ class _SettingsScreenState extends State<SettingsScreen> {
     final share = await showDialog<bool>(
       context: context,
       builder: (c) => AlertDialog(
+        scrollable: true,
         title: const Text('Yedek al'),
         content: const Text(
-            'Cevapların, sınav sonuçların ve ayarların tek bir metne dönüşür. Bu metni kendine gönder veya bir nota kaydet.'),
+            kIsWeb
+            ? 'Cevapların, sınav sonuçların ve ayarların tek bir metne dönüşür. Metnin tamamını bir dosyaya veya nota kaydet.'
+            : 'Cevapların, sınav sonuçların ve ayarların tek bir dosyaya yazılır. Dosyayı Drive\'a kaydet veya kendine gönder.'),
         actions: [
           TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('Panoya kopyala')),
-          if (!kIsWeb) FilledButton(onPressed: () => Navigator.pop(c, true), child: const Text('Paylaş')),
+          if (!kIsWeb) FilledButton(onPressed: () => Navigator.pop(c, true), child: const Text('Dosyayı paylaş')),
         ],
       ),
     );
     if (share == null) return;
-    if (share) return _share(text);
+    if (share) {
+      final d = DateTime.now().toIso8601String().substring(0, 10);
+      return _send(ShareParams(
+        files: [XFile.fromData(utf8.encode(text), mimeType: 'text/plain')],
+        fileNameOverrides: ['serit-yedek-$d.txt'],
+      ));
+    }
     try {
       await Clipboard.setData(ClipboardData(text: text));
       _say('Yedek panoya kopyalandı.');
@@ -88,16 +105,42 @@ class _SettingsScreenState extends State<SettingsScreen> {
   }
 
   Future<void> _restore() async {
+    final fromFile = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        scrollable: true,
+        title: const Text('Yedeği geri yükle'),
+        content: const Text('Yedek dosyanı seç. Yedeği metin olarak kopyaladıysan panodan da alabilirsin.'),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('Panodan al')),
+          FilledButton(onPressed: () => Navigator.pop(c, true), child: const Text('Dosya seç')),
+        ],
+      ),
+    );
+    if (fromFile == null) return;
     final BackupData b;
     try {
-      b = Backup.parse((await Clipboard.getData(Clipboard.kTextPlain))?.text ?? '');
+      final String text;
+      if (fromFile) {
+        // Bazı uygulamalar dosya türünü değiştirdiği için tür süzgeci yok; içerik zaten denetleniyor.
+        final file = await openFile();
+        if (file == null) return;
+        if (await file.length() > 5 << 20) throw const FormatException();
+        text = await file.readAsString();
+      } else {
+        text = (await Clipboard.getData(Clipboard.kTextPlain))?.text ?? '';
+      }
+      b = Backup.parse(text);
     } catch (_) {
-      return _say('Panoda geçerli bir yedek yok. Yedek metninin tamamını kopyalayıp yeniden dene.');
+      return _say(fromFile
+          ? 'Bu dosya geçerli bir Şerit yedeği değil.'
+          : 'Panoda geçerli bir yedek yok. Yedek metninin tamamını kopyalayıp yeniden dene.');
     }
     if (!mounted) return;
     final ok = await showDialog<bool>(
       context: context,
       builder: (c) => AlertDialog(
+        scrollable: true,
         title: const Text('Yedek geri yüklensin mi?'),
         content: Text('${trDate(b.date)} tarihli yedekte ${b.questions} çözülmüş soru ve ${b.exams} sınav sonucu var. '
             'Bu cihazdaki çalışma verilerinin yerine geçer. Geri alınamaz.'),
@@ -118,7 +161,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   Future<void> _adFree() async {
     setState(() => loadingAd = true);
-    final ok = await Ads.watchForAdFree();
+    final ok = await Ads.watchForAdFree(() => mounted && ModalRoute.of(context)!.isCurrent);
     if (!mounted) return;
     setState(() => loadingAd = false);
     _say(ok ? '24 saat boyunca reklam görmeyeceksin.' : 'Şu an reklam yüklenemedi. Biraz sonra yeniden dene.');
@@ -128,6 +171,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
     final ok = await showDialog<bool>(
       context: context,
       builder: (c) => AlertDialog(
+        scrollable: true,
         title: const Text('Çalışma verileri silinsin mi?'),
         content: const Text('Cevapların, yanlışların, favorilerin ve sınav sonuçların silinir. Geri alınamaz.'),
         actions: [
@@ -183,7 +227,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         title: const Text('Günlük hatırlatma'),
                         subtitle: const Text('Hedefini tamamladığın gün gelmez'),
                         value: time != null,
-                        onChanged: (on) => _setReminder(on ? Reminder.defaultTime : null),
+                        onChanged: (on) => _toggleReminder(on),
                       ),
                       if (time != null) ...[
                         const Divider(),
@@ -264,7 +308,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   const Divider(),
                   ListTile(
                       title: const Text('Yedeği geri yükle'),
-                      subtitle: const Text('Önce yedek metnini kopyala'),
                       trailing: const Icon(Icons.chevron_right),
                       onTap: _restore),
                   const Divider(),

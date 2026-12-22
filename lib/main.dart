@@ -5,7 +5,6 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import 'core/ads.dart';
 import 'core/backup.dart';
 import 'core/reminder.dart';
 import 'core/store.dart';
@@ -25,7 +24,7 @@ Future<void> main() async {
   final prefs = await SharedPreferences.getInstance();
   AppStore.I = AppStore(prefs, await QuestionBank.load());
   runApp(const SeritApp());
-  unawaited(Reminder.start(prefs, doneToday: _goalReached));
+  unawaited(Reminder.start(doneToday: _goalReached));
 }
 
 bool get _goalReached => AppStore.I.solvedToday >= AppStore.I.dailyGoal;
@@ -55,8 +54,6 @@ class _SeritAppState extends State<SeritApp> with WidgetsBindingObserver {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     Backup.restored.addListener(_onRestored);
-    // Tanıtım ekranı reklam izni penceresiyle bölünmesin.
-    if (AppStore.I.onboarded) unawaited(Ads.init());
   }
 
   @override
@@ -70,6 +67,7 @@ class _SeritAppState extends State<SeritApp> with WidgetsBindingObserver {
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.paused || state == AppLifecycleState.hidden) AppStore.I.flush();
     if (state == AppLifecycleState.paused) unawaited(Reminder.refresh(doneToday: _goalReached));
+    if (state == AppLifecycleState.resumed) unawaited(Reminder.start(doneToday: _goalReached));
   }
 
   @override
@@ -91,7 +89,10 @@ class _SeritAppState extends State<SeritApp> with WidgetsBindingObserver {
         builder: (context, child) {
           final mq = MediaQuery.of(context);
           final scale = (mq.textScaler.scale(16) / 16 * s.textScale).clamp(0.85, 2.0);
-          return MediaQuery(data: mq.copyWith(textScaler: TextScaler.linear(scale)), child: child!);
+          return AnnotatedRegion<SystemUiOverlayStyle>(
+            value: systemBars(context, context.c.surface),
+            child: MediaQuery(data: mq.copyWith(textScaler: TextScaler.linear(scale)), child: child!),
+          );
         },
         home: s.onboarded ? const HomeShell() : const Onboarding(),
       ),

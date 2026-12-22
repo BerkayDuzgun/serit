@@ -8,8 +8,9 @@ import 'store.dart';
 abstract class Ads {
   static bool get supported => impl.supported;
 
-  static Future<void> init() async {
-    if (supported) await impl.init();
+  /// Hazır olana kadar yeniden çağrılabilir. [canShow] izin formunun açılabileceği anı bildirir.
+  static Future<void> init(bool Function() canShow) async {
+    if (supported) await impl.init(canShow);
   }
 
   /// Sonuç ekranından çıkarken çağrılır; kurallar uygunsa geçiş reklamı gösterir.
@@ -28,9 +29,9 @@ abstract class Ads {
   }
 
   /// Ödüllü reklam; sonuna kadar izlenirse 24 saat reklamsız kullanım verir.
-  static Future<bool> watchForAdFree() async {
+  static Future<bool> watchForAdFree(bool Function() canShow) async {
     if (!supported) return false;
-    final ok = await impl.showRewarded();
+    final ok = await impl.showRewarded(canShow);
     if (ok) AppStore.I.grantAdFree(AdPolicy.rewardAdFree);
     return ok;
   }
