@@ -22,7 +22,7 @@ SystemUiOverlayStyle systemBars(BuildContext context, Color navBar) {
   );
 }
 
-/// İlk açılış: tanıtım, reklam sözü, sınav tarihi ve günlük hedef.
+/// İlk açılış: tanıtım, özellikler, reklam sözü, sınav tarihi ve günlük hedef.
 class Onboarding extends StatefulWidget {
   const Onboarding({super.key});
   @override
@@ -30,7 +30,7 @@ class Onboarding extends StatefulWidget {
 }
 
 class _OnboardingState extends State<Onboarding> {
-  static const pageCount = 3;
+  static const pageCount = 4;
 
   final pages = PageController();
   int page = 0;
@@ -95,6 +95,7 @@ class _OnboardingState extends State<Onboarding> {
                     onPageChanged: (i) => setState(() => page = i),
                     children: [
                       const _IntroPage(),
+                      const _FeaturesPage(),
                       const _PromisePage(),
                       _PlanPage(
                         date: date,
@@ -205,7 +206,7 @@ class _IntroPageState extends State<_IntroPage> {
 
   @override
   Widget build(BuildContext context) => _PageBody(title: 'Ehliyet sınavına görerek hazırlan', children: [
-        Text('Çözümlü sorular, deneme sınavları, ders özetleri ve trafik levhaları tek yerde.',
+        Text('Kim önce geçer? Animasyonlu sorularda kavşağı izler, doğru sırayı görürsün.',
             style: context.t.bodyLarge),
         const SizedBox(height: 20),
         Text('Eşit kavşakta sağdan gelen önce geçer', style: context.t.titleMedium),
@@ -221,6 +222,41 @@ class _IntroPageState extends State<_IntroPage> {
           ),
         ),
       ]);
+}
+
+/// Uygulamada neler olduğunu kısaca gösterir.
+class _FeaturesPage extends StatelessWidget {
+  const _FeaturesPage();
+
+  @override
+  Widget build(BuildContext context) {
+    Widget row(Widget glyph, String title, String text) => Padding(
+          padding: const EdgeInsets.symmetric(vertical: 10),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            glyph,
+            const SizedBox(width: 16),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(title, style: context.t.titleMedium),
+                const SizedBox(height: 2),
+                Text(text, style: context.soft),
+              ]),
+            ),
+          ]),
+        );
+    return _PageBody(title: 'Önce öğren, sonra çöz', children: [
+      row(const SignGlyph(Icons.menu_book, shape: GlyphShape.dikdortgen), 'Konu konu ilerle',
+          'Kısa anlatımı oku ya da dinle, ardından 10 soruluk testlerle pekiştir.'),
+      row(const SignGlyph(Icons.timer_outlined), 'Her gün yeni bir sınav',
+          'Günün sınavı, numaralı denemeler ve kısa mini sınavlar.'),
+      row(const SignGlyph(Icons.priority_high, shape: GlyphShape.ucgen, color: Yol.kirmizi),
+          'Levhalar ve göstergeler', 'Kartlarla ezberle, testle dene.'),
+      row(const SignGlyph(Icons.replay, shape: GlyphShape.sekizgen, color: Yol.kirmizi), 'Yanlışların kaybolmaz',
+          'Yanlış yaptığın sorular zamanı gelince yeniden karşına çıkar.'),
+      row(const SignGlyph(Icons.directions_car, shape: GlyphShape.dikdortgen, color: Color(0xFFA85510)),
+          'Direksiyon sınavı da var', 'Yazılı sınavdan sonraki adım için hazırlık notları.'),
+    ]);
+  }
 }
 
 class _PromisePage extends StatelessWidget {
@@ -249,7 +285,7 @@ class _PromisePage extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 16),
         child: Column(children: [
           row(Icons.do_not_disturb_on_outlined, 'Soru ve ders ekranı reklamsız',
-              'Reklam yalnızca ana sayfalarda ve bazı testlerin bitiminde çıkar.'),
+              'Reklam yalnızca ana sayfalarda, listelerde ve bazı testlerin bitiminde çıkar.'),
           const Divider(),
           row(Icons.lock_open_outlined, 'Abonelik ve üyelik yok',
               'Bütün sorular ve denemeler herkese açık. Ücretli bölüm yok.'),

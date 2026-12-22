@@ -1,0 +1,139 @@
+# "@ kimlik Başlık | açıklama" kategori, "+ başlık" ve altındaki satır taktik, "? ön yüz" ve "= arka yüz" ezber kartı
+
+@ once Sınavdan önce | Çalışma düzeni ve son günler
++ Önce derse bak, sonra soru çöz
+Bilmediğin konudan art arda soru çözmek yanlışı ezberletir. Kısa dersi oku, hemen ardından aynı konudan 10 soru çöz.
++ Süreyi soru sayısına göre böl
+Sınavda 23 trafik, 12 ilk yardım, 9 araç tekniği, 6 trafik adabı sorusu var. Çalışma saatini de buna yakın dağıt.
++ Yanlışına bir gün sonra dön
+Aynı gün tekrar çözmek kolay gelir, çünkü cevabı hatırlarsın. Ertesi gün doğru yapıyorsan gerçekten öğrenmişsindir.
++ Yanlışın nedenini tek cümleyle yaz
+"Durma ile duraklamayı karıştırdım" gibi. Birkaç gün sonra listende aynı iki üç cümlenin tekrarlandığını göreceksin. Asıl çalışman gereken onlar.
++ Az ama her gün
+Günde 20 dakika, haftada bir gün üç saatten daha kalıcıdır. Aralıklı tekrar unutmayı yavaşlatır.
++ Sesli anlat
+Konuyu bilmeyen birine anlatır gibi yüksek sesle söyle. Takıldığın yer, bilmediğin yerdir.
++ Şıkları kapatıp cevapla
+Soruyu oku, cevabı aklından söyle, sonra şıklara bak. Tanıdık gelen şıkka kapılmadığını böyle anlarsın.
++ En az üç tam deneme çöz
+50 soruyu 45 dakikada, ara vermeden bitir. Dikkatin kaçıncı soruda düştüğünü sınavdan önce gör.
++ Hedefini 40 doğruya koy
+Geçmek için 35 doğru gerekir. Denemelerde 40 ve üzerini tutturmak, sınav heyecanı için pay bırakır.
++ Son gün yeni konu açma
+Yalnızca yanlışlarına, sayılara ve levhalara bak. Geç saate kadar çalışmak yerine uyu.
++ Çantanı akşamdan hazırla
+Kimliğin ve fotoğraflı giriş belgen bir arada dursun. Kimliğinin süresini birkaç hafta önceden kontrol et.
+
+@ aninda Sınav anında | Süre, okuma ve eleme
++ Üç tur yap
+İlk turda bildiklerini işaretle. İkinci turda düşündürenlere dön. Son turda boş kalan olmadığını kontrol et.
++ Süreyi üç noktada kontrol et
+Soru başına yaklaşık 54 saniye düşer. 15. dakikada 17, 30. dakikada 34 soru civarındaysan rahatsın. Saate her soruda bakma.
++ Soru kökünü iki kez oku
+"Yanlıştır", "değildir", "yasaktır", "zorunda değildir" sözcükleri cevabı tersine çevirir. İkinci okumada yalnızca bu sözcüğü ara.
++ Olumsuz soruda şıklara D ve Y koy
+"Hangisi yanlıştır?" sorusunda her şık için içinden "doğru" veya "yanlış" de. Tek kalan "yanlış" cevabındır.
++ İki şıkkı ele, kalanı karşılaştır
+Dört şık arasında kararsız kalmak yerine önce açıkça yanlış ikisini at. Kalan ikisinin farkı tek bir sözcüktür, onu bul.
++ "Her zaman" ve "asla" sözcüklerinde dur
+Kesin ifade çoğu zaman bir istisnayı atlar. Ama kural gerçekten kesinse doğrudur: kırmızıda her zaman durulur.
++ Boş bırakma
+Yanlış cevap puanı düşürmez. Hiç bilmiyorsan bile bir şık işaretle.
++ İlk cevabını nedensiz değiştirme
+Yalnızca soruyu yanlış okuduğunu fark ettiysen ya da yeni bir bilgi hatırladıysan değiştir.
++ Şekilli soruda önce şekle bak
+Levhanın biçimini, kavşakta araçların geldiği yönü ve sinyalini belirle. Şıklara ondan sonra geç.
++ Takılınca nefes al, sonraki soruya geç
+Bir soruda iki dakika harcamak iki kolay soruyu götürür. Cevabı sonraki sorular da hatırlatabilir.
++ Bitirmeden önce onayı bekle
+Sistem sınavı bitirmek için iki kez onay ister. Süren varsa önce boş sorulara dön, onaydan sonra geri dönüş yoktur.
+
+@ karisan En çok karıştırılanlar | Birbirine benzeyen kavramlar
++ Durma, duraklama, park
+Durma trafik zorunluluğudur. Duraklama yolcu, yük veya en çok 5 dakikalık bekleme içindir. Bunun dışındaki bırakma parktır.
++ Geçiş hakkı, geçiş üstünlüğü
+Hak herkes içindir ve sırayı belirler. Üstünlük yalnızca görevdeki belirli araçlarındır.
++ Tek çizgi, çarpı
+Mavi zeminde tek çapraz çizgi park yasağı, çarpı duraklama ve park yasağıdır. Çizgi arttıkça yasak artar.
++ Yaya geçidinin üçgeni ve dörtgeni
+Üçgen "yaklaşıyorsun" der, mavi dörtgen "geçit burada" der.
++ Bayılma, koma, şok
+Bayılma kısa sürer ve kişi kendine gelir. Komada uyaranlara yanıt uzun süre yoktur. Şokta sorun dolaşımdadır: nabız hızlı ve zayıf, cilt soğuk ve nemlidir.
++ Kırık, çıkık, burkulma
+Kemik bozulduysa kırık. Eklem kalıcı ayrıldıysa çıkık. Bir anlığına ayrılıp yerine döndüyse burkulma.
++ Yılan, arı, akrep
+Yılan sokmasında buz konmaz. Arı ve akrepte soğuk uygulanır. Hiçbirinde kesilmez ve emilmez.
++ Akü ışığı, akü arızası değildir
+Seyir hâlinde yanıyorsa önce şarj sistemini düşün: alternatör veya kayış.
++ Balans, rot
+Belirli hızda titriyorsa balans. Bir yana çekiyorsa rot ayarı veya lastik basıncı.
++ Kaynar radyatör, düşük yağ basıncı
+İkisinde de güvenli yerde durup motoru kapat. Radyatör kapağı sıcakken açılmaz, sıcak motora soğuk su dökülmez.
++ Empati, diğerkâmlık
+Empati anlamaktır, diğerkâmlık karşılık beklemeden yardım etmektir. Soru bir eylem anlatıyorsa ikincisini düşün.
++ Kural, adap
+Kuralın yaptırımı vardır. Adap gönüllü ve ahlakidir.
+
+@ kartlar Sayılar ve ezber kartları | Dokun, cevabı gör
++ Beşleri birlikte öğren
+Yangın musluğuna 5 metre, yerleşim içinde kavşağa duraklama 5 metre, çekme mesafesi en fazla 5 metre, duraklama en çok 5 dakika.
++ Hızları 20'şer artır
+Otomobil için 50, 90, 110, 130. İlk adım 40, sonraki adımlar 20'şerdir.
++ Takip mesafesini yarıya böl
+Hızın yarısı kadar metre: 80 km/saatte 40 metre. Ölçemiyorsan 2 saniye say.
++ 30'a 2'yi bir kalıp gibi söyle
+Otuz bası, iki solunum, dakikada 100-120. Üçünü tek cümlede tekrarla.
+? Yerleşim yeri içinde otomobil için genel hız sınırı kaçtır?
+= 50 km/saat
+? Bölünmüş yolda otomobil için azami hız kaçtır?
+= 110 km/saat
+? 90 km/saat hızda takip mesafesi en az kaç metredir?
+= 45 metre
+? Kavşağa kaç metre kala şerit değiştirilmez?
+= Yerleşim içinde 30, dışında 150 metre
+? Taşıt durağı levhasına kaç metre mesafede park edilmez?
+= 15 metre
+? Hususi otomobilde alkol sınırı kaçtır?
+= 0,50 promil. Aday sürücüde ve ticari araçta 0,20
+? Reflektör kaç metreden görülebilmelidir?
+= 150 metre
+? Uzun ve kısa far en az kaç metreyi aydınlatır?
+= Uzun 100, kısa 25 metre
+? Yetişkinde nabız ve solunum sayısı kaçtır?
+= Dakikada 60-100 nabız, 12-20 solunum
+? Yetişkinde kalp basısı derinliği kaçtır?
+= 5-6 cm
+? Şok pozisyonunda ayaklar kaç santimetre kaldırılır?
+= 30 cm
+? Zehir danışma ve acil yardım numaraları nedir?
+= 114 ve 112
+? Otomobil lastiğinde en az diş derinliği kaçtır?
+= 1,6 mm
+? Marşa bir seferde en fazla kaç saniye basılır?
+= 10-15 saniye
+? Freni bozuk araç kaç km hızla çekilir?
+= En fazla 15 km/saat
+
+@ dersler Ders ders ipuçları | Her derste neye bakmalı?
++ Trafik: levhada biçim, sonra renk
+Üçgen uyarır. Kırmızı kenarlı daire yasaklar. Mavi daire zorunlu kılar. Mavi dörtgen bilgi verir. Tanımadığın levhada bile iki şıkkı böyle elersin.
++ Trafik: kavşakta sabit sıra
+Görevli, ışık, levha, geçiş üstünlüğü olan araç, raylı araç, ana yol, düz giden, sağdan gelen. Şekle her zaman bu sırayla bak.
++ Trafik: kendini mavi arabaya koyma
+Şekildeki her aracı ayrı ayrı düşün: sağında kim var, kime yol veriyor? Önünde kimse kalmayan ilk geçer.
++ İlk yardım: önce güvenlik
+"İlk olarak ne yapılır?" sorusunda olay yeri güvenliği henüz sağlanmadıysa cevap odur. Sonra 112, sonra uygulama.
++ İlk yardım: yapma listesi
+İlaç verme, batan cismi çıkarma, kırığı oturtma, bilinci kapalıya içecek verme, zehirleneni kusturma. Bu beş madde pek çok yanlış şıkkı eler.
++ İlk yardım: solunumu sor
+Bilinç kapalı ve solunum varsa yan yatır. Solunum yoksa temel yaşam desteğine başla. İki durumu ayıran tek soru budur.
++ Araç tekniği: parçayı göreviyle eşle
+Parça adını değil, fiilini ezberle: alternatör şarj eder, marş motoru ilk hareketi verir, termostat suyun yolunu açar, diferansiyel farkı dengeler.
++ Araç tekniği: ışığın rengi
+Kırmızı dur, sarı kontrol ettir, yeşil ve mavi bilgi demektir. Şıklardan ikisi böyle düşer.
++ Araç tekniği: duman rengi
+Mavi yağ, siyah yakıt, yoğun beyaz su. Üç renk, üç kelime.
++ Trafik adabı: sakin olan şıkkı ara
+Cevap çoğunlukla sabırlı, saygılı ve tehlikeyi azaltan davranıştır. Korna, selektör ve hız içeren şıklara şüpheyle yaklaş.
++ Trafik adabı: kavramı cümlede bul
+"Kendini onun yerine koyarak" empati, "denetleyen yokken" öz denetim, "karşılık beklemeden" diğerkâmlıktır.

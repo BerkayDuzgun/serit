@@ -10,14 +10,15 @@ Ehliyet teorik sınavına hazırlık uygulaması. Bütün sorular açık, üyeli
 
 ## Özellikler
 
-- 830 açıklamalı soru: trafik 249, ilk yardım 165, araç tekniği 147, trafik adabı 100, levha 169
-- 31 kısa ders
-- Sınavla aynı dağılımda denemeler: 50 soru, 45 dakika, geçme notu 70. 10 sabit deneme, her seferinde yeni deneme ve 20 soruluk mini sınav
+- 2107 açıklamalı soru: trafik 807 (102 hareketli sahne), ilk yardım 405, araç tekniği 367, trafik adabı 250, levha 278
+- 54 kısa ders, "önce öğren sonra çöz" akışı ve 10 soruluk konu testleri
+- Sınavla aynı dağılımda denemeler: 50 soru, 45 dakika, geçme notu 70. 30 sabit deneme, her gün yeni bir sınav, her seferinde yeni deneme ve 20 soruluk mini sınav
 - Her soruda açıklama, yanlışları tekrar çözme ve favoriler
-- Geçiş önceliğini gösteren hareketli kavşaklar
+- Geçiş önceliği, sollama, yaya geçidi, park ve daha fazlası için hareketli sorular
 - Levhalar ve gösterge ışıkları için liste, kart ve test
-- Sınav günü rehberi
-- Günlük hedef, ilerleme ve geçme tahmini
+- Sınav günü rehberi, sınav taktikleri ve direksiyon sınavı rehberi
+- Levha, ders ve sorularda arama; Türkçe sesli okuma
+- Günlük hedef, rozetler, ilerleme ve geçme tahmini
 - İsteğe bağlı günlük hatırlatma ve dosyaya alınan yedek; ikisi de sunucu kullanmaz
 - Koyu tema ve yazı boyutu ayarı
 
@@ -26,6 +27,7 @@ Ehliyet teorik sınavına hazırlık uygulaması. Bütün sorular açık, üyeli
 Gelir yalnızca reklamdan gelir. Soru, sınav ve ders ekranlarında reklam yoktur.
 
 - Banner yalnızca ana sekmelerin altında, ilk test bittikten sonra görünür.
+- Reklam kutusu yalnızca liste ve sonuç sayfalarının en sonunda durur.
 - Geçiş reklamı yalnızca sonuç ekranından çıkarken gösterilebilir. İlk 3 testte ve 20 sorudan kısa testlerde çıkmaz. İki reklam arasında en az 12 dakika olur, günde en çok 4 kez gösterilir.
 - İsteyen bir ödüllü reklam izleyip bütün reklamları 24 saat kapatabilir.
 

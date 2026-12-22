@@ -34,3 +34,35 @@ const dashLights = <DashLight>[
       'Uzağı gösteren farlar açıktır. Karşıdan araç gelirken kısa fara geç.'),
   DashLight('sinyal', 'Sinyal', LightLevel.bilgi, 'Dönüş sinyali çalışıyor.'),
 ];
+
+/// `assets/sorular/motor.txt` içinde sorusu bulunmayan göstergeler: doğru cevap ve üç çeldirici.
+const _lightOptions = <String, List<String>>{
+  'kisafar': [
+    'Kısa farların açık olduğunu',
+    'Uzun farların açık olduğunu',
+    'Arka sis lambasının açık olduğunu',
+    'Bir far ampulünün yandığını',
+  ],
+  'sinyal': [
+    'Dönüş sinyalinin çalıştığını',
+    'Dört tekerlekten çekişin devrede olduğunu',
+    'Yolun ilerisinde kavşak bulunduğunu',
+    'Direksiyonun ortada olmadığını',
+  ],
+};
+
+/// Yazılı soruların hiç sormadığı gösterge ışıkları için sorular. [written] içinde görseli geçen
+/// ışık atlanır, böylece aynı soru iki kez çıkmaz.
+List<Question> lightQuestions([Iterable<Question> written = const []]) => [
+      for (final l in dashLights)
+        if (_lightOptions[l.id] case final options? when written.every((q) => q.light != l.id))
+          Question(
+            id: 'li_${l.id}',
+            topic: Topic.motor,
+            sub: 'gosterge',
+            text: 'Bu uyarı ışığı neyi bildirir?',
+            light: l.id,
+            options: options,
+            explanation: l.description,
+          ),
+    ];

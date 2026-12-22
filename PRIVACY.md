@@ -20,6 +20,10 @@ Android yedeklemesi açıksa sistem bu verileri kendi Google hesabına yedekleye
 
 Yedek dışa aktarmayı yalnızca sen başlatırsın. Yedek geliştiriciye gönderilmez. Onu başka bir uygulamaya kopyalar, kaydeder veya paylaşırsan o uygulamanın gizlilik kuralları geçerli olur. Yedekte çalışma geçmişin, sınav tarihin ve ayarların bulunur.
 
+## Sesli okuma
+
+Dinle düğmesi, telefonunda kurulu metin okuma motorunu kullanır. Okunacak soru veya ders metni bu motora verilir; motorun kendi gizlilik kuralları geçerlidir. Geliştiriciye bir şey gönderilmez.
+
 ## Reklamlar
 
 Android ve iOS sürümleri Google AdMob ile reklam gösterir. AdMob; reklam göstermek, ölçmek ve kötüye kullanımı önlemek için şu verileri toplayıp işleyebilir:

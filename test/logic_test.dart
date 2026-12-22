@@ -10,6 +10,7 @@ import 'package:serit/core/readiness.dart';
 import 'package:serit/core/reminder.dart';
 import 'package:serit/core/store.dart';
 import 'package:serit/data/bank.dart';
+import 'package:serit/data/guide_text.dart';
 import 'package:serit/data/lessons.dart';
 import 'package:serit/data/lights.dart';
 import 'package:serit/data/models.dart';
@@ -22,6 +23,7 @@ QuestionBank loadBank() => QuestionBank([
       for (final t in Topic.values)
         for (final f in t.files) ...parseQuestions(File('assets/sorular/$f.txt').readAsStringSync(), t),
       ...signQuestions(),
+      ...signMeaningQuestions(),
     ]);
 
 void main() {
@@ -73,6 +75,16 @@ void main() {
       for (final t in Topic.values) {
         expect(l.where((e) => e.topic == t), isNotEmpty);
       }
+      for (final e in l) {
+        expect(e.subs, isNotEmpty, reason: e.id);
+        for (final s in e.subs) {
+          expect(bank.all.any((q) => q.topic == e.topic && q.sub == s), isTrue, reason: '${e.id} $s');
+        }
+      }
+    });
+    test('taktikler ve direksiyon rehberi okunuyor', () {
+      expect(parseTactics(File('assets/rehber/taktikler.txt').readAsStringSync()), hasLength(5));
+      expect(parseDriving(File('assets/rehber/direksiyon.txt').readAsStringSync()), hasLength(10));
     });
   });
 
@@ -128,7 +140,7 @@ void main() {
       }
     });
     test('tür dağılımları resmî tabloyla ve geçme sınırıyla uyumlu', () {
-      for (final k in [ExamKind.yeni, ExamKind.sabit]) {
+      for (final k in [ExamKind.yeni, ExamKind.sabit, ExamKind.gunun]) {
         expect(k.total, examQuestionCount);
         for (final t in Topic.values) {
           expect(k.counts[t], t.examCount);
@@ -178,7 +190,7 @@ void main() {
                     options: const ['a', 'b', 'c', 'd'],
                     explanation: ''),
           ]);
-      final a = synthetic(230), b = synthetic(1100);
+      final a = synthetic(700), b = synthetic(1100);
       final all = <String>[];
       for (var no = 1; no <= fixedExamCount; no++) {
         final ids = [for (final q in a.buildFixedExam(no)) q.id];

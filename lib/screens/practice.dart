@@ -12,11 +12,14 @@ import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/question_card.dart';
 
-/// Anında geri bildirimli alıştırma. Bu ekranda reklam gösterilmez.
+/// Anında geri bildirimli alıştırma. Soru çözülürken reklam gösterilmez; özetin sonunda tek alan vardır.
 class PracticeScreen extends StatefulWidget {
-  const PracticeScreen({super.key, required this.title, required this.questions});
+  const PracticeScreen({super.key, required this.title, required this.questions, this.onFinished});
   final String title;
   final List<Question> questions;
+
+  /// Son soru da cevaplanıp özete geçilirken bir kez çağrılır.
+  final void Function(int correct, int total)? onFinished;
 
   @override
   State<PracticeScreen> createState() => _PracticeScreenState();
@@ -49,7 +52,10 @@ class _PracticeScreenState extends State<PracticeScreen> {
     // Sahne sorularında animasyon görünür kalsın diye kaydırılmaz.
     if (q.scene != null) return;
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (scroll.hasClients) {
+      if (!mounted || !scroll.hasClients) return;
+      if (MediaQuery.disableAnimationsOf(context)) {
+        scroll.jumpTo(scroll.position.maxScrollExtent);
+      } else {
         scroll.animateTo(
           scroll.position.maxScrollExtent,
           duration: const Duration(milliseconds: 250),
@@ -60,10 +66,11 @@ class _PracticeScreenState extends State<PracticeScreen> {
   }
 
   void _next() {
-    if (selected == null) return;
+    if (selected == null || done) return;
     if (i + 1 >= widget.questions.length) {
-      AppStore.I.sessionFinished();
       setState(() => done = true);
+      widget.onFinished?.call(correct, widget.questions.length);
+      AppStore.I.sessionFinished();
       return;
     }
     if (scroll.hasClients) scroll.jumpTo(0);
@@ -78,7 +85,16 @@ class _PracticeScreenState extends State<PracticeScreen> {
     if (widget.questions.isEmpty) {
       return Scaffold(
         appBar: AppBar(title: Text(widget.title)),
-        body: const Center(child: Text('Burada henüz soru yok.')),
+        body: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(24),
+            child: Text(
+              'Burada henüz soru yok. Yanlış yaptığın ve yıldızladığın sorular kendiliğinden eklenir.',
+              textAlign: TextAlign.center,
+              style: context.t.bodyLarge,
+            ),
+          ),
+        ),
       );
     }
     if (done) return _summary(context);
@@ -110,6 +126,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
                     selected: selected,
                     reveal: selected != null,
                     onSelect: selected == null ? _select : null,
+                    instantFeedback: true,
                   ),
                 ),
               ),
@@ -133,24 +150,52 @@ class _PracticeScreenState extends State<PracticeScreen> {
 
   Widget _summary(BuildContext context) {
     final n = widget.questions.length;
+    final s = AppStore.I;
+    final topics = [
+      for (final t in Topic.values)
+        if (widget.questions.any((q) => q.topic == t)) t,
+    ];
+    final wrongIds = {for (final q in wrong) q.id};
+    final goalLeft = s.dailyGoal - s.solvedToday;
     return Scaffold(
       appBar: AppBar(title: Text(widget.title), automaticallyImplyLeading: false),
       body: SafeArea(
         child: PageWidth(
           child: ListView(
-            padding: const EdgeInsets.all(16),
+            padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
             children: [
-              Text('$n soruda $correct doğru', style: context.t.displaySmall),
-              const SizedBox(height: 14),
-              RoadProgress(correct / n),
-              const SizedBox(height: 14),
-              Text(
-                wrong.isEmpty
-                    ? 'Hepsi doğru.'
-                    : '${wrong.length} yanlışın tekrar listene eklendi. Farklı günlerde iki kez doğru yapınca listeden çıkar.',
-                style: context.t.bodyLarge,
+              RoadCard(
+                children: [
+                  Text('$n soruda $correct doğru',
+                      style: context.t.displaySmall!.copyWith(fontSize: 34, color: Yol.cizgi)),
+                  const SizedBox(height: 14),
+                  RoadProgress(correct / n),
+                  const SizedBox(height: 14),
+                  Text(
+                    goalLeft > 0
+                        ? 'Bugün ${s.solvedToday} soru çözdün. Hedefine $goalLeft soru kaldı.'
+                        : 'Bugün ${s.solvedToday} soru çözdün. Günlük hedefin tamam.',
+                    style: context.t.bodyLarge!.copyWith(color: Yol.cizgiSoluk),
+                  ),
+                ],
               ),
-              const SizedBox(height: 24),
+              const SizedBox(height: 12),
+              Panel(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (topics.length > 1)
+                      for (final t in topics) _topicLine(context, t, wrongIds),
+                    Text(
+                      wrong.isEmpty
+                          ? 'Hepsi doğru.'
+                          : '${wrong.length} yanlışın tekrar listene eklendi. Farklı günlerde iki kez doğru yapınca listeden çıkar.',
+                      style: context.t.bodyLarge,
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 16),
               if (wrong.isNotEmpty) ...[
                 FilledButton(
                   onPressed: () => Navigator.of(context).pushReplacement(
@@ -158,25 +203,103 @@ class _PracticeScreenState extends State<PracticeScreen> {
                       builder: (_) => PracticeScreen(title: 'Yanlışları tekrar', questions: List.of(wrong)),
                     ),
                   ),
-                  child: const Text('Yanlışları şimdi tekrar çöz'),
+                  child: const Text('Yanlışları şimdi tekrar çöz', textAlign: TextAlign.center),
                 ),
                 const SizedBox(height: 10),
-              ],
-              OutlinedButton(
-                onPressed: () async {
-                  if (leaving) return;
-                  leaving = true;
-                  await Ads.afterSession(n);
-                  if (context.mounted) Navigator.of(context).pop();
-                },
-                child: const Text('Bitir'),
-              ),
+                OutlinedButton(onPressed: () => _close(context), child: const Text('Bitir')),
+                const SectionTitle('Yanlış yaptıkların'),
+                Panel(
+                  padding: EdgeInsets.zero,
+                  child: Column(
+                    children: [
+                      for (final (k, q) in wrong.indexed) ...[
+                        if (k > 0) const Divider(),
+                        _WrongRow(q),
+                      ],
+                    ],
+                  ),
+                ),
+              ] else
+                FilledButton(onPressed: () => _close(context), child: const Text('Bitir')),
+              const SizedBox(height: 16),
+              const InlineAd(),
             ],
           ),
         ),
       ),
     );
   }
+
+  Widget _topicLine(BuildContext context, Topic t, Set<String> wrongIds) {
+    final qs = widget.questions.where((q) => q.topic == t);
+    final total = qs.length;
+    final ok = qs.where((q) => !wrongIds.contains(q.id)).length;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 14),
+      child: Column(
+        children: [
+          Row(
+            children: [
+              Icon(topicIcon(t), color: context.ders(t), size: 22),
+              const SizedBox(width: 10),
+              Expanded(child: Text(t.title, style: context.t.bodyLarge)),
+              const SizedBox(width: 8),
+              Text('$ok / $total', style: context.t.titleMedium),
+            ],
+          ),
+          const SizedBox(height: 6),
+          Bar(ok / total, color: context.ders(t)),
+        ],
+      ),
+    );
+  }
+
+  Future<void> _close(BuildContext context) async {
+    if (leaving) return;
+    leaving = true;
+    await Ads.afterSession(widget.questions.length);
+    if (context.mounted) Navigator.of(context).pop();
+  }
+}
+
+/// Özetteki yanlış soru: metin, varsa görsel ve doğru cevap.
+class _WrongRow extends StatelessWidget {
+  const _WrongRow(this.q);
+  final Question q;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.all(14),
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        if (q.sign != null) ...[SignImage(q.sign!, size: 48), const SizedBox(width: 12)],
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(q.text, style: context.t.bodyMedium),
+              const SizedBox(height: 6),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Padding(
+                    padding: const EdgeInsets.only(top: 2),
+                    child: Icon(Icons.check_circle, size: 18, color: context.good, semanticLabel: 'Doğru cevap'),
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(q.options[0],
+                        style: context.t.bodyMedium!.copyWith(fontWeight: FontWeight.w600)),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
+      ],
+    ),
+  );
 }
 
 /// Favori ve hata bildirme düğmeleri.

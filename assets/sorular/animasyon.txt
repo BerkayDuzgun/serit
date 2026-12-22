@@ -1,1 +1,829 @@
 # Biçim: CONTRIBUTING.md
+# Animasyonlu sorular. Her soru lib/data/scenes_*.dart içindeki bir sahneyi kullanır.
+# Kurallar: 2918 sayılı Karayolları Trafik Kanunu ve Karayolları Trafik Yönetmeliği.
+
+# --- T kavşak ---
+
+@ an001 kavsak
+? Levhasız T kavşakta mavi araç sola dönecek, kırmızı araç düz gidecektir. İlk geçiş hakkı hangisinindir?
+scene: t_sag
++ Mavinin sağından gelen kırmızı aracın
+- Sola sinyal verdiği için mavi aracın
+- Kavşağa hangisi önce ulaşırsa onun
+- Yolu kavşakta biten mavi aracın
+! Levha ve ışık yoksa sağdan gelen aracın geçiş hakkı vardır. Kırmızı araç hem mavinin sağındadır hem de düz gitmektedir.
+
+@ an002 kavsak
+? Mavi araç tali yoldan gelip sola dönecektir. Kırmızı ve yeşil araçlar ana yoldadır. Doğru geçiş sırası hangisidir?
+scene: t_tali
++ Kırmızı - Yeşil - Mavi
+- Mavi - Kırmızı - Yeşil
+- Yeşil - Mavi - Kırmızı
+- Kırmızı - Mavi - Yeşil
+! Tali yoldan gelen, ana yoldaki bütün araçlara yol verir. Ana yoldaki iki araç kendi şeritlerinde düz gittiği için birbirini engellemez.
+
+@ an003 kavsak
+? Mavi araç sola, tali yola dönmek istiyor. Kırmızı araç karşıdan gelip düz gidiyor. Mavi aracın sürücüsü ne yapmalıdır?
+scene: t_sola
++ Karşıdan gelen aracın geçmesini beklemelidir
+- Sinyal verip kırmızı aracın önünden dönmelidir
+- Kırmızı araca selektör yapıp dönüşe başlamalıdır
+- Kavşağın içinde karşı şeride geçip beklemelidir
+! Sola dönen sürücü, karşıdan gelip düz giden araca yol verir. Sinyal vermek geçiş hakkı kazandırmaz.
+
+@ an004 kavsak
+? Ana yoldaki mavi araç sağa dönecek, tali yoldaki kırmızı araç "Dur" levhasında beklemektedir. Hangisi önce geçer?
+scene: t_anadan
++ Ana yoldaki mavi araç
+- "Dur" levhasında bekleyen kırmızı araç
+- Önce sinyal veren araç
+- Mavi dönüş yaptığı için kırmızı araç
+! "Dur" levhası bulunan yoldaki sürücü tam durur ve ana yoldaki araçlara yol verir. Ana yoldaki aracın dönüş yapması bunu değiştirmez.
+
+# --- Dönel kavşak ---
+
+@ an005 kavsak
+? Dönel kavşaktan ilk çıkışla sağa dönecek mavi araç nasıl hareket etmelidir?
+scene: donel_sag
++ Sağ şeritten girip sağa sinyalle çıkmalıdır
+- Orta adaya en yakın şeride geçip bir tur atmalıdır
+- Sola sinyal verip orta adanın yanından dönmelidir
+- Kavşak içinde durup geri manevra yapmalıdır
+! Dönel kavşakta sağa dönecek sürücü sağ şeridi kullanır, sağa sinyal verir ve ilk çıkıştan ayrılır.
+
+@ an006 kavsak
+? Dönel kavşakta sola dönecek mavi aracın izlemesi gereken yol hangisidir?
+scene: donel_sol
++ Orta adanın sağından dolaşıp çıkışta sağa sinyal vermek
+- Orta adanın solundan kısa yoldan geçerek sola girmek
+- Kavşağın en dışındaki şeritten ayrılmadan sola sinyalle çıkmak
+- Kavşağa girmeden karşı şeride geçip sola dönmek
+! Dönel kavşakta sola dönen araç orta adaya yakın şeritten adayı dolaşır. Çıkacağı yola yaklaşınca sağa sinyal verip kavşaktan ayrılır.
+
+@ an007 kavsak
+? Mavi aracın sürücüsü geldiği yöne geri dönmek istiyor. Dönel kavşakta bunu nasıl yapmalıdır?
+scene: donel_u
++ Adayı dolaşıp geldiği yolun çıkışından ayrılarak
+- Kavşağa girmeden önce yolun üzerinde geri dönerek
+- Adanın solundan ters yönde ilerleyip çıkarak
+- Kavşağın içinde durup geri vitesle manevra yaparak
+! Dönel kavşak geri dönüş için de kullanılır. Araç orta adaya yakın şeritten adayı dolaşır, çıkışta sağa sinyal verir.
+
+# --- Dönüşler ---
+
+@ an008 kavsak
+? Kavşakta sağa dönecek mavi araç dönüşünü nasıl yapmalıdır?
+scene: sag_dar
++ Sağ şeride yakın, dar bir kavisle
+- Önce sola açılıp geniş bir kavisle
+- Karşı şeride taşarak geniş bir kavisle
+- Kavşağın ortasına kadar düz gidip oradan
+! Sağa dönüşte sürücü sağ şeride yanaşır, sinyal verir, hızını azaltır ve dar kavisle döner.
+
+@ an009 kavsak
+? Kavşakta sola dönecek mavi araç dönüşünü nasıl yapmalıdır?
+scene: sol_genis
++ Geniş bir kavisle, gireceği yolun sağ tarafına
+- Köşeyi keserek dar bir kavisle
+- Sağ kenara yanaşıp oradan aniden kırarak
+- Gireceği yolun karşı yön şeridine
+! Sola dönüş geniş kavisle yapılır; araç gireceği yolda kendi yönüne ait bölüme girer. Köşeyi kesmek karşıdan gelenle çarpışmaya yol açar.
+
+@ an010 kavsak
+? Mavi araç bu kavşakta U dönüşü yapacak, kırmızı araç karşıdan düz gelmektedir. Doğru davranış hangisidir?
+scene: u_karsi
++ Mavi, kırmızı geçtikten sonra dönmelidir
+- Kırmızı durmalı, mavi dönüşünü bitirmelidir
+- Mavi, kırmızı yaklaşmadan hızla dönmelidir
+- Mavi, kavşağın ortasında enine durmalıdır
+! U dönüşü de bir dönüştür. Dönüş yapan sürücü, düz giden araca yol verir ve yolu tamamen boşken döner.
+
+@ an011 kavsak
+? Mavi ve yeşil araçlar "Yol ver" levhası olan tali yollardadır. Yeşil sola dönecek, diğerleri düz gidecektir. Doğru geçiş sırası hangisidir?
+scene: tali_iki
++ Kırmızı - Mavi - Yeşil
+- Kırmızı - Yeşil - Mavi
+- Mavi - Yeşil - Kırmızı
+- Yeşil - Kırmızı - Mavi
+! Önce ana yoldaki kırmızı geçer. Tali yollardaki iki araçtan düz giden mavi, sola dönen yeşilden önce geçer.
+
+# --- Araç cinsine ve yola göre öncelik ---
+
+@ an012 kavsak
+? Levhasız kavşakta mavi otomobil ile sağdan gelen traktör karşılaşıyor. İlk geçiş hakkı kimindir?
+scene: traktor
++ Mavi otomobilin
+- Sağdan gelen traktörün
+- Daha ağır olduğu için traktörün
+- Kavşağa ilk giren hangisiyse onun
+! Kontrolsüz kavşakta lastik tekerlekli traktör, diğer motorlu araçlara yol verir. Bu durumda sağdan gelen kuralı uygulanmaz.
+
+@ an013 kavsak
+? Levhasız kavşakta mavi otomobilin sağından bir motosiklet geliyor. Hangisi önce geçmelidir?
+scene: motosiklet_sag
++ Sağdan gelen motosiklet
+- Daha büyük olduğu için otomobil
+- Dört tekerlekli olduğu için otomobil
+- Motosikletten daha hızlı olan otomobil
+! Motosiklet motorlu araçtır ve otomobille aynı haklara sahiptir. Eşit kavşakta sağdan gelen motosikletin geçiş hakkı vardır.
+
+@ an014 kavsak
+? Mavi araç, bölünmüş yola çıkmak istiyor. Kırmızı araç bölünmüş yolda ilerliyor. Levha bulunmadığına göre ilk geçiş hakkı kimindir?
+scene: bolunmus
++ Bölünmüş yoldaki kırmızı aracın
+- Kırmızı aracın sağında kalan mavi aracın
+- Sağa döndüğü için mavi aracın
+- İki araçtan daha yavaş olanın
+! Bölünmüş yola çıkan sürücü, bu yoldan geçen araçlara yol verir. Sağdan gelen kuralı burada uygulanmaz.
+
+@ an015 kavsak
+? Kırmızı araç, üzerinde tramvay hattı bulunan yolda ilerliyor. Mavi araç bu yola çıkmak istiyor. Hangisi beklemelidir?
+scene: tram_yol
++ Tramvay hatlı yola çıkan mavi araç
+- Yolda ilerleyen kırmızı araç
+- Tramvay görünmediği için hiçbiri
+- Mavinin solunda kaldığı için kırmızı araç
+! Kontrolsüz kavşakta tramvay hattı bulunan yola çıkan sürücü, o yoldan geçen araçlara geçiş hakkını verir.
+
+@ an016 kavsak
+? Mavi araç sola dönecektir. Karşıdan bir tramvay düz gelmektedir. Mavi aracın sürücüsü ne yapmalıdır?
+scene: tram_sola
++ Tramvayı beklemelidir
+- Tramvay hattı üzerinde durmalıdır
+- Tramvay raydan çıkamayacağı için önce dönmelidir
+- Tramvaya korna çalıp yavaşlamasını sağlamalıdır
+! Doğru geçmekte olan tramvaya yol verilir. Tramvayın durma mesafesi uzundur, direksiyonla kaçma imkânı da yoktur.
+
+# --- Geçiş üstünlüğü ---
+
+@ an017 kavsak
+? Görev hâlindeki itfaiye aracı ile polis aracı kavşakta karşılaşıyor. Hangisi önce geçer?
+scene: polis_itfaiye
++ İtfaiye aracı
+- Sağdan gelen polis aracı
+- Kavşağa ilk ulaşan
+- Sireni daha yüksek duyulan
+! Geçiş üstünlüğü olan araçlar karşılaşınca sıra yaralı veya hasta taşıyan ambulansla başlar, itfaiye ile sürer; polis araçları sonra gelir.
+
+@ an018 kavsak
+? Görev hâlindeki üç araç aynı kavşakta karşılaşıyor. Ambulans yaralı taşımaktadır. Doğru geçiş sırası hangisidir?
+scene: ust_uclu
++ Ambulans - İtfaiye - Polis
+- Polis - Ambulans - İtfaiye
+- İtfaiye - Ambulans - Polis
+- Ambulans - Polis - İtfaiye
+! Geçiş üstünlüğü olan araçlar arasında sıra böyledir: yaralı veya hasta taşıyan ambulans, itfaiye, ardından polis araçları.
+
+@ an019 kavsak
+? Soldan gelen ambulansın sireni ve tepe lambası kapalıdır. Levhasız kavşakta ilk geçiş hakkı kimindir?
+scene: sirensiz
++ Ambulansın sağından gelen mavi aracın
+- Her durumda önce geçen ambulansın
+- Kavşağa hızlı yaklaşan aracın
+- Mavi araç selektör yaparsa ambulansın
+! Geçiş üstünlüğü, görev hâlinde duyulur ve görünür işaret verilerek kullanılır. İşaret verilmiyorsa genel geçiş kuralları uygulanır.
+
+@ an020 kavsak
+? Kavşağın içindeki mavi araca arkadan siren çalan ambulans yaklaşıyor. Mavi aracın sürücüsü ne yapmalıdır?
+scene: ust_bosalt
++ Kavşağı boşaltıp ileride sağda durmalıdır
+- Olduğu yerde durup ambulansın dolaşmasını beklemelidir
+- Ambulans arkasındayken yolun ortasından hızla ilerlemelidir
+- Geri manevra yapıp kavşaktan geri çıkmalıdır
+! Kavşak içinde durmak ambulansın yolunu kapatır. Önce kavşak boşaltılır, uygun uzaklıkta sağa yanaşılıp durulur.
+
+# --- Işıklı kavşak ---
+
+@ an021 kavsak
+? Mavi araç güvenle durabilecek uzaklıktayken yeşil ışık sarıya dönüyor. Sürücü ne yapmalıdır?
+scene: isik_sari
++ Yavaşlayıp dur çizgisinden önce durmalıdır
+- Kırmızı yanmadan geçmek için hızlanmalıdır
+- Kavşağın ortasına kadar ilerleyip orada beklemelidir
+- Dörtlü ikaz lambalarını yakıp geçmelidir
+! Yeşilden sonra yanan sarı ışık, yolun kapanmak üzere olduğunu bildirir. Güvenle durabilecek olan sürücü kavşağa girmez.
+
+@ an022 kavsak
+? Kırmızı ışıkla birlikte sarı ışık yandığında mavi aracın sürücüsü ne yapmalıdır?
+scene: isik_sarikirmizi
++ Harekete hazırlanıp yeşil ışığı beklemelidir
+- Yol boşsa hemen kavşağa girmelidir
+- Motoru durdurup sıradaki yeşili beklemelidir
+- Dur çizgisini geçip kavşağın kenarında beklemelidir
+! Kırmızı ile sarının birlikte yanması, yolun açılmak üzere olduğunu bildirir. Geçiş yeşil ışıkla başlar.
+
+@ an023 kavsak
+? Işık yeşil, ancak kavşağın çıkışındaki yol araçlarla dolu. Mavi aracın sürücüsü ne yapmalıdır?
+scene: isik_dolu
++ Karşıda yer açılana kadar kavşağa girmemelidir
+- Işık yeşil olduğu için kavşağa girip içeride beklemelidir
+- Öndeki araçlara korna çalarak ilerlemelidir
+- Karşı şeride geçip kuyruğun yanından gitmelidir
+! Yeşil ışık yansa da kavşak içinde kalma ihtimali varsa kavşağa girilmez. Aksi hâlde yandaki yolun trafiği kapanır.
+
+@ an024 kavsak
+? Yeşil ışıkta sağa dönen mavi aracın gireceği yolda yayalar geçiyor. Sürücü ne yapmalıdır?
+scene: isik_sagyaya
++ Yaya geçidinden önce durup yayaları beklemelidir
+- Işık kendisine yeşil olduğu için önce geçmelidir
+- Yayaların arasındaki boşluktan yavaşça geçmelidir
+- Korna çalıp yayaların hızlanmasını sağlamalıdır
+! Dönüş yapan sürücü, gireceği yoldaki yayalara ilk geçiş hakkını verir. Yeşil ışık bu yükümlülüğü kaldırmaz.
+
+@ an025 kavsak
+? Mavi aracın önünde yanıp sönen kırmızı ışık var. Sürücü nasıl davranmalıdır?
+scene: isik_faskirmizi
++ Durmalı, yol uygunsa geçmelidir
+- Durmadan yavaşlayarak geçmelidir
+- Işık yeşile dönene kadar beklemelidir
+- Yanıp sönme bitmeden hızla geçmelidir
+! Yanıp sönen kırmızı ışık, "Dur" levhası ile aynı anlamdadır. Sürücü durur, yolu kontrol eder ve uygun olunca geçer.
+
+@ an026 kavsak
+? Mavi aracın önünde yanıp sönen sarı ışık var. Bu ışığın anlamı nedir?
+scene: isik_fassari
++ Yavaşla, yol ver, dikkatli geç
+- Işık arızalı, ilk geçiş hakkı senin
+- Yol trafiğe kapalı, geri dön
+- Tam dur ve yeşil ışığı bekle
+! Yanıp sönen sarı ışık, "Yol ver" levhası ile aynı anlamdadır. Sürücü yavaşlar, geçiş hakkı olana yol verir ve dikkatle geçer.
+
+@ an027 kavsak
+? Mavi araca yeşil ışık yanarken soldan sireni çalan ambulans geliyor. Doğru davranış hangisidir?
+scene: isik_ambulans
++ Mavi araç durup ambulansa yol vermelidir
+- Kırmızı ışık ambulansa yandığı için mavi araç geçmelidir
+- Mavi araç hızlanıp ambulanstan önce geçmelidir
+- Mavi araç kavşağın içinde durup beklemelidir
+! Görev hâlindeki geçiş üstünlüğüne sahip araca, ışık yeşil olsa da yol verilir. Kavşağa girmeden durmak en güvenlisidir.
+
+@ an028 kavsak
+? Işık kırmızı ve sağa dönüşe izin veren ayrı bir işaret yok. Sağa dönecek mavi araç ne yapmalıdır?
+scene: isik_sag
++ Yeşil ışık yanana kadar beklemelidir
+- Soldan gelen yoksa dönmelidir
+- Sinyal verip yavaşça dönmelidir
+- Yaya yoksa durmadan dönmelidir
+! Kırmızı ışık bütün yönler için durmayı gerektirir. Sağa dönüş ancak yeşil ışıkta ya da dönüşe izin veren ayrı bir işaret varsa yapılır.
+
+# --- Trafik görevlisi ---
+
+@ an029 kavsak
+? Trafik görevlisi kollarını iki yana açmıştır. Hangi araçlar geçebilir?
+scene: gorevli_yan
++ Kolların gösterdiği yöndeki kırmızı ve yeşil
+- Görevlinin önünde kalan mavi
+- Yalnızca mavinin sağındaki yeşil
+- Görevli kolunu indirene kadar hiçbir araç
+! Kollar yana açıkken görevlinin ön ve arka tarafındaki trafik durur, kolların doğrultusundaki trafik geçer.
+
+@ an030 kavsak
+? Trafik görevlisi bir kolunu dik olarak yukarı kaldırmıştır. Bu işaretin anlamı nedir?
+scene: gorevli_dik
++ Kavşak içindekiler dışında bütün araçlar durur
+- Görevlinin arkasındaki araçlar hızlanarak geçer
+- Yalnızca sağa dönecek araçlar kavşağa girer
+- Kavşağın içindeki araçlar oldukları yerde durur
+! Dik kaldırılan kol, bütün yönlere durma işaretidir. Kavşağa girmiş olan araçlar geçişini tamamlayıp kavşağı boşaltır.
+
+@ an031 kavsak
+? Mavi araca yeşil ışık yanıyor, ancak trafik görevlisi bu yöne dur işareti veriyor. Sürücü hangisine uymalıdır?
+scene: gorevli_isik
++ Trafik görevlisinin işaretine
+- Yeşil yanan ışıklı işaret cihazına
+- Kavşaktaki öncelik levhasına
+- Sağdan gelen aracın hareketine
+! Öncelik sırası trafik görevlisi, ışıklı işaretler, levhalar ve genel kurallar biçimindedir. Görevli varsa önce onun işaretine uyulur.
+
+@ an032 kavsak
+? Görevli kollarını yana açarak mavi aracın yönünü durdurdu, sonra kollarını indirdi. Mavi araç ne yapmalıdır?
+scene: gorevli_indir
++ Yeni bir işaret verilene kadar beklemelidir
+- Kollar indiği için hemen hareket etmelidir
+- Sağdan gelen yoksa kavşağa girmelidir
+- Korna çalıp görevliden yol istemelidir
+! Görevli kollarını indirse de verdiği işaret geçerliliğini sürdürür. Yön, görevlinin yeni işaretiyle değişir.
+
+@ an033 kavsak
+? Işıksız kavşakta sola dönen mavi aracın gireceği yolda bir yaya karşıya geçiyor. Sürücü ne yapmalıdır?
+scene: sola_yaya
++ Yaya geçene kadar geçitten önce beklemelidir
+- Yaya geçidinin üzerinde durup beklemelidir
+- Yayanın önünden hızlanarak geçmelidir
+- Yayanın durmasını el işaretiyle istemelidir
+! Dönüşlerde de yaya geçidindeki yayanın ilk geçiş hakkı vardır. Araç geçidin gerisinde durur.
+
+# --- Sollama ---
+
+@ an034 kavsak
+? Orta çizgi kesikli, karşı şerit boş ve görüş açık. Mavi araç öndeki traktörü geçmek istiyor. Hangisi doğrudur?
+scene: sol_kesikli
++ Sinyal verip soldan geçebilir
+- Kesikli çizgi sollamayı yasakladığı için geçemez
+- Traktörün sağından, banketten geçmelidir
+- Traktörün hızını artırmasını beklemelidir
+! Kesikli çizgi, koşullar uygunsa sollamaya izin verir. Sollama soldan yapılır, sinyalle çıkılır ve sinyalle dönülür.
+
+@ an035 kavsak
+? Orta çizgi devamlı, karşı şerit boş görünüyor. Mavi araç öndeki yavaş traktör için ne yapmalıdır?
+scene: sol_devamli
++ Şeridinde kalıp güvenli mesafeden izlemelidir
+- Karşı şerit boş olduğu için sollamalıdır
+- Çizginin üzerinde giderek geçmelidir
+- Traktörün sağından geçmelidir
+! Devamlı çizgi karşı şeride geçmeyi yasaklar. Yolun boş görünmesi bu yasağı kaldırmaz.
+
+@ an036 kavsak
+? Yolun ortasında yan yana iki çizgi var. Mavi araç tarafındaki kesikli, karşı taraftaki devamlıdır. Hangisi doğrudur?
+scene: sol_cift
++ Koşullar uygunsa mavi araç sollayabilir
+- Çizgilerden biri devamlı olduğu için kimse sollayamaz
+- Yalnızca karşı yönden gelen araçlar sollayabilir
+- Mavi araç sollarsa karşı şeritte kalabilir
+! Yan yana iki çizgide sürücü kendi tarafındaki çizgiye uyar. Mavi tarafındaki çizgi kesikli olduğundan sollama yapılabilir, sonra şeride dönülür.
+
+@ an037 kavsak
+? Mavi araç tepe üstüne yaklaşırken önünde yavaş bir kamyon var. Sürücü ne yapmalıdır?
+scene: sol_tepe
++ Kamyonun arkasında kalmalıdır
+- Korna çalarak kamyonu sollamalıdır
+- Tepeyi aşmadan hızla sollamalıdır
+- Karşı şeritten ilerleyip tepenin arkasına bakmalıdır
+! Görüşün kapalı olduğu tepe üstünde sollama yasaktır. Karşıdan gelen araç ancak çok yakındayken görülür.
+
+@ an038 kavsak
+? Dönemecin ilerisi görünmüyor. Mavi araç öndeki traktörü burada sollayabilir mi?
+scene: sol_viraj
++ Hayır, görüşün kapalı olduğu dönemeçte sollama yasaktır
+- Evet, traktör yavaş olduğu için sollama kısa sürer
+- Evet, uzağı gösteren farlar yakılırsa sollayabilir
+- Hayır, traktörler hiçbir yolda sollanamaz
+! Görüşün yetersiz olduğu dönemeçlerde sollama yapılmaz. Önce dönemeç geçilir, yol görünür olunca karar verilir.
+
+@ an039 kavsak
+? Mavi araç traktörü sollamak istiyor, karşı şeritten kırmızı araç yaklaşıyor. Doğru davranış hangisidir?
+scene: sol_karsi
++ Kırmızı geçtikten sonra sollamak
+- Kırmızı yaklaşmadan hızlanıp sollamak
+- Selektör yaparak kırmızıyı yavaşlatmak
+- Traktörle kırmızının arasından geçmek
+! Sollamaya başlamak için karşı şeridin yeterli uzaklıkta boş olması gerekir. Karşıdan gelen varsa beklenir.
+
+@ an040 kavsak
+? Mavi araç sollama yapmak istiyor, ancak arkasındaki kırmızı araç onu sollamaya başlamış. Mavi araç ne yapmalıdır?
+scene: sol_arkadan
++ Kırmızının geçişini beklemelidir
+- Sola sinyal verip kırmızıdan önce çıkmalıdır
+- Sola kayarak kırmızının yolunu kapatmalıdır
+- Hızını artırıp kırmızının geçmesini önlemelidir
+! Arkadaki araç sollamaya başlamışsa sollamaya çıkılmaz. Bu yüzden manevradan önce ayna ve kör nokta kontrol edilir.
+
+@ an041 kavsak
+? Mavi aracın önündeki kırmızı araç, kamyonu sollamak için sola sinyal veriyor. Mavi araç nasıl davranmalıdır?
+scene: sol_onde
++ Kendi şeridinde kalıp beklemelidir
+- Kırmızıyla aynı anda sollamaya çıkmalıdır
+- Kırmızının solundan ikinci bir sıra oluşturmalıdır
+- Kamyonun sağındaki banketten geçmelidir
+! Öndeki sürücü sollamak için işaret vermişse arkadaki sollamaya başlamaz. Önce onun manevrası beklenir.
+
+@ an042 kavsak
+? Kırmızı araç sola dönmek için sinyal vermiş, bekliyor. Sağdaki şerit boş. Mavi araç nereden geçebilir?
+scene: sol_sagdan
++ Kırmızı aracın sağındaki boş şeritten
+- Karşı yönün şeridine geçerek solundan
+- Sağdan geçiş yasak olduğu için hiçbir yerden
+- Kırmızı ile orta çizginin arasından
+! Kural soldan geçmektir. Sola dönüş işareti verip sola yanaşmış aracın sağından ise, yol uygunsa geçilebilir.
+
+@ an043 kavsak
+? Kırmızı araç mavi aracı sollamak istiyor. Geçilen mavi aracın sürücüsü ne yapmalıdır?
+scene: sol_gecilen
++ Sağa yakın gidip hızını artırmamalıdır
+- Hızlanıp aradaki mesafeyi açmalıdır
+- Şeridin soluna yaklaşıp yer kapatmalıdır
+- Aniden fren yapıp yolun ortasında durmalıdır
+! Geçilen sürücü bulunduğu şeridin sağından gider ve geçiş bitene kadar hızını artırmaz. Hızlanmak, sollayanı karşı şeritte uzun süre bırakır.
+
+@ an044 kavsak
+? Mavi araç kamyonu solladı ve kendi şeridine dönecek. Dönüş için uygun an hangisidir?
+scene: sol_donus
++ Kamyon aynada göründüğünde, sağa sinyal vererek
+- Ön tampon kamyonun ön tamponuyla hizalanır hizalanmaz
+- Kamyonun önüne geçtiği anda, fren yaparak
+- Karşıdan bir araç görünene kadar beklenip o anda
+! Geçilen araç aynada görülünce aradaki mesafe yeterli demektir. Sağa sinyal verilir ve kırmadan şeride dönülür.
+
+@ an045 kavsak
+? İki yönlü köprüde gidiş ve geliş için birer şerit var. Mavi araç öndeki kamyonu geçebilir mi?
+scene: sol_kopru
++ Hayır, köprü bitene kadar arkasında kalmalıdır
+- Evet, karşı şerit boşsa geçebilir
+- Evet, kamyon yavaşsa geçebilir
+- Hayır, kamyonlar hiçbir yolda sollanamaz
+! Her yönü tek şeritli olan iki yönlü köprü ve tünellerde sollama yasaktır.
+
+# --- Şerit değiştirme ---
+
+@ an046 kavsak
+? Mavi araç sol şeride geçmek istiyor. Kırmızı araç, aynada görünmeyen alanda ilerliyor. Doğru davranış hangisidir?
+scene: serit_kornokta
++ Omuz üzerinden bakıp kırmızı geçene kadar beklemek
+- Aynada araç görünmediği için hemen sol şeride geçmek
+- Sinyal verildiği için kırmızının yavaşlamasını beklemeden geçmek
+- Kırmızıya yaklaşıp yol vermesini sağlamak
+! Kör nokta, aynalarda görünmeyen alandır. Şerit değiştirmeden önce aynalara ek olarak omuz üzerinden kısa bir bakışla kontrol edilir.
+
+@ an047 kavsak
+? Şerit değiştirmek isteyen mavi aracın sürücüsü işlemleri hangi sırayla yapmalıdır?
+scene: serit_sinyal
++ Kontrol, sinyal, manevra
+- Manevra, sinyal, kontrol
+- Sinyal, manevra, kontrol
+- Kontrol, manevra, sinyal
+! Önce aynalar ve kör nokta kontrol edilir, sonra sinyal verilir, yol uygunsa şerit değiştirilir. Sinyal manevra bitene kadar sürer.
+
+@ an048 kavsak
+? Mavi araç en sağ şeritten en sol şeride geçmek istiyor. Bunu nasıl yapmalıdır?
+scene: serit_zincir
++ Şeritleri birer birer, her seferinde kontrol ederek
+- Tek sinyalle iki şeridi birden çapraz geçerek
+- Hızını iyice düşürüp iki şeridi birden geçerek
+- Sinyal vermeden, araçların arasındaki boşluktan
+! Ardı ardına birden fazla şerit değiştirmek yasaktır. Her geçişten sonra şeride yerleşilir ve kontrol yeniden yapılır.
+
+@ an049 kavsak
+? Mavi aracın şeridi ileride kapanıyor, yan şeritte kırmızı araç var. Mavi araç ne yapmalıdır?
+scene: serit_biten
++ Kırmızıya yol verip sonra yan şeride geçmelidir
+- Şeridi bittiği için kırmızının önüne kırmalıdır
+- Şeridin sonuna kadar hızlanıp araya girmelidir
+- Çalışma alanının içinden geçerek ilerlemelidir
+! Şerit değiştiren sürücü, gireceği şeritteki araçların güvenle geçmesini bekler. Şeridin bitmesi öncelik kazandırmaz.
+
+@ an050 kavsak
+? Yerleşim yerinde kavşağa 30 metreden az kalmış. Mavi araç yanlış şeritte olduğunu fark ediyor. Ne yapmalıdır?
+scene: serit_kavsak
++ Şeridinde kalıp o şeridin yönünde gitmelidir
+- Sinyal verip hemen soldaki şeride geçmelidir
+- Durup soldaki şerit boşalana kadar beklemelidir
+- İki şeridin ortasından kavşağa girmelidir
+! Kavşağa yaklaşırken yerleşim yerinde 30 metre içinde şerit değiştirmek yasaktır. Bulunulan şeridin yönünde gidilir, sonra uygun yerden dönülür.
+
+@ an051 kavsak
+? İki yönlü yolda arkadan sireni çalan ambulans yaklaşıyor. Mavi ve kırmızı araçlar ne yapmalıdır?
+scene: ust_yolver
++ Kendi yönlerinin sağına yanaşıp yer açmalıdır
+- Mavi sola geçmeli, kırmızı hızlanmalıdır
+- Yalnızca mavi durmalı, kırmızı yoluna devam etmelidir
+- Bulundukları şeritte hızlarını artırmalıdır
+! Geçiş üstünlüğü olan araç yaklaşınca yer açılır, gerekirse durulur. Bu kural karşı yönden gelen sürücüler için de geçerlidir.
+
+# --- Takip mesafesi ---
+
+@ an052 kavsak
+? Sürücü, öndeki araç direğin yanından geçince "seksen sekiz, seksen dokuz" diye sayıyor. Bu yöntem neyi ölçer?
+scene: takip_88
++ Öndeki araçla arada en az iki saniye olup olmadığını
+- Aracın saatte kaç kilometre hızla gittiğini
+- Fren sisteminin kaç saniyede devreye girdiğini
+- Sollama için gereken en kısa süreyi
+! Bu sözleri söylemek yaklaşık iki saniye sürer. Sayma bitmeden direğe ulaşılırsa takip mesafesi kısadır, hız azaltılıp mesafe açılır.
+
+@ an053 kavsak
+? Mavi araç saatte 90 kilometre hızla gidiyor. Öndeki araçla arasında en az kaç metre bırakmalıdır?
+scene: takip_hiz
++ 45
+- 9
+- 20
+- 30
+! Takip mesafesi, metre olarak hızın en az yarısı kadardır. Saatte 90 kilometre hızda bu 45 metre eder.
+
+@ an054 kavsak
+? Yağmurda, ıslak yolda öndeki aracı izleyen mavi araç nasıl davranmalıdır?
+scene: takip_yagmur
++ Takip mesafesini artırmalıdır
+- Öndeki aracın izine iyice yaklaşmalıdır
+- Kuru yoldaki mesafeyi aynen korumalıdır
+- Mesafeyi kısaltıp hızını artırmalıdır
+! Islak yolda lastiğin tutunması azalır, durma mesafesi uzar. Bu nedenle hız azaltılır ve takip mesafesi artırılır.
+
+@ an055 kavsak
+? Tehlikeli madde taşıyan araç, yerleşim yeri dışında öndeki araçla arasında en az kaç metre bırakmalıdır?
+scene: takip_tanker
++ 50
+- 10
+- 25
+- 35
+! Tehlikeli madde taşıyan araçlar, yerleşim birimleri dışında diğer araçları en az 50 metre mesafeden izler.
+
+# --- Karşılaşma ---
+
+@ an056 kavsak
+? Mavi aracın şeridi yol çalışmasıyla kapalı, karşıdan kırmızı araç geliyor. Hangisi beklemelidir?
+scene: dar_engel
++ Şeridinde engel bulunan mavi araç
+- Karşı şeritten gelen kırmızı araç
+- Engele daha uzakta olan araç
+- Daha küçük olan araç
+! Engeli geçmek için karşı şeride taşacak olan sürücü, karşıdan gelene yol verir. Karşı şerit boşalınca geçer.
+
+@ an057 kavsak
+? Mavi aracın önündeki yuvarlak levhaya göre dar kesimde ne yapmalıdır?
+scene: dar_levha
++ Karşıdan gelene yol vermelidir
+- Karşıdan gelen beklediği için önce geçmelidir
+- Yol iki yöne de kapalı olduğu için geri dönmelidir
+- Dar kesime kırmızı araçla aynı anda girmelidir
+! "Karşıdan gelene yol ver" levhasında kırmızı ok, bekleyecek olan yönü gösterir. Levhayı gören sürücü karşıdan geleni bekler.
+
+@ an058 kavsak
+? Mavi aracın önündeki kare levha dar kesim için ne bildirir?
+scene: dar_oncelik
++ Geçiş önceliğinin mavi araçta olduğunu
+- Karşıdan gelen aracın önce geçeceğini
+- Yolun ileride tek yönlü olduğunu
+- Dar kesimde sollama yapılabileceğini
+! Mavi zeminli bu bilgi levhası, levhayı gören sürücünün karşıdan gelene göre öncelikli olduğunu bildirir. Yine de dar kesim boşken girilir.
+
+@ an059 kavsak
+? Levhasız dar yolda otomobil ile kamyon karşılaşıyor. Hangisi diğerine yol vermelidir?
+scene: dar_kamyon
++ Kamyon otomobile
+- Otomobil kamyona
+- Yavaş giden hızlı gidene
+- Boş olan yüklü olana
+! Taşıt yolunun dar olduğu yerde, işaret yoksa kamyon otomobile yol verir. Sıra otomobilden iş makinesine doğru gider.
+
+@ an060 kavsak
+? Levhasız dar yolda minibüs ile otobüs karşılaşıyor. Hangisi önce geçer?
+scene: dar_minibus
++ Minibüs
+- Otobüs
+- Yolcusu çok olan
+- Farını önce yakan
+! Dar yolda karşılaşmada sıra otomobil, minibüs, kamyonet, otobüs, kamyon diye gider. Otobüs, minibüse yol verir.
+
+@ an061 kavsak
+? Dar ve eğimli yolda mavi araç çıkıyor, kırmızı araç iniyor. Geçiş güçse hangisi yol vermelidir?
+scene: egim_inen
++ İnen kırmızı araç
+- Çıkan mavi araç
+- Daha hızlı olan araç
+- Yolun solunda kalan araç
+! Eğimli yolda karşılaşmada inen araç, çıkan araca yol verir. Çıkan aracın durduktan sonra yeniden kalkması daha zordur.
+
+@ an062 kavsak
+? Dar ve eğimli yolda inen kırmızı aracın sağında sığınma cebi var. Kırmızı aracın sürücüsü ne yapmalıdır?
+scene: egim_cep
++ Cebe girip çıkan aracı beklemelidir
+- Cebi çıkan araca bırakıp inişe devam etmelidir
+- Çıkan aracın geri geri inmesini istemelidir
+- Cebin önünde yolun ortasında durmalıdır
+! İnen araç, önceden sığınma cebine girerek çıkan araca kolaylık sağlar.
+
+# --- Otoyol ---
+
+@ an063 kavsak
+? Mavi araç katılım yolundan otoyola girecek. Sağ şeritte kırmızı araç geliyor. Doğru davranış hangisidir?
+scene: oto_katil
++ Hızlanma şeridinde hızlanıp uygun boşlukta katılmak
+- Hızlanma şeridinin başında durup yolun boşalmasını beklemek
+- Kırmızı araca yaklaşıp onu sol şeride zorlamak
+- Hızlanma şeridini kullanmadan doğrudan sol şeride geçmek
+! Hızlanma şeridi, otoyoldaki akışa uygun hıza ulaşmak içindir. Otoyoldaki araçlara yol verilir, sinyalle uygun boşluğa girilir.
+
+@ an064 kavsak
+? Otoyoldan çıkacak mavi araç hızını nerede azaltmalıdır?
+scene: oto_cikis
++ Yavaşlama şeridine girdikten sonra
+- Otoyolun sağ şeridinde, çıkıştan çok önce
+- Emniyet şeridinde durup bekledikten sonra
+- Çıkış yolunun sonundaki kavşakta
+! Yavaşlama şeridi, otoyoldaki akışı bozmadan hız azaltmak için ayrılmıştır. Sinyal verilip bu şeride geçilir, sonra yavaşlanır.
+
+@ an065 kavsak
+? Otoyolda trafik sıkışmış, emniyet şeridi boş. Mavi aracın sürücüsü ne yapmalıdır?
+scene: oto_emniyet
++ Şeridinde bekleyip emniyet şeridini boş bırakmalıdır
+- Emniyet şeridinden yavaş hızla ilerlemelidir
+- Dörtlüleri yakıp emniyet şeridine geçmelidir
+- İlk çıkışa kadar emniyet şeridini kullanmalıdır
+! Emniyet şeridi, zorunlu hâller ve görevdeki araçlar içindir. Sıkışıklığı aşmak için kullanılması ambulansın yolunu kapatır.
+
+# --- Gece ---
+
+@ an066 kavsak
+? Gece karşıdan araç geliyor, mavi aracın uzağı gösteren farları yanıyor. Sürücü ne yapmalıdır?
+scene: gece_karsi
++ Yakını gösteren farlara geçmelidir
+- Bütün farlarını söndürmelidir
+- Karşıdaki geçene kadar selektör yapmalıdır
+- Uzağı gösteren farlarla devam etmelidir
+! Uzağı gösteren farlar karşıdan gelen sürücünün gözünü kamaştırır. Karşılaşmada yakını gösteren farlar kullanılır.
+
+@ an067 kavsak
+? Gece öndeki kırmızı araca yetişen mavi araç hangi farlarını kullanmalıdır?
+scene: gece_takip
++ Yakını gösteren farlarını
+- Uzağı gösteren farlarını
+- Yalnızca park lambalarını
+- Yalnızca arka sis lambasını
+! Yakından izlerken uzağı gösteren farlar, öndeki sürücünün gözünü aynalardan kamaştırır. Bu nedenle yakını gösteren farlara geçilir.
+
+# --- Yaya ve okul geçidi ---
+
+@ an068 kavsak
+? Işıksız yaya geçidinin kenarında bir yaya karşıya geçmek üzere. Mavi araç ne yapmalıdır?
+scene: yaya_bekleyen
++ Durup yayaya ilk geçiş hakkını vermelidir
+- Yaya yola inmediği için aynı hızla geçmelidir
+- Korna çalarak yayanın beklemesini sağlamalıdır
+- Hızlanıp yaya adım atmadan geçmelidir
+! Işıksız yaya geçidinde, geçen ya da geçmek üzere olan yayaya durarak yol verilir. Yayanın yola inmiş olması gerekmez.
+
+@ an069 kavsak
+? Sağ şeritteki kamyon yaya geçidinde durmuş. Sol şeritten yaklaşan mavi araç ne yapmalıdır?
+scene: yaya_yan
++ O da geçitten önce durmalıdır
+- Kendi şeridi boş olduğu için geçmelidir
+- Kamyona korna çalıp yanından geçmelidir
+- Kamyonun önüne geçip yaya geçidinde durmalıdır
+! Geçitte duran araç, önünden geçen bir yayayı gizleyebilir. Yan şeritteki sürücü de durur.
+
+@ an070 kavsak
+? Beyaz baston taşıyan bir yaya, geçit bulunmayan yerde yolun içinde. Mavi araç nasıl davranmalıdır?
+scene: yaya_baston
++ Yavaşlamalı, gerekirse durup beklemelidir
+- Geçit olmadığı için yoluna devam etmelidir
+- Uzun süre korna çalarak uyarmalıdır
+- Yayanın önünden hızla dolaşıp geçmelidir
+! Beyaz baston, yayanın görme engelli olduğunu gösterir. Sürücüler yavaşlar, gerekirse durur ve yardımcı olur.
+
+@ an071 kavsak
+? Mavi araç, öndeki traktörle birlikte yaya geçidine yaklaşıyor. Karşı şerit boş. Traktörü sollayabilir mi?
+scene: yaya_sollama
++ Hayır, yaya geçidine yaklaşırken sollama yasaktır
+- Evet, karşı şerit boşsa geçitte de sollayabilir
+- Evet, geçidin üzerinde yaya görünmüyorsa sollayabilir
+- Hayır, sollama yalnızca otoyollarda yapılabilir
+! Yaya ve okul geçitlerine yaklaşırken sollama yapılmaz. Öndeki araç, geçitteki yayayı gizleyebilir.
+
+@ an072 kavsak
+? Durakta duran otobüsten yolcular iniyor. Yandan geçecek mavi araç ne yapmalıdır?
+scene: yaya_otobus
++ Yavaşlayıp durmaya hazır geçmelidir
+- Otobüs kalkmadan geçmek için hızlanmalıdır
+- Otobüse iyice yaklaşarak aynı hızla geçmelidir
+- Sürekli korna çalıp hızını korumalıdır
+! Duran otobüsün önünden ya da arkasından yola yaya çıkabilir. Hız azaltılır, araç durabilecek biçimde ilerlenir.
+
+@ an073 kavsak
+? Işıksız okul geçidinde öğrenciler karşıya geçiyor. Mavi araç ne yapmalıdır?
+scene: okul_gecit
++ Öğrenciler geçene kadar durmalıdır
+- Öğrencilerin arkasından yavaşça geçmelidir
+- Geçit görevlisi yoksa geçmelidir
+- Işıklarını yakıp öğrencilerden önce geçmelidir
+! Okul geçidinde, geçen ve geçmek üzere olan öğrencilere durularak yol verilir. Görevli bulunmaması kuralı değiştirmez.
+
+@ an074 kavsak
+? Okul taşıtının DUR ışığı yanıyor. Hangi araçlar durmalıdır?
+scene: okul_tasit
++ Arkadan gelen mavi ile karşıdan gelen kırmızı
+- Yalnızca taşıtın arkasından gelen mavi
+- Yalnızca karşı yönden gelen kırmızı
+- Öğrenci yola inmediyse hiçbiri
+! Okul taşıtı DUR ışığını, öğrenci inip binerken yakar. Bu sırada diğer araçlar durur ve ışık sönene kadar bekler.
+
+# --- Demir yolu geçidi ---
+
+@ an075 kavsak
+? Kırmızı ışıklar yanıp sönüyor, bariyerler inmeye başlıyor. Mavi araç ne yapmalıdır?
+scene: demir_bariyer
++ Bariyerden önce durup beklemelidir
+- Bariyer tam inmeden hızla geçmelidir
+- Bariyerlerin arasından dolaşıp geçmelidir
+- Rayların üzerinde durup treni gözlemelidir
+! Işıklı ve sesli işaret başladığında ya da bariyer hareket ettiğinde geçide girilmez. Bariyer tamamen kalkıp ışık sönünce geçilir.
+
+@ an076 kavsak
+? Işığı ve bariyeri bulunmayan demir yolu geçidine yaklaşan mavi araç ne yapmalıdır?
+scene: demir_kontrolsuz
++ Durmalı, tren gelmediğinden emin olunca geçmelidir
+- Bariyer olmadığı için aynı hızla geçmelidir
+- Korna çalıp hızlanarak geçmelidir
+- Rayların üzerinde durup iki yana bakmalıdır
+! Kontrolsüz demir yolu geçidinden önce durulur, iki yön kontrol edilir ve tren yaklaşmıyorsa geçilir.
+
+@ an077 kavsak
+? Çift hatlı geçitte tren geçti, ancak bariyerler kapalı ve ışıklar yanıp sönüyor. Mavi araç ne yapmalıdır?
+scene: demir_isik
++ Beklemeyi sürdürmelidir
+- Tren geçtiği için bariyeri dolaşmalıdır
+- Arkadan araç geliyorsa geçmelidir
+- Rayları kontrol edip hızla geçmelidir
+! Öteki hattan ikinci bir tren geliyor olabilir. Işıklar sönüp bariyerler açılmadan geçide girilmez.
+
+# --- Durma, duraklama, park ---
+
+@ an078 kavsak
+? Mavi araç yangın musluğunun yakınına park edecek. Musluğa en az kaç metre uzak olmalıdır?
+scene: park_musluk
++ 5
+- 1
+- 2
+- 3
+! Yangın musluklarına her iki yönde beş metre içinde park etmek yasaktır. İtfaiyenin musluğa ulaşması gerekir.
+
+@ an079 kavsak
+? Mavi araç otobüs durağı levhasının yakınına park edecek. Levhaya en az kaç metre uzak olmalıdır?
+scene: park_durak
++ 15
+- 3
+- 5
+- 10
+! Duraklara, levhanın iki yönünde on beşer metre içinde park etmek yasaktır. Otobüs yanaşırken ve kalkarken bu alanı kullanır.
+
+@ an080 kavsak
+? Yerleşim yerinde mavi araç kavşak yakınına park edecek. Kavşağa en az kaç metre uzak olmalıdır?
+scene: park_kavsak
++ 5
+- 1
+- 2
+- 3
+! Yerleşim yerinde kavşaklara beş metre içinde duraklamak ve park etmek yasaktır. Köşeye bırakılan araç görüşü kapatır.
+
+@ an081 kavsak
+? Mavi aracın sürücüsü, park etmiş aracın yanında durup yolcu indirmek istiyor. Doğru davranış hangisidir?
+scene: park_yan
++ İlerideki boş yere yanaşıp yolcuyu orada indirmek
+- Dörtlü ikaz lambalarını yakıp yan yana durmak
+- Motoru çalışır durumda bırakıp yan yana durmak
+- Yolcuyu yol ortasında, araç yavaş giderken indirmek
+! Duraklayan ya da park eden araçların yanında duraklamak yasaktır. Dörtlü ikaz lambalarını yakmak bu yasağı kaldırmaz.
+
+@ an082 kavsak
+? Mavi araç iki aracın arasına paralel park edecek. Manevraya nasıl başlamalıdır?
+scene: park_paralel
++ Öndeki aracın hizasına gelip geri giderek
+- Boşluğa önden, dik açıyla girerek
+- Arkadaki aracın hizasında durup ileri giderek
+- Karşı şeritten çapraz biçimde önden girerek
+! Paralel parkta öndeki aracın yanında durulur, çevre kontrol edilir ve geri giderken arka taraf boşluğa sokulur. Sonra araç doğrultulur.
+
+@ an083 kavsak
+? Park yerinden çıkacak mavi araç, arkadan gelen kırmızı aracı görüyor. Ne yapmalıdır?
+scene: park_cikis
++ Sinyal verip kırmızının geçmesini beklemelidir
+- Sinyal verdiği için kırmızıdan önce çıkmalıdır
+- Kırmızı yavaşlasın diye yola yarım çıkmalıdır
+- Kırmızının önüne hızla çıkıp hızlanmalıdır
+! Park yerinden çıkan sürücü yolu kontrol eder, işaret verir ve yoldan geçen araçlara yol verir.
+
+@ an084 kavsak
+? Engelli kartı bulunmayan mavi aracın sürücüsü hangi yere park etmelidir?
+scene: park_engelli
++ İşaretsiz boş yere
+- Kısa süreliğine engelli yerine
+- Girişe hangisi yakınsa oraya
+- Araçta oturulacaksa engelli yerine
+! Engelliler için ayrılmış yere yalnızca hakkı olanlar park eder. Süre kısa olsa ya da sürücü araçta beklese de yasak sürer.
+
+@ an085 kavsak
+? Mavi araç bir garajın giriş çıkışı önünde. Burada kısa süreliğine park edebilir mi?
+scene: park_garaj
++ Hayır, garaj giriş çıkışı boş bırakılmalıdır
+- Evet, sürücü beş dakikada dönecekse
+- Evet, ön cama telefon numarası bırakılırsa
+- Hayır, ancak dörtlü ikaz yanarsa park edebilir
+! Garaj ve benzeri yerlerin giriş çıkışlarına park etmek yasaktır. İçerideki aracın çıkışı kapanır.
+
+@ an086 kavsak
+? Yolun sağına yanaşıp duran mavi araçtan yolcu inecek. Yolcu hangi kapıyı kullanmalıdır?
+scene: indirme
++ Kaldırım tarafındaki sağ kapıyı
+- Trafiğin aktığı taraftaki sol kapıyı
+- Hangi kapıya yakınsa onu
+- Arkadan gelen araç varsa sol kapıyı
+! Sağa yanaşan araçta yolcular sağ kapıdan iner. Trafik tarafına açılan kapı, geçen araçlar için tehlike oluşturur.
+
+@ an087 kavsak
+? Mavi araç otoparktan yola çıkıyor. Kaldırımda yaya, yolda kırmızı araç var. Mavi araç ne yapmalıdır?
+scene: mulk
++ Hem yayaya hem kırmızı araca yol vermelidir
+- Yayayı bekleyip kırmızı araçtan önce çıkmalıdır
+- Kırmızı aracı bekleyip yayadan önce çıkmalıdır
+- Sağa döneceği için beklemeden yola çıkmalıdır
+! Bir mülkten karayoluna çıkan sürücü, kaldırımdaki yayalara ve yoldan geçen araçlara yol verir.
+
+# --- U dönüşü ---
+
+@ an088 kavsak
+? Bölünmüş yolda mavi araç geri dönmek istiyor. Levhalara göre nereden dönmelidir?
+scene: u_levha
++ U dönüşü yeri levhasının bulunduğu açıklıktan
+- Karşı yol boşsa ilk açıklıktan
+- Refüjün üzerinden, iki açıklığın arasından
+- İlk açıklıkta durup geri manevrayla
+! İlk açıklıkta "U dönüşü yapılmaz" levhası vardır. Dönüş, izin verilen açıklıktan, karşıdan gelenlere yol verilerek yapılır.

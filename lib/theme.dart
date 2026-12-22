@@ -1,12 +1,27 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'data/models.dart';
+
 /// Renkler yoldan gelir: asfalt, levha mavisi, şerit sarısı.
 class Yol {
   static const asfalt = Color(0xFF1B222C);
   static const mavi = Color(0xFF1256B8);
   static const sari = Color(0xFFFFC21F);
-  static const dogru = Color(0xFF1E8E4E);
-  static const yanlis = Color(0xFFD0342C);
+  static const kirmizi = Color(0xFFC42B24);
+  static const dogru = Color(0xFF18794A);
+  static const yanlis = kirmizi;
+
+  /// Asfalt üzerindeki yazılar.
+  static const cizgi = Color(0xFFF2F5F8);
+  static const cizgiSoluk = Color(0xFFB7C1CE);
+
+  /// Dersin levha zemini. İki temada da aynıdır, üzerine beyaz yazılır.
+  static Color ders(Topic t) => switch (t) {
+        Topic.trafik => mavi,
+        Topic.ilkyardim => const Color(0xFF007F66),
+        Topic.motor => const Color(0xFFA85510),
+        Topic.adab => const Color(0xFF8A3FA6),
+      };
 }
 
 extension YolColors on BuildContext {
@@ -15,6 +30,21 @@ extension YolColors on BuildContext {
   bool get dark => Theme.of(this).brightness == Brightness.dark;
   Color get good => dark ? const Color(0xFF5FCB8B) : Yol.dogru;
   Color get bad => dark ? const Color(0xFFFF8A80) : Yol.yanlis;
+
+  /// Asfalt kartın zemini; koyu temada öteki kartlardan bir ton açıktır.
+  Color get road => dark ? const Color(0xFF27313E) : Yol.asfalt;
+
+  /// Kart üzerinde ders rengi: simge, çubuk ve çizgiler için.
+  Color ders(Topic t) => dark
+      ? switch (t) {
+          Topic.trafik => const Color(0xFF5C9BFF),
+          Topic.ilkyardim => const Color(0xFF1FA79A),
+          Topic.motor => const Color(0xFFD27A2C),
+          Topic.adab => const Color(0xFFBC74DC),
+        }
+      : Yol.ders(t);
+
+  TextStyle get soft => t.bodyMedium!.copyWith(color: c.onSurfaceVariant);
 }
 
 ThemeData buildTheme(Brightness b) {
@@ -35,7 +65,7 @@ ThemeData buildTheme(Brightness b) {
     surfaceContainerLowest: dark ? const Color(0xFF1B222C) : Colors.white,
     surfaceContainerHigh: dark ? const Color(0xFF232C38) : const Color(0xFFE9EDF1),
     surfaceContainerHighest: dark ? const Color(0xFF2A3340) : const Color(0xFFE2E7ED),
-    outline: dark ? const Color(0xFF4C586A) : const Color(0xFFB4BDC9),
+    outline: dark ? const Color(0xFF6A7789) : const Color(0xFF7F8A99),
     outlineVariant: dark ? const Color(0xFF2F3947) : const Color(0xFFD9DFE6),
   );
   final base = ThemeData(colorScheme: cs, useMaterial3: true, fontFamily: 'Barlow').textTheme;

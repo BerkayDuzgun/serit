@@ -5,13 +5,22 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:serit/core/store.dart';
 import 'package:serit/data/bank.dart';
+import 'package:serit/data/lessons.dart';
 import 'package:serit/data/models.dart';
 import 'package:serit/data/parser.dart';
+import 'package:serit/data/signs.dart';
 import 'package:serit/main.dart';
+import 'package:serit/screens/achievements.dart';
+import 'package:serit/screens/daily.dart';
+import 'package:serit/screens/driving.dart';
 import 'package:serit/screens/exam.dart';
 import 'package:serit/screens/guide.dart';
 import 'package:serit/screens/practice.dart';
+import 'package:serit/screens/search.dart';
 import 'package:serit/screens/settings.dart';
+import 'package:serit/screens/study.dart';
+import 'package:serit/screens/tactics.dart';
+import 'package:serit/screens/topic_tests.dart';
 import 'package:serit/theme.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -19,7 +28,10 @@ final bank = QuestionBank([
   for (final t in Topic.values)
     for (final f in t.files) ...parseQuestions(File('assets/sorular/$f.txt').readAsStringSync(), t),
   ...signQuestions(),
+  ...signMeaningQuestions(),
 ]);
+
+final lessons = parseLessons(File('assets/dersler/dersler.txt').readAsStringSync());
 
 Future<void> setUpStore({bool onboarded = true}) async {
   SharedPreferences.setMockInitialValues({});
@@ -171,7 +183,15 @@ void main() {
         ('kavşak', PracticeScreen(title: 'Kavşaklar', questions: [scene])),
         ('levha', PracticeScreen(title: 'Levhalar', questions: [sign])),
         ('sınav listesi', const ExamIntro()),
+        ('günün sınavı', const DailyScreen()),
+        ('konu testleri', const TopicTestsScreen()),
+        for (final t in Topic.values) ('${t.title} testleri', TopicTestsScreen(topic: t)),
         ('rehber', const GuideScreen()),
+        ('başarılar', const AchievementsScreen()),
+        ('arama', const SearchScreen()),
+        for (final l in lessons) ('ders ${l.id}', LessonScreen(l)),
+        ('taktikler', const TacticsScreen()),
+        ('direksiyon', const DrivingScreen()),
         ('ayarlar', const SettingsScreen()),
       ]) {
         for (final b in Brightness.values) {

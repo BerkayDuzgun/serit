@@ -52,6 +52,8 @@ abstract class Backup {
         check((s[k] as List).every((v) => v is String));
       }
       check((s['days'] as Map).values.every((v) => v is int && v >= 0));
+      // Eski yedeklerde konu testi sonuçları yoktur.
+      check((s['tests'] as Map? ?? const {}).values.every((v) => v is int && v >= 0 && v <= 10));
       check((s['goal'] as int) > 0);
       final scale = s['scale'] as num;
       check(scale >= .9 && scale <= 1.4);

@@ -1,1 +1,1761 @@
 # Biçim: CONTRIBUTING.md
+
+@ tr601 belge
+? Kursa devam eden aday, direksiyon eğitimi sırasında yanında hangi belgeyi bulundurur?
++ K sınıfı sürücü aday belgesi
+- M sınıfı sürücü belgesi
+- Motorlu taşıt sürücüsü sertifikası
+- Uluslararası sürücü belgesi
+! K sınıfı belge yalnızca eğitim ve sınavda araç kullanmaya izin verir. Tek başına trafiğe çıkma yetkisi sağlamaz.
+
+@ tr602 belge
+? K sınıfı sürücü aday belgesinin geçerlilik süresi ne kadardır?
++ 6 ay
+- 1 hafta
+- 2 yıl
+- 10 yıl
+! Belge kurs dönemi için düşünülmüştür, bu nedenle süresi kısadır.
+
+@ tr603 belge
+? Sınavları kazanıp sertifikasını alan Elif, sürücü belgesini henüz çıkarmamıştır. Bu durumda Elif için hangisi doğrudur?
++ Kara yolunda araç kullanamaz
+- Yalnızca kendi ilinde araç kullanabilir
+- Sertifikayı yanında taşıyarak araç kullanabilir
+- Yanında deneyimli bir sürücü varsa araç kullanabilir
+! Sertifika, sınavların başarıldığını gösterir. Sürücü belgesine dönüştürülmedikçe araç kullanma yetkisi vermez.
+
+@ tr604 belge
+? Yalnızca D1 sınıfı sürücü belgesi bulunan bir kişi aşağıdakilerden hangisini kullanamaz?
++ Otobüs
+- Minibüs
+- Kamyonet
+- Lastik tekerlekli traktör
+! D1 minibüs için verilir ve B ile F sınıfı araçları da kapsar. Minibüsten büyük otobüsler D sınıfı belge gerektirir.
+
+@ tr605 belge
+? C sınıfı belgesi olan Murat, boş bir otobüsü yolcu almadan başka bir garaja götürmek istiyor. Bu durum için hangisi doğrudur?
++ D sınıfı belgesi olmadan götüremez
+- Yolcu taşımadığı için götürebilir
+- Gece trafik azken götürebilir
+- C sınıfı bütün ağır taşıtları kapsadığı için götürebilir
+! Yetki, aracın içindeki yolcuya göre değil aracın cinsine göre belirlenir. C sınıfı kamyon ve çekici içindir.
+
+@ tr606 belge
+? Azami hızı 45 km/saati geçmeyen iki tekerlekli motorlu bisikleti (moped) kullanmak için verilen belge sınıfı hangisidir?
++ M
+- F
+- G
+- C1
+! M sınıfı motorlu bisiklet içindir. F traktör, G iş makinesi, C1 ise 7.500 kilograma kadar kamyon sınıfıdır.
+
+@ tr607 belge
+? A1 sınıfı sürücü belgesiyle kullanılabilen iki tekerlekli motosikletin silindir hacmi en fazla kaç santimetreküp olabilir?
++ 125
+- 50
+- 250
+- 600
+! A1 başlangıç sınıfıdır, bu nedenle hacmin yanında motor gücü de sınırlanmıştır.
+
+@ tr608 belge
+? 22 yaşındaki bir kişi, gücü sınırlanmamış iki tekerlekli motosikletler için A sınıfı belge almak istiyor. Deneyim olarak hangisi aranır?
++ En az iki yıllık A2 sınıfı belge
+- En az bir yıllık F sınıfı belge
+- En az beş yıllık B sınıfı belge
+- En az iki yıllık M sınıfı belge
+! Güçlü motosiklete kademeli geçiş, sürücünün deneyim kazanmasını sağlar. 24 yaşını dolduranlarda bu deneyim şartı aranmaz.
+
+@ tr609 belge
+? Kamyon sürücüsü olmak isteyen ve hiç sürücü belgesi bulunmayan bir kişi önce hangi sınıf belgeyi almalıdır?
++ B
+- G
+- F
+- M
+! C1, C, D1 ve D sınıfları için en az B sınıfı belge şartı vardır. Ağır taşıttan önce temel sürüş deneyimi istenir.
+
+@ tr610 belge
+? Denetimde sürücü belgesinin geçerlilik süresinin dolduğu anlaşılan sürücüye ne yapılır?
++ Belgesi geri alınır
+- Yalnızca sözle uyarılır
+- Araç satışa çıkarılır
+- Kursa yeniden yazılması istenir
+! Belge süreli verilir, çünkü sürücünün sağlık şartları düzenli olarak yeniden değerlendirilir.
+
+@ tr611 belge
+? İkinci el otomobil satın alan kişi, satışın geçerli olması için işlemi nerede yaptırmalıdır?
++ Noterde
+- Muayene istasyonunda
+- Sigorta acentesinde
+- Oto galerisinde, imzalı sözleşmeyle
+! Tescilli araçların noter dışında yapılan satış ve devirleri geçersizdir. Elden imzalanan kâğıt mülkiyeti geçirmez.
+
+@ tr612 belge
+? Kırmızı otomobilini mevzuata uygun şekilde siyaha boyatan araç sahibi ne yapmalıdır?
++ Değişikliği 30 gün içinde tescil kaydına işletmelidir
+- Yalnızca sigorta şirketine sözlü bilgi vermelidir
+- İlk muayene tarihine kadar beklemelidir
+- Aracı satarken yeni sahibine söylemesi yeterlidir
+! Renk, aracın kimlik bilgilerindendir. Kayıtla araç birbirini tutmazsa denetim ve kaza işlemlerinde sorun çıkar.
+
+@ tr613 belge
+? Aracına sonradan LPG sistemi taktıran sürücü için hangisi doğrudur?
++ Araç özel muayeneden geçirilmelidir
+- Yakıt deposu dolu olduğu sürece işlem gerekmez
+- Araç yalnızca yerleşim yeri içinde kullanılabilir
+- Olağan muayene süresi dolana kadar beklenebilir
+! Üzerinde değişiklik yapılan araçlar, normal muayene süresi dolmasa bile ayrıca muayene edilir. Amaç değişikliğin güvenli olduğunu görmektir.
+
+@ tr614 belge
+? Trafik sigortasının süresi dolmuş bir otomobil muayene istasyonuna götürülüyor. Ne olur?
++ Araç muayeneye alınmaz
+- Araç yalnızca fren testine alınır
+- Muayene yapılır, sigorta için süre verilir
+- Muayene yapılır, sonuç sigorta şirketine gönderilir
+! Zorunlu mali sorumluluk sigortası olmayan araç muayene edilmez. Sigortasız araç trafikte bulunamaz.
+
+@ tr615 belge
+? İlk muayenesini zamanında yaptıran hususi otomobil sahibinin sonraki muayenesi kaç yıl sonradır?
++ 2
+- 1
+- 4
+- 5
+! Araç eskidikçe fren, lastik ve yönlendirme parçaları aşındığından muayene iki yılda bir yinelenir.
+
+@ tr616 belge
+? Muayene süresi geçmiş araçla yolda durdurulan sürücüyle ilgili hangisi doğrudur?
++ Araç, izin alınmadan trafikte kalamaz
+- Aracın sigortası geçerliyse işlem yapılmaz
+- Sürücü belgesi iki yıl için geri alınır
+- Araç yeni görünüyorsa denetim sonlandırılır
+! Muayenesiz aracın güvenli olduğu bilinemez. Muayenenin yaptırılması için belirli bir süreyle geçici izin düzenlenebilir.
+
+@ tr617 belge
+? Bir yıl içinde ikinci kez 100 ceza puanını dolduran sürücüye ne uygulanır?
++ Belgesi 4 ay geri alınır, psiko-teknik değerlendirme istenir
+- Yalnızca trafik eğitimine çağrılır, belgesi kendisinde kalır
+- Belgesi 15 gün geri alınır, başka bir koşul aranmadan iade edilir
+- Puanları silinir ve bir sonraki yıl yeniden değerlendirme yapılır
+! İhlalleri yineleyen sürücünün araç kullanmaya uygun olup olmadığı psiko-teknik ve psikiyatrik değerlendirmeyle incelenir.
+
+@ tr618 belge
+? Bir yıl içinde üç defa 100 ceza puanını dolduran sürücünün belgesi ne olur?
++ İptal edilir
+- 2 ay geri alınır
+- 4 ay geri alınır
+- Yalnızca sınıfı değiştirilir
+! İlk iki seferde belge süreli geri alınır. Üçüncü kez aynı sınıra ulaşmak, önceki yaptırımların davranışı değiştirmediğini gösterir.
+
+@ tr619 belge
+? Ölümle sonuçlanan bir trafik kazasına asli kusurlu olarak neden olan sürücünün belgesi ne kadar süreyle geri alınır?
++ 1 yıl
+- 1 hafta
+- 1 ay
+- 3 ay
+! Bu yaptırım, ceza puanı uygulamasından ayrı olarak kanunda düzenlenmiştir. Mahkemenin vereceği ceza da saklıdır.
+
+@ tr620 belge
+? Belgesini sekiz ay önce alan sürücü, emniyet kemeri kuralını üç kez ihlal ediyor. Sonuç ne olur?
++ Aday sürücü belgesi iptal edilir
+- Adaylık süresi altı ay uzatılır
+- Belgesi yalnızca yaz aylarında geçerli olur
+- Kemer ihlali aday sürücüleri etkilemediği için işlem yapılmaz
+! Adaylık, kurallara uyma alışkanlığının sınandığı dönemdir. Koruyucu sistem kuralının üç kez ihlali bu dönemde iptal nedenidir.
+
+@ tr621 belge
+? On yıllık sürücü olan Kemal'in belgesi iptal edilmiş, Kemal yeniden sınavlara girip belge almıştır. Kemal'in durumu nedir?
++ İki yıl boyunca aday sürücü sayılır
+- Eski deneyimi nedeniyle adaylıktan muaftır
+- Yalnızca otomatik vitesli araç kullanabilir
+- Altı ay boyunca yanında gözetmenle sürmek zorundadır
+! Adaylık yalnızca ilk kez belge alanlar için değildir. İptalden sonra yeniden belge alanlar da aynı döneme girer.
+
+@ tr622 belge
+? Türk vatandaşı bir kişi, yurt dışından aldığı sürücü belgesiyle ülkeye girişinden itibaren en fazla ne kadar süre araç kullanabilir?
++ 2 yıl
+- 15 gün
+- 3 ay
+- 10 yıl
+! Bu sürenin sonunda belgenin Türk sürücü belgesiyle değiştirilmesi gerekir. Yabancılar için süre altı aydır.
+
+@ tr623 belge
+? Uluslararası sürücü belgesiyle ilgili aşağıdakilerden hangisi doğrudur?
++ Verildiği ülkenin dışında geçerlidir
+- Bütün araç sınıflarını kullanma yetkisi verir
+- Türkiye'de ulusal belgenin yerine kullanılır
+- Sürücü belgesi olmayanlara da verilir
+! Bu belge, yabancı ülkelerdeki denetimlerde ulusal belgenin anlaşılmasını kolaylaştırır. Sürücüye yeni bir araç sınıfı kazandırmaz.
+
+@ tr624 belge
+? Sürücü belgesine gözlük kullanma şartı işlenmiş bir kişi, gözlüğünü evde unuttuğunu yola çıkarken fark ediyor. Ne yapmalıdır?
++ Gözlüğünü almadan araç kullanmamalıdır
+- Kısa mesafede yavaş giderek kullanmalıdır
+- Uzun farlarını yakarak yola devam etmelidir
+- Öndeki aracı yakından izleyerek gitmelidir
+! Belge bu şartla verilmiştir. Yeterli göremeyen sürücü levhaları, yayaları ve mesafeyi geç algılar.
+
+@ tr625 belge
+? Belgesi alkol nedeniyle geri alınan sürücü, evine beş dakikalık yolda araç kullanmak istiyor. Hangisi doğrudur?
++ Mesafe kısa olsa da araç kullanamaz
+- Alkolün etkisi geçtiyse kullanabilir
+- Trafiğin az olduğu saatte kullanabilir
+- Yanında belgeli bir yolcu varsa kullanabilir
+! Geri alma süresi boyunca sürücünün araç kullanma yetkisi yoktur. Bu yasağın mesafe ya da saat istisnası bulunmaz.
+
+@ tr626 belge
+? Araç sahibi, sürücü belgesi olmadığını bildiği arkadaşına otomobilini veriyor. Denetimde kime işlem yapılır?
++ Hem sürücüye hem araç sahibine
+- Yalnızca aracı kullanan arkadaşına
+- Yalnızca araçta bulunan yolculara
+- Araç sahibi yanında oturuyorsa hiç kimseye
+! Belgesiz araç kullanmak gibi buna izin vermek de yasaktır. Aracı teslim eden kişi, sürücünün belgesini kontrol etmelidir.
+
+@ tr627 belge
+? Çamurlu yoldan çıkan sürücü, arka plakasının okunmadığını görüyor. Ne yapmalıdır?
++ Plakayı temizleyip yola öyle devam etmelidir
+- Yağmur yağıp plakanın temizlenmesini beklemelidir
+- Ön plaka okunduğu için yola devam etmelidir
+- Plakayı söküp arka camın içine koymalıdır
+! Plaka her zaman okunur durumda olmalıdır. Kazada veya ihlalde aracın kimliği plakadan belirlenir.
+
+@ tr628 belge
+? Kusurlu olarak başka bir araca çarpan sürücünün yalnızca zorunlu trafik sigortası vardır. Kendi aracının hasarı için hangisi doğrudur?
++ Bu sigortadan karşılanmaz
+- Karşı tarafın sigortasından karşılanır
+- Yarısı devlet tarafından karşılanır
+- Zorunlu sigortadan tamamı karşılanır
+! Zorunlu sigorta, sürücünün başkalarına verdiği zararı karşılar. Kendi aracındaki hasar için kasko yaptırmak gerekir.
+
+@ tr629 belge
+? Sürücü belgesi alacak kişilerde aranan en düşük öğrenim düzeyi hangisidir?
++ İlkokul
+- Ortaokul
+- Lise
+- Üniversite
+! Sürücünün levha ve yazılı bilgileri okuyup anlayabilmesi için en az ilkokul düzeyinde eğitim almış olması istenir.
+
+@ tr630 belge
+? B sınıfı belge sahibi, gerekli A1 eğitimini ve uygulama sınavını tamamlayarak 125 cc motosiklet kullanmak istiyor. B sınıfı belgesi en az kaç yıllık olmalıdır?
++ 2
+- 1
+- 5
+- 10
+! Bu olanak, trafikte belirli bir deneyim kazanmış sürücülere tanınmıştır. Eğitim ve sınav yapılmadan yetki doğmaz.
+
+@ tr631 belge
+? B sınıfı belgesi olan bir sürücü, otomobiline azami yüklü ağırlığı 3.000 kilogram olan bir römork takacaktır. Hangi sınıf belge uygundur?
++ BE
+- F
+- D1
+- M
+! BE sınıfı, B sınıfı araçlara takılan 3.500 kilograma kadar römorkları kapsar. Ağır römork frenleme ve dönüş davranışını değiştirir.
+
+@ tr632 belge
+? Bayiden sıfır kilometre otomobil alan kişi, ilk tescil için satın alma tarihinden itibaren en geç ne kadar sürede başvurmalıdır?
++ 3 ay
+- 1 yıl
+- 2 yıl
+- 18 ay
+! Tescil, aracı ve sahibini resmî kayda bağlar. Tescil belgesi ve plakası alınmayan araç kara yoluna çıkarılamaz.
+
+@ tr633 belge
+? Başka bir araca ait plakayı kendi otomobiline takarak trafiğe çıkmak hakkında hangisi doğrudur?
++ Yasaktır ve ayrıca suç oluşturur
+- İki araç da aynı kişininse serbesttir
+- Kendi plakası kaybolduysa bir hafta serbesttir
+- Araçlar aynı marka ve renkteyse serbesttir
+! Plaka yalnızca kayıtlı olduğu araca aittir. Değiştirilmesi, kaza ve ihlallerde sorumlunun bulunmasını engeller.
+
+@ tr634 belge
+? Denetimde sürücüden belge isteyen polis memuruna karşı sürücünün yükümlülüğü nedir?
++ Sürücü belgesini göstermek
+- Belgeyi en yakın karakola götürmek
+- Yalnızca kaza olduysa belgesini göstermek
+- Belge numarasını ezbere söylemek
+! Sürücü belgesi araç kullanırken yanda taşınır ve yetkililerin her isteyişinde gösterilir. Böylece yetki ve sınıf yerinde kontrol edilir.
+
+@ tr635 cevre
+? Dizel aracı kalkış yaparken egzozdan yoğun siyah duman çıktığını fark eden sürücü ne yapmalıdır?
++ Aracını servise göstermelidir
+- Motoru daha yüksek devirde kullanmalıdır
+- Egzoz borusunun ucunu daraltmalıdır
+- Dumanın görülmemesi için gece yola çıkmalıdır
+! Siyah duman yakıtın tam yanmadığını gösterir. Arıza hem havayı kirletir hem de yakıt tüketimini artırır.
+
+@ tr636 cevre
+? Yakıt tasarrufu sağlamak ve egzoz gazını azaltmak isteyen sürücü hangi sürüş biçimini seçmelidir?
++ Sabit hızla, yumuşak gaz kullanarak gitmek
+- Her boşlukta hızlanıp ardından sert fren yapmak
+- Küçük viteste yüksek devirle uzun süre ilerlemek
+- Trafik ışığına kadar tam gaz gidip son anda durmak
+! Her gereksiz hızlanma yakıt harcar, her sert fren bu enerjiyi ısı olarak boşa çıkarır.
+
+@ tr637 cevre
+? Sürücü, lastik basınçlarının uzun süredir düşük olduğunu öğreniyor. Bu durumun çevreye etkisi hangisidir?
++ Yakıt tüketimini ve egzoz gazını artırması
+- Motor sesini tamamen kesmesi
+- Fren balatasından çıkan tozu yok etmesi
+- Egzoz gazını oksijene dönüştürmesi
+! Yumuşak lastik yolda daha çok ezilir ve yuvarlanma direnci büyür. Motor aynı yol için daha fazla yakıt yakar.
+
+@ tr638 cevre
+? Yazlıktan dönen aile, boş tavan bagajını aylardır aracın üzerinde taşıyor. Çevre açısından doğru öneri hangisidir?
++ Kullanılmayan bagajı sökmek
+- Bagajı dengelemek için içine su bidonu koymak
+- Bagajı yerinde bırakıp daha hızlı gitmek
+- Bagajı yalnızca aracın arka yarısına kaydırmak
+! Tavan bagajı boşken bile hava direncini artırır. Direnç arttıkça yakıt tüketimi ve kirlilik de artar.
+
+@ tr639 cevre
+? Okul önünde çocuğunu bekleyen velinin motoru on dakikadır çalışıyor. Bu davranışın en önemli sakıncası nedir?
++ Çocukların egzoz gazı solumasına yol açması
+- Aracın akıllı telefonla bağlantısının kesilmesi
+- Lastiklerin olduğu yerde soğuması
+- Okul zilinin sürücü tarafından duyulmaması
+! Egzoz gazı duran aracın çevresinde birikir. Çocuklar egzoz hizasına yakın olduğundan daha çok etkilenir.
+
+@ tr640 cevre
+? Egzoz sistemindeki katalitik konvertör ne işe yarar?
++ Zararlı gazları azaltır
+- Motora giren havayı ısıtır
+- Yakıtın depoda buharlaşmasını sağlar
+- Frenleme sırasında enerji depolar
+! Konvertör karbonmonoksit gibi zararlı gazları daha az zararlı maddelere dönüştürür. Sökülmesi havayı doğrudan kirletir.
+
+@ tr641 cevre
+? Kendi aracının yağını değiştiren kişi, kullanılmış yağ filtresini ne yapmalıdır?
++ Atık toplama noktasına götürmelidir
+- Süzüldükten sonra toprağa gömmelidir
+- Evsel çöp torbasına koyup sokağa bırakmalıdır
+- Mazgala boşaltıp filtreyi suyla yıkamalıdır
+! Filtrenin içinde yağ ve metal parçacıkları kalır. Toprağa ya da suya karışan yağ, temizlenmesi zor bir kirlilik yaratır.
+
+@ tr642 cevre
+? Sokakta deterjanla araç yıkamak çevre açısından neden sakıncalıdır?
++ Kirli su toprağa ve yağmur kanalına karıştığı için
+- Aracın boyası güneşte daha geç kuruduğu için
+- Islak lastikler havadaki tozu tuttuğu için
+- Deterjan yoldaki çizgileri parlattığı için
+! Akan suda deterjan, yağ ve fren tozu bulunur. Yıkama yerlerinde bu su toplanıp arıtılabilir.
+
+@ tr643 cevre
+? Aynı iş yerine giden dört komşudan her biri kendi otomobilini kullanıyor. Trafiği ve kirliliği azaltacak en uygun çözüm hangisidir?
++ Tek araçla birlikte gitmek
+- Araçları art arda konvoy hâlinde sürmek
+- Dört aracın da aynı saatte çıkmasını sağlamak
+- Araçları daha büyük motorlu olanlarla değiştirmek
+! Dört kişi için dört araç yerine bir araç, yol ve park yeri ihtiyacını da yakıt tüketimini de düşürür.
+
+@ tr644 cevre
+? Motoru soğukken çok kısa mesafelerde sık sık araç kullanmanın çevreye etkisi hangisidir?
++ Kilometre başına kirliliğin artması
+- Motor ısınmadığı için gaz çıkmaması
+- Katalitik konvertörün daha iyi çalışması
+- Egzoz gazının tamamen su buharına dönüşmesi
+! Soğuk motor daha çok yakıt harcar ve konvertör çalışma sıcaklığına ulaşamaz. Kısa mesafede yürümek daha temizdir.
+
+@ tr645 cevre
+? Kapalı garajda motoru çalıştırıp uzun süre beklemek neden tehlikelidir?
++ Karbonmonoksit birikip zehirlenmeye yol açabilir
+- Garajdaki oksijen miktarı artıp uykusuzluk yapabilir
+- Motorun titreşimi duvarların rengini bozabilir
+- Akünün aşırı dolması farların sönmesine neden olabilir
+! Karbonmonoksit renksiz ve kokusuzdur, fark edilmeden bilinç kaybına yol açar. Motor açık havada çalıştırılmalıdır.
+
+@ tr646 cevre
+? Egzoz susturucusu delinen bir otomobil geceleri mahallede yüksek ses çıkarıyor. Sürücü ne yapmalıdır?
++ Susturucuyu gecikmeden onartmalıdır
+- Aracı yalnızca gece yarısından sonra kullanmalıdır
+- Sesi bastırmak için müziği açmalıdır
+- Susturucuyu bütünüyle söküp yola devam etmelidir
+! Çevreyi rahatsız edecek derecede gürültü çıkaran araç trafikte kullanılamaz. Bozuk susturucu, gazın kabine sızmasına da yol açabilir.
+
+@ tr647 cevre
+? Hastane önündeki trafikte bekleyen sürücünün, öndeki araçlar ilerlesin diye art arda korna çalması nasıl değerlendirilir?
++ Gereksiz gürültü olduğu için yanlıştır
+- Trafiği hızlandırdığı için doğrudur
+- Kısa aralıklarla yapılırsa zorunludur
+- Gündüz saatlerinde yapılırsa doğrudur
+! Korna uyarı aracıdır, sabırsızlık belirtmek için kullanılamaz. Sıkışık trafiği açmaz, hastaları rahatsız eder.
+
+@ tr648 cevre
+? Yaz günü ormanlık alandan geçen bir araçtan yola söndürülmemiş izmarit atılıyor. En büyük tehlike hangisidir?
++ Orman yangını çıkması
+- Yolun buzlanması
+- Asfalt çizgilerinin silinmesi
+- Arkadaki aracın klimasının bozulması
+! Kuru ot, araçların yarattığı rüzgârla kolayca tutuşur. Araçtan herhangi bir şey atmak her mevsimde yasaktır.
+
+@ tr649 cevre
+? Aracının altında yakıt sızıntısı gören sürücü ne yapmalıdır?
++ Aracı kullanmayıp sızıntıyı onartmalıdır
+- Depoyu ağzına kadar doldurup basıncı artırmalıdır
+- Sızıntının üzerini su dökerek yola yaymalıdır
+- Yakıt bitene kadar normal kullanıma devam etmelidir
+! Sızan yakıt yangın çıkarabilir, toprağı ve yer altı suyunu kirletir. Yola yayılması kayganlık da oluşturur.
+
+@ tr650 cevre
+? Akaryakıt alırken tabanca kendiliğinden kapandıktan sonra depoya zorla yakıt eklemek neden yanlıştır?
++ Yakıt taşıp çevreyi kirletebilir
+- Depodaki yakıtın rengi değişebilir
+- Motorun silindir sayısı azalabilir
+- Yakıt göstergesi ters yönde çalışabilir
+! Tabanca, depo dolduğunda taşmayı önlemek için durur. Genleşme boşluğu kalmazsa yakıt dışarı sızar ve buharlaşır.
+
+@ tr651 cevre
+? Fosil yakıtlı araçların egzozundan çıkan ve küresel ısınmaya katkı veren başlıca sera gazı hangisidir?
++ Karbondioksit
+- Oksijen
+- Helyum
+- Argon
+! Yakılan yakıt arttıkça karbondioksit de artar. Bu nedenle az yakıt tüketen sürüş iklim açısından da önemlidir.
+
+@ tr652 cevre
+? İlerideki trafik ışığının kırmızı olduğunu uzaktan gören sürücünün çevreci davranışı hangisidir?
++ Gazı erken bırakıp aracı süzdürmek
+- Işığa kadar hızını artırmak
+- Vitesi boşa alıp motoru durdurmak
+- Şerit değiştirerek ilk sıraya geçmeye çalışmak
+! Gaz erken bırakılınca araç vitesteyken yavaşlar ve yakıt harcaması azalır. Fren balataları da daha az aşınır.
+
+@ tr653 cevre
+? Gece yerleşim yerinde motosikletini yüksek devirde bekleten sürücü hangi kirliliğe yol açar?
++ Hem hava hem gürültü kirliliğine
+- Yalnızca görüntü kirliliğine
+- Yalnızca toprak kirliliğine
+- Yalnızca ışık kirliliğine
+! Yüksek devir sesi büyütür ve boşuna yakıt yaktırır. Uyku saatlerindeki gürültü insan sağlığını da etkiler.
+
+@ tr654 cevre
+? Elektrikli otomobilin seyir sırasında şehir havasına sağladığı en belirgin yarar nedir?
++ Egzoz gazı çıkarmaması
+- Lastiklerinin hiç aşınmaması
+- Yoldaki tozu tamamen temizlemesi
+- Park yerine gereksinim duymaması
+! Elektrikli araçta yakıt yanmadığı için egzoz yoktur. Lastik ve yol aşınmasından gelen toz ise bu araçlarda da oluşur.
+
+@ tr655 cevre
+? Ömrünü tamamlamış otomobil lastikleri için hangisi doğrudur?
++ Toplanmak üzere yetkili satıcı veya servise bırakılmalıdır
+- Isınmak amacıyla açık alanda yakılmalıdır
+- Dere kenarına yığılarak set yapılmalıdır
+- Yol kenarındaki boş araziye bırakılmalıdır
+! Lastik doğada çok uzun süre bozulmadan kalır, yakılınca zehirli duman çıkarır. Toplanan lastikler geri kazanılabilir.
+
+@ tr656 cevre
+? Tarladan çıkan traktör sürücüsü, tekerleklerindeki çamurun asfalta döküldüğünü görüyor. Ne yapmalıdır?
++ Durup çamuru temizlemelidir
+- Hızlanarak çamurun savrulmasını sağlamalıdır
+- Çamurun kurumasını beklemek için yolda ilerlemelidir
+- Arkadaki sürücülerin yavaşlamasını yeterli görmelidir
+! Yola dökülen çamur kayganlık yaratır, özellikle motosikletleri devirebilir. Yolu kirletmek ayrıca yasaktır.
+
+@ tr657 cevre
+? Aşağıdakilerden hangisi aracın yakıt tüketimini gereksiz yere artırır?
++ Bagajda kullanılmayan ağır eşya taşımak
+- Hava filtresini zamanında değiştirmek
+- Lastikleri önerilen basınçta tutmak
+- Yolculuğu trafiğin az olduğu saate almak
+! Araç ağırlaştıkça her kalkışta daha fazla enerji gerekir. Gereksiz yükü indirmek en kolay tasarruf yoludur.
+
+@ tr658 cevre
+? Şehir merkezine gidecek sürücü, merkezin girişindeki otoparka aracını bırakıp metroyla devam ediyor. Bu uygulamanın yararı nedir?
++ Merkezdeki trafik ve hava kirliliğini azaltması
+- Aracın muayene süresini uzatması
+- Metro hattında gürültüyü artırması
+- Merkezdeki park gereksinimini büyütmesi
+! Merkezde dur kalk yapan araç sayısı azalır. Park yeri ararken harcanan yakıt da ortadan kalkar.
+
+@ tr659 cevre
+? Kırmızı ışıkta bekleyen araçtan yola plastik şişe bırakılıyor. Bu davranış için hangisi doğrudur?
++ Araç dururken de yasaktır
+- Çöp kutusu uzaksa kabul edilebilir
+- Şişe boşsa bir sakıncası yoktur
+- Yalnızca otoyolda yasaktır
+! Yola atılan her cisim hem kirlilik yaratır hem arkadan gelenler için tehlike oluşturur. Yasak, aracın o anda durmasıyla ortadan kalkmaz.
+
+@ tr660 cevre
+? Yeni otomobil alırken çevreye etkisi en düşük olanı seçmek isteyen kişi öncelikle neyi karşılaştırmalıdır?
++ Yakıt tüketimi ve salım değerlerini
+- Koltuk kumaşı ve boya renklerini
+- Ses sisteminin gücünü ve hoparlör sayısını
+- Aracın en yüksek hızını ve jant ölçüsünü
+! Aynı yolu daha az yakıtla giden araç daha az gaz çıkarır. Bu değerler araç tanıtım belgelerinde yer alır.
+
+@ tr661 kaza
+? Virajın hemen ardında kaza yapan ve yaralanmayan sürücü, dörtlü ikazı yaktıktan sonra ilk olarak ne yapmalıdır?
++ Reflektörü yaklaşan araçların göreceği yere koymalıdır
+- Hasarın fotoğrafını çekip sosyal medyada paylaşmalıdır
+- Karşı sürücüyle kusur oranını tartışmalıdır
+- Aracın içinde oturup görevlilerin gelmesini beklemelidir
+! Virajı dönen sürücü kazayı geç görür. Erken uyarı, ikinci bir kazayı önler.
+
+@ tr662 kaza
+? Yalnızca maddi hasarlı kazada iki sürücüden biri tutanağı imzalamak istemiyor. Ne yapılmalıdır?
++ Trafik polisi veya jandarma çağrılmalıdır
+- Tutanağı imzalayan sürücü tek başına ayrılmalıdır
+- Diğer sürücünün yerine yolculardan biri imza atmalıdır
+- İki sürücü de belge düzenlemeden yoluna gitmelidir
+! Anlaşmalı tutanak bütün sürücülerin rızasıyla geçerlidir. Anlaşma yoksa tespiti görevliler yapar.
+
+@ tr663 kaza
+? İki sürücü anlaşmalı tutanak düzenleyip ayrılmış, ertesi gün biri polisten yeni tutanak istemiştir. Hangisi doğrudur?
++ Sonradan kaza tespit tutanağı istenemez
+- İlk 24 saat içinde yeniden istenebilir
+- Karşı tarafa haber verilmeden istenebilir
+- Araç onarıldıktan sonra istenebilir
+! Olay yeri dağıldıktan sonra kazanın oluşu güvenle belirlenemez. Anlaşan taraflar bu sonucu kabul etmiş sayılır.
+
+@ tr664 kaza
+? Maddi hasarlı kazaya karışan araçlardan biri bir belediyeye aittir. Tutanağı kim düzenlemelidir?
++ Trafik zabıtası
+- Belediye aracının sürücüsü
+- Kazayı gören esnaf
+- Hasarı büyük olan taraf
+! Kamu kurumuna ait bir aracın karıştığı kazada taraflar kendi aralarında tutanak düzenleyemez.
+
+@ tr665 kaza
+? Hafif hasarlı kazada karşı sürücüden alkol kokusu geldiğini fark eden sürücü ne yapmalıdır?
++ Görevlileri çağırıp beklemelidir
+- Hemen anlaşmalı tutanak imzalamalıdır
+- Karşı sürücüye kahve içirip göndermelidir
+- Aracın anahtarını alıp olay yerinden ayrılmalıdır
+! Alkol şüphesi varsa tutanağı kolluk düzenler ve ölçüm yapılır. Alkollü kişinin yeniden direksiyona geçmesi de önlenir.
+
+@ tr666 kaza
+? İki otomobilin çarpışması sonucu yol kenarındaki bir dükkânın vitrini kırılıyor. Sürücüler anlaşsa bile neden görevli çağrılmalıdır?
++ Üçüncü kişiye ait eşya zarar gördüğü için
+- Kaza gündüz saatlerinde olduğu için
+- Araçların markaları farklı olduğu için
+- Dükkân sahibi sürücüleri tanımadığı için
+! Tarafların düzenleyeceği tutanak yalnızca kendi araçlarındaki hasar içindir. Başkasının malı zarar görmüşse tespiti kolluk yapar.
+
+@ tr667 kaza
+? Kaza yerinden geçmekte olan ve kazaya karışmamış bir sürücünün, yaralı varsa yükümlülüğü nedir?
++ Yardım önlemlerini alıp durumu 112'ye bildirmek
+- Kazaya karışmadığı için hiçbir işlem yapmamak
+- Yaralıların eşyalarını toplayıp aracına koymak
+- Kaza yapan araçları iterek yolu açmak
+! Kanun, oradan geçen sürücüleri de sorumlu tutar. İlk dakikalarda yapılan bildirim yaralının yaşama şansını artırır.
+
+@ tr668 kaza
+? Kaza yerinde yaralılara bakmayan, yalnızca izlemek için yavaşlayan sürücüler hangi tehlikeye yol açar?
++ Yeni bir çarpışmaya ve yardımın gecikmesine
+- Kaza izlerinin görevlilerce okunmasına
+- Yoldaki trafiğin tamamen boşalmasına
+- Yaralıların daha çabuk taşınmasına
+! Merakla yavaşlamak arkadan çarpmalara ve yığılmaya neden olur. Ambulans da bu yığılmada zaman kaybeder.
+
+@ tr669 kaza
+? Yaralanmalı kazada yaralıyı acilen hastaneye götürmek zorunda kalan sürücü için hangisi doğrudur?
++ Bu amaçla kaza yerinden ayrılabilir
+- Hiçbir koşulda olay yerinden ayrılamaz
+- Önce kaza tespit tutanağını doldurmalıdır
+- Önce sigorta şirketinden onay almalıdır
+! Yaralıya yardım, olay yerinde bekleme kuralının istisnasıdır. Sürücü durumu yetkililere de bildirmelidir.
+
+@ tr670 kaza
+? Ölümlü bir kazada aracın yeri görevliler gelmeden değiştirilirse en çok hangisi zarar görür?
++ Kazanın oluşunu gösteren iz ve deliller
+- Yolun trafik işaretlerinin renkleri
+- Aracın tescil kaydındaki bilgiler
+- Bölgenin hava durumu ölçümleri
+! Fren izi, parça ve araç konumu kazanın nasıl olduğunu anlatır. Can güvenliği gerektirmedikçe durum korunur.
+
+@ tr671 kaza
+? Kazaya karışan sürücü, karşı taraf istediğinde aşağıdakilerden hangisini göstermek zorundadır?
++ Sürücü belgesi, tescil belgesi ve sigorta bilgilerini
+- Aracın satın alma faturasını ve taksit planını
+- Telefonundaki son konuşma kayıtlarını ve mesajlarını
+- Yolculuğa çıkış nedenini gösteren yazılı bir belgeyi
+! Tarafların kimliği ve sigortası bilinmeden zarar karşılanamaz. Bu bilgilerin verilmesi kanunda açıkça istenir.
+
+@ tr672 kaza
+? Otoparkta manevra yaparken boş bir aracın aynasını kıran sürücü, sahibini bulamıyor. Araca nasıl bir bilgi bırakmalıdır?
++ Kendisine ulaşılabilecek yazılı not
+- Yalnızca özür dileyen isimsiz bir kâğıt
+- Kırılan aynanın toplanmış parçaları
+- En yakın aynacının adresini gösteren kart
+! Not, zarar görenin sürücüye ulaşmasını sağlamalıdır. Sürücü ayrıca en kısa sürede yetkililere haber verir.
+
+@ tr673 kaza
+? Hastaneye götürülmesi gerekmeyen yolcular, yol ortasında kalan kazalı araçtan indirildikten sonra nerede beklemelidir?
++ Taşıt yolunun dışında güvenli bir alanda
+- Kazalı aracın hemen önünde, yol çizgisinde
+- Reflektörün yanında, taşıt yolu üzerinde
+- İki aracın arasındaki boşlukta
+! Duran araca yeniden çarpılabilir. Yolun dışında beklemek yolcuları ikinci kazadan korur.
+
+@ tr674 kaza
+? Kazalı araçtan yakıt sızdığı görülüyor. Aşağıdakilerden hangisi yapılmamalıdır?
++ Çevrede sigara içmek
+- Kontağı kapatmak
+- İnsanları uzaklaştırmak
+- İtfaiyeyi haberdar etmek
+! Yakıt buharı küçük bir kıvılcımla tutuşabilir. Kontak kapatılır ve çevre boşaltılır.
+
+@ tr675 kaza
+? Yağmurlu havada önündeki aracı yakından izleyen sürücü, ani frende ona arkadan çarpıyor. Kusurla ilgili hangisi doğrudur?
++ Arkadan çarpan asli kusurlu sayılır
+- Yol ıslak olduğu için kimse kusurlu sayılmaz
+- Öndeki araç yavaşladığı için o asli kusurlu sayılır
+- Kusur, araçların model yılına göre belirlenir
+! Güvenli mesafeyi bırakmak arkadaki sürücünün görevidir. Islak yol bu mesafenin daha da uzun tutulmasını gerektirir.
+
+@ tr676 kaza
+? Tek yönlü yola "taşıt giremez" levhasına rağmen giren sürücü, karşıdan gelen araçla çarpışıyor. Bu sürücü neden asli kusurlu sayılır?
++ Girişi yasak yola girdiği için
+- Aracının farları yanmadığı için
+- Karşıdaki araç daha yavaş gittiği için
+- Levhanın bulunduğu sokağı tanımadığı için
+! Giriş yasağı olan yola girmek kanunda sayılan asli kusur hâllerindendir. Diğer sürücüler ters yönden araç beklemez.
+
+@ tr677 kaza
+? Asli kusur sayılan bir hareketi iki sürücü de yapmışsa kusur oranı nasıl belirlenir?
++ Kazanın oluşu ve kurallar incelenerek
+- Aracı daha pahalı olan haklı sayılarak
+- İlk telefon eden sürücü haklı sayılarak
+- Her durumda daha genç sürücü suçlanarak
+! Birden çok sürücünün kural dışı davranışı varsa her birinin kazaya etkisi ayrıca değerlendirilir.
+
+@ tr678 kaza
+? Kaza tespit tutanağı düzenleyen trafik görevlileri aşağıdakilerden hangisini tutanakta belirtmez?
++ Tarafların kusur oranını
+- Kazanın olduğu günü ve saati
+- Kaza yerinin krokisini
+- İhlal edilen trafik kuralını
+! Görevliler kimin hangi kuralı ihlal ettiğini yazar. Yüzde olarak kusur oranı tutanakta gösterilmez.
+
+@ tr679 kaza
+? Yaralanmalı trafik kazasına karışan sürücüye alkol muayenesi yapılmasıyla ilgili hangisi doğrudur?
++ Zorunludur
+- Yalnızca gece yapılır
+- Sürücü isterse yapılır
+- Yalnızca kusurlu sürücüye yapılır
+! Kanun, yaralanmalı ve ölümlü kazalarda sürücünün muayeneden geçirilmesini şart koşar. Böylece alkolün kazadaki etkisi belirlenir.
+
+@ tr680 kaza
+? Tamirhaneye, üzerinde yaralanmalı kaza izleri bulunan bir araç bırakılıyor. İşletme sahibi ne yapmalıdır?
++ Durumu gecikmeden zabıtaya bildirmelidir
+- İzleri silip onarıma hemen başlamalıdır
+- Aracı başka bir tamirhaneye göndermelidir
+- Araç sahibinden yazılı söz alıp beklemelidir
+! Onarım, olay yerinden kaçan bir sürücünün delillerini yok edebilir. Bu yüzden bildirim zorunludur.
+
+@ tr681 kaza
+? Yola fırlayan köpeğe çarpmamak için ani direksiyon kıran sürücü karşı şeride geçiyor. Bu davranışın en büyük tehlikesi nedir?
++ Karşıdan gelen araçla kafa kafaya çarpışmak
+- Aracın kornasının kendiliğinden çalması
+- Lastik basıncının birden yükselmesi
+- Emniyet kemerinin kilitlenip açılmaması
+! Kafa kafaya çarpışmada iki aracın hızı etkisini birlikte gösterir. Doğru tepki, direksiyonu düz tutup fren yapmaktır.
+
+@ tr682 kaza
+? Kaza geçiren aracın hava yastıkları açılmış ve motoru çalışmaya devam ediyor. Araçtan inmeden önce sürücü ne yapmalıdır?
++ Kontağı kapatmalıdır
+- Aracı ileri geri hareket ettirmelidir
+- Motorun soğuması için gaza basmalıdır
+- Hava yastığını yerine takmaya çalışmalıdır
+! Çalışan motor ve elektrik sistemi, sızan yakıtla birleşince yangın çıkarabilir.
+
+@ tr683 kaza
+? Kaza yerine ilk ulaşan kişi 112'yi aradığında, ekibin en çok işine yarayacak bilgi hangisidir?
++ Kazanın tam yeri ve yaralı sayısı
+- Araçların tahmini satış değeri
+- Sürücülerin hangi okuldan mezun olduğu
+- Hangi sürücünün suçlu göründüğü
+! Doğru konum ekibin gecikmesini, yaralı sayısı ise yetersiz ambulans gönderilmesini önler.
+
+@ tr684 kaza
+? Arka arkaya zincirleme kazaya karışan sürücü, aracından inmek için neyi beklemelidir?
++ Arkadan gelen araçların durduğunu görmeyi
+- Bütün sürücülerin tutanak doldurmasını
+- Sigorta şirketinin telefonla aramasını
+- Öndeki aracın tamamen boşaltılmasını
+! Zincirleme kazada çarpmalar sürebilir. Trafik durmadan araç dışına çıkan kişi araçlar arasında sıkışabilir.
+
+@ tr685 kaza
+? Gece kaza yerinde uyarı işareti koymak için yol kenarında yürüyecek sürücü kendisi için hangi önlemi almalıdır?
++ Reflektif yelek giymelidir
+- Telefonunun sesini kapatmalıdır
+- Yolun ortasından yürümelidir
+- Farlara sırtını dönüp koşmalıdır
+! Koyu renk giysili kişi gece çok geç görülür. Reflektif yelek, far ışığını geri yansıtarak uzaktan fark edilmeyi sağlar.
+
+@ tr686 kaza
+? Aşağıdakilerden hangisi trafik kazasının tanımına uygun bir olaydır?
++ Hareket hâlindeki aracın yayaya çarpıp yaralaması
+- Garajda duran aracın aküsünün boşalması
+- Araç sahibinin anahtarını kaybetmesi
+- Otoparkta bekleyen araca kuş pisliği düşmesi
+! Trafik kazasında kara yolu üzerinde hareket hâlindeki bir araç bulunur ve olay ölüm, yaralanma veya zararla sonuçlanır.
+
+@ tr687 kaza
+? Kazaya karışan sürücülerden birinin belgesi yalnızca motosiklet için geçerlidir, fakat otomobil kullanmaktadır. Tutanakla ilgili hangisi doğrudur?
++ Taraflar kendi aralarında düzenleyemez
+- Hasar küçükse taraflar düzenleyebilir
+- Belgesi yeterli olan sürücü tek başına düzenler
+- Tutanak düzenlenmesine hiç gerek yoktur
+! Belgenin kullanılan araç için yeterli olmaması, belgesiz sürücüyle aynı sonucu doğurur ve kolluk çağrılır.
+
+@ tr688 kaza
+? Anlaşmalı tutanak düzenlenecek kazada olay yeri fotoğrafı çekilirken hangisine dikkat edilmelidir?
++ Araçların konumu ve plakaların görünmesine
+- Yalnızca sürücülerin yüzünün görünmesine
+- Fotoğrafın tek bir hasara yakından çekilmesine
+- Araçların önce yıkanıp temizlenmiş olmasına
+! Araçlar kaldırıldıktan sonra kazanın nasıl olduğunu fotoğraflar gösterir. Geniş açı ve plaka bu yüzden önemlidir.
+
+@ tr689 kaza
+? Aynı kavşakta sürekli yandan çarpma kazaları olduğunu gören bir sürücünün çıkaracağı en doğru sonuç hangisidir?
++ Kavşağa yavaşlayarak ve kontrol ederek girmek
+- Kavşağı mümkün olan en yüksek hızla geçmek
+- Kavşakta yalnızca kornaya güvenmek
+- Diğer sürücülerin duracağını varsaymak
+! Yandan çarpmalar çoğunlukla geçiş hakkına uyulmamasından kaynaklanır. Haklı olan sürücü de hataya hazırlıklı olmalıdır.
+
+@ tr690 kaza
+? Kaza sonrası kendini iyi hisseden fakat başını çarpmış olan sürücü için en doğru davranış hangisidir?
++ Araç kullanmayıp sağlık kontrolünden geçmek
+- Uyuyup ağrı olursa ertesi hafta doktora gitmek
+- Hemen yola çıkıp dikkatini sürüşe vermek
+- Ağrı kesici alarak yolculuğu tamamlamak
+! Kafa içi kanamanın belirtileri saatler sonra ortaya çıkabilir. Direksiyon başında bilinç kaybı yeni bir kazaya yol açar.
+
+@ tr691 kis
+? Hava sıcaklığı sıfırın altındayken ıslak gibi görünen, parlak ve koyu asfalt neyin belirtisi olabilir?
++ Gizli buzlanmanın
+- Yeni çizilmiş şeritlerin
+- Lastik izlerinin kuruduğunun
+- Yolun ısıtılarak kurutulduğunun
+! İnce ve saydam buz, asfaltın renginde göründüğü için geç fark edilir. Bu kesimde hız önceden düşürülmelidir.
+
+@ tr692 kis
+? Kuru yolda giden sürücü, soğuk bir sabah viyadüğe yaklaşıyor. Neden önceden yavaşlamalıdır?
++ Viyadük, yoldan önce buz tutabildiği için
+- Viyadükte lastiklerin basıncı yükseldiği için
+- Viyadük üzerinde farlar daha zayıf yandığı için
+- Viyadükte asfalt her zaman daha dar olduğu için
+! Köprü ve viyadük alttan da soğuk hava alır, toprağın ısısından yararlanamaz. Yol kuru olsa bile üzeri buzlu olabilir.
+
+@ tr693 kis
+? Buz üzerinde ABS'siz bir araçla fren yaparken tekerleklerin kilitlendiğini hisseden sürücü ne yapmalıdır?
++ Freni gevşetip yeniden kademeli basmalıdır
+- Freni daha sert basarak basılı tutmalıdır
+- Direksiyonu sonuna kadar çevirmelidir
+- Motoru durdurup el frenini çekmelidir
+! Kilitlenen tekerlek kayar ve direksiyona yanıt vermez. Tekerlek yeniden dönünce yön verme olanağı geri gelir.
+
+@ tr694 kis
+? Patinaj zinciri takılacak en uygun yer ve zaman hangisidir?
++ Karlı kesime girmeden, düz ve güvenli bir alanda
+- Araç yokuşta kaymaya başladıktan sonra yolun ortasında
+- Tünelin içinde, trafik akarken sağ şeritte
+- Yokuşun tepesine varıldıktan sonra dönemeçte
+! Rampada durup zincir takmaya çalışmak yolu kapatır ve aracın kaymasına yol açabilir.
+
+@ tr695 kis
+? Zincir takmadan karlı rampaya giren bir kamyon kayarak yolu kapatıyor. Kamyon sürücüsünün hatası nedir?
++ Kar zincirini zamanında kullanmaması
+- Rampaya sağ şeritten girmesi
+- Gündüz kısa farlarını yakması
+- Öndeki araçla arasını fazla açması
+! Kamyon, çekici ve otobüs sürücüleri güvenle ilerleyemedikleri karlı yolda zincir kullanmak zorundadır. Kayan tek bir ağır araç bütün yolu kapatır.
+
+@ tr696 kis
+? Kar bütün yol çizgilerini örtmüştür. Sürücü yolun kenarını anlamak için neden yararlanmalıdır?
++ Kenar dikmeleri ve levhalardan
+- Karşıdan gelen aracın farlarından
+- Yolun ortasında biriken kar yığınından
+- Aracının dikiz aynasındaki görüntüden
+! Dikme ve levhalar kar altında da görünür, yolun sınırını ve dönemeci gösterir. Kenara fazla yaklaşan araç hendeğe düşebilir.
+
+@ tr697 kis
+? Kış lastiğinin yanağında aranan işaretlerden biri hangisidir?
++ M+S
+- ABS
+- LPG
+- ESP
+! M+S işareti çamur ve kar anlamındaki sözcüklerin kısaltmasıdır. Kar tanesi işareti de kış lastiğini gösterir.
+
+@ tr698 kis
+? Kış lastiğinin hava sıcaklığı düştüğünde yaz lastiğine göre üstünlüğü nedir?
++ Kauçuğunun soğukta esnek kalması
+- Hiç hava basıncına gerek duymaması
+- Buz üzerinde kaymayı tümüyle önlemesi
+- Takip mesafesi bırakma gereğini kaldırması
+! Yaz lastiği soğukta sertleşir ve tutunması azalır. Kış lastiği tutunmayı artırır ama fizik kurallarını ortadan kaldırmaz.
+
+@ tr699 kis
+? Aracında patinaj zinciri bulunan ticari kamyonet sürücüsü, kış lastiği zorunluluğu döneminde yaz lastiğiyle yola çıkıyor. Hangisi doğrudur?
++ Zincir, kış lastiği yerine geçmez
+- Zincir bagajda durduğu sürece yaz lastiği yeterlidir
+- Yük boşsa kış lastiği zorunluluğu kalkar
+- Zincir takılınca dönem bitene kadar muafiyet doğar
+! Zincir karlı ve buzlu kesimler içindir. Kış lastiği ise soğuk ve ıslak yol dâhil bütün yolculukta tutunma sağlar.
+
+@ tr700 kis
+? Karda kalan aracın tekerlekleri boşa dönüyor. Sürücü aracı kurtarmak için önce ne yapmalıdır?
++ Tekerleklerin önündeki karı temizlemelidir
+- Gaza sonuna kadar basıp beklemelidir
+- Lastiklerin havasını tamamen boşaltmalıdır
+- Tekerleklerin üzerine sıcak su dökmelidir
+! Boşa dönen tekerlek karı eritip buza çevirir ve daha derine gömülür. Tekerlek önüne kum veya paspas koymak da yardımcı olur.
+
+@ tr701 kis
+? Tipide yolda mahsur kalan ve motorunu ara ara çalıştırarak ısınan sürücü neyi kontrol etmelidir?
++ Egzoz çıkışının karla kapanmadığını
+- Radyonun sesinin yeterince açık olduğunu
+- Yakıt deposunun kapağının açık olduğunu
+- Bütün camların sıkıca kapalı kaldığını
+! Egzoz tıkanırsa karbonmonoksit kabine sızabilir. Bir cam biraz aralanarak hava değişimi de sağlanmalıdır.
+
+@ tr702 kis
+? Kar nedeniyle görevlilerin trafiğe kapattığı yola gelen sürücü nasıl davranmalıdır?
++ Yola girmeyip görevlinin yönlendirmesine uymalıdır
+- Aracı dört çekerliyse barikatın yanından geçmelidir
+- Görevli uzaklaşınca kapalı yola girmelidir
+- Önceki araçların izinden giderek yola girmelidir
+! Kapatılan yolda mahsur kalan araç, kar mücadelesini ve acil yardım araçlarının geçişini engeller.
+
+@ tr703 kis
+? Kışın yola çıkarken ön camı buz tutmuş sürücü camı nasıl temizlemelidir?
++ Buz kazıyıcıyla
+- Kaynar su dökerek
+- Demir anahtarla kazıyarak
+- Silecekleri buz üzerinde çalıştırarak
+! Kaynar su camı çatlatabilir, metal cisim camı çizer. Kuru buzda silecek lastiği yırtılır ve motoru zorlanır.
+
+@ tr704 kis
+? Gece kar yağışında uzun süre giden sürücü, farlarının yolu giderek daha az aydınlattığını görüyor. Ne yapmalıdır?
++ Uygun yerde durup farlardaki karı temizlemelidir
+- Farlarını söndürüp park ışıklarıyla devam etmelidir
+- Uzun farlarını yakıp hızını artırmalıdır
+- Öndeki aracın farlarından yararlanmak için ona yaklaşmalıdır
+! Kar ve çamur far camını örterek ışığı keser. Arka lambalar da temizlenmezse araç arkadan geç fark edilir.
+
+@ tr705 kis
+? Karlı yolda sürekli yükselen bir rampaya yaklaşan sürücü nasıl hareket etmelidir?
++ Uygun vitesle, durmadan ve sabit hızla çıkmalıdır
+- Rampanın ortasında durup vites küçültmelidir
+- Öndeki aracın tamponuna yaklaşarak çıkmalıdır
+- Tam gazla başlayıp her dönemeçte fren yapmalıdır
+! Rampada duran araç yeniden kalkarken patinaja düşebilir. Öndeki araç yukarı çıkana kadar mesafeyi açmak da yararlıdır.
+
+@ tr706 kis
+? Buzlu yolda takip mesafesi neden kuru yola göre çok daha uzun tutulur?
++ Fren mesafesi birkaç kat uzadığı için
+- Araçların motoru daha hızlı ısındığı için
+- Öndeki aracın farları daha parlak olduğu için
+- Direksiyonun daha ağır dönmesi gerektiği için
+! Buz üzerinde lastikle yol arasındaki sürtünme çok düşüktür. Kuru yolda yeten iki saniyelik aralık burada yetmez.
+
+@ tr707 kis
+? Yoğun sis ve kar yağışında önündeki aracın arka lambalarını yakından izleyerek ilerleyen sürücü hangi hatayı yapmaktadır?
++ Duracak mesafe bırakmamaktadır
+- Trafik ışıklarını erken fark etmektedir
+- Yolun kenar çizgisinden yararlanmaktadır
+- Öndeki sürücünün görüşünü artırmaktadır
+! Öndeki araç durur ya da yoldan çıkarsa arkadaki de aynısını yapar. Hız, görülen mesafede durulabilecek düzeyde olmalıdır.
+
+@ tr708 kis
+? Güneşli bir kış gününde, orman içinden geçen yolun yalnızca ağaç gölgesindeki bölümü için hangi olasılık düşünülmelidir?
++ Buzun hâlâ çözülmemiş olması
+- Asfaltın aşırı ısınıp yumuşaması
+- Hız sınırının kendiliğinden artması
+- Yolun diğer kesimlerden daha kuru olması
+! Güneş almayan yerde sıcaklık düşük kalır. Kuru yoldan birden buza giren sürücü hazırlıksız yakalanır.
+
+@ tr709 kis
+? Uzun kış yolculuğuna çıkacak sürücünün aracında bulundurması en yararlı olan grup hangisidir?
++ Zincir, çekme halatı, takoz ve battaniye
+- Plaj havlusu, güneşlik, şemsiye ve terlik
+- Yedek koltuk kılıfı, oda kokusu ve minder
+- Tavan bagajı, bisiklet taşıyıcı ve buzluk
+! Zincir, halat ve takoz araçla ilgili sorunları çözmeye yarar. Battaniye ise yol kapanırsa soğuktan korur.
+
+@ tr710 kis
+? Karlı yolda viraja giren sürücü, hızını ne zaman düşürmelidir?
++ Viraja girmeden önce
+- Virajın tam ortasında
+- Virajdan çıktıktan sonra
+- Araç kaymaya başladığı anda
+! Viraj içinde fren yapmak, zaten az olan tutunmayı böler ve kaymayı başlatır.
+
+@ tr711 kis
+? Camların içten buğulandığını gören sürücü ne yapmalıdır?
++ Havalandırmayı cama yöneltip klimayı çalıştırmalıdır
+- Bütün hava kanallarını kapatıp yola devam etmelidir
+- Buğuyu ıslak bezle silip hızını artırmalıdır
+- Küçük bir bölümü eliyle açıp yola devam etmelidir
+! Klima havadaki nemi azaltır, cama gelen hava yüzeyi kurutur. Görüş açılmadan yola devam edilmemelidir.
+
+@ tr712 kis
+? ABS bulunan araçla karlı yolda sert fren yapan sürücü, pedalda titreşim hissediyor. Ne yapmalıdır?
++ Pedala basmayı sürdürüp aracı yönlendirmelidir
+- Pedalı bırakıp motoru durdurmalıdır
+- Titreşim bitene kadar el frenini çekmelidir
+- Pedala hızla basıp çekerek pompalamalıdır
+! Titreşim, sistemin tekerleğin kilitlenmesini önlediğini gösterir. ABS direksiyon hâkimiyetini korur ama buzda duruşu kısaltmayabilir.
+
+@ tr713 kis
+? Kar yağışı altında gündüz seyreden aracın kısa farlarının yanması neden önemlidir?
++ Araç, diğer sürücülerce daha erken görülür
+- Farların ısısı yoldaki karı hemen eritir
+- Motor daha kısa sürede çalışma ısısına ulaşır
+- Yanan farlar öndeki araca geçiş isteği bildirir
+! Kar, beyaz ve gri araçları arka planla birleştirir. Kısa far gündüz de aracın fark edilmesini sağlar.
+
+@ tr714 kis
+? Yola serpilen tuzla ilgili sürücünün bilmesi gereken hangisidir?
++ Çok düşük sıcaklıkta buzu eritmeyebilir
+- Tuzlanan yolda kayma olasılığı tamamen biter
+- Tuz, lastiklerin yola yapışmasını sağlar
+- Tuzlama yapılan yolda hız sınırı yükseltilir
+! Tuzun etkisi soğuk arttıkça azalır ve belirli bir sıcaklığın altında kaybolur. Tuzlanmış yolda da dikkat sürdürülmelidir.
+
+@ tr715 kural
+? Bebeğini ön koltukta, yüzü geriye dönük bebek koltuğunda taşımak isteyen sürücü önce ne yapmalıdır?
++ Ön yolcu hava yastığını devre dışı bırakmalıdır
+- Koltuğu ön panele mümkün olduğunca yaklaştırmalıdır
+- Bebeği emniyet kemerinin üzerine oturtmalıdır
+- Hava yastığının üzerine kalın bir örtü sermelidir
+! Açılan hava yastığı geriye dönük koltuğa çok sert vurur ve bebeği ağır yaralar. Yastık kapatılmadan bu yerde taşınamaz.
+
+@ tr716 kural
+? Çocuk bağlama sistemi bulunmayan bir otomobilde kaç yaşın altındaki çocuklar taşınamaz?
++ 3
+- 6
+- 9
+- 12
+! Küçük çocuğun bedeni yetişkin kemerine uygun değildir. Uygun koltuk yoksa kemer onu tutamaz, yaralayabilir.
+
+@ tr717 kural
+? Çocuk koltuğu bulunmayan bir taksiye altı yaşındaki çocuğuyla binen yolcu, çocuğu nereye oturtmalıdır?
++ Arka koltuğa
+- Ön koltuğa
+- Kendi kucağına
+- Sürücünün yanındaki boşluğa
+! Takside çocuk bağlama sistemi yoksa çocuğun arka koltukta oturması zorunludur. Arka koltuk ön çarpışmada daha korunaklıdır.
+
+@ tr718 kural
+? On iki yaşındaki yolcunun emniyet kemerini takmadığını gören sürücü için hangisi doğrudur?
++ Kemerin takılmasını sağlamak sürücünün görevidir
+- Sorumluluk yalnızca çocuğun kendisine aittir
+- Arka koltukta oturan çocuk kemer takmak zorunda değildir
+- Kısa yolculuklarda çocuk için kemer aranmaz
+! Kanun, 15 yaşını doldurmamış çocukların koruyucu sistem kullanmasından sürücüyü sorumlu tutar.
+
+@ tr719 kural
+? Emniyet kemerinin omuz bölümünü kolunun altından geçirerek takan yolcunun durumu nedir?
++ Kemer kullanmamış sayılır
+- Kısa boyluysa doğru kullanmış sayılır
+- Yalnızca arka koltukta doğru kullanmış sayılır
+- Kemer tokası kapalı olduğu için kurallara uymuştur
+! Koruyucu sistem usulüne uygun kullanılmalıdır. Koltuk altından geçen kemer, çarpışmada kaburga ve iç organlara zarar verir.
+
+@ tr720 kural
+? Sağlık sorunu nedeniyle emniyet kemeri takamayan kişi, bu durumu denetimde nasıl kanıtlar?
++ Sağlık kuruluşundan aldığı raporla
+- Yanındaki yolcunun tanıklığıyla
+- Kullandığı ilacın kutusunu göstererek
+- Durumunu sözlü olarak anlatarak
+! Muafiyet yalnızca raporda yazılı süre için geçerlidir. Rapor, görevlilerin isteği üzerine gösterilir.
+
+@ tr721 kural
+? Koltuk başlığını (kafalık) doğru yüksekliğe ayarlamanın en önemli yararı nedir?
++ Arkadan çarpmada boyun yaralanmasını azaltması
+- Uzun yolda arka camın daha iyi görünmesi
+- Emniyet kemerine olan gereksinimi kaldırması
+- Koltuk kumaşının daha geç yıpranmasını sağlaması
+! Arkadan çarpmada baş geriye savrulur. Başın arkasına denk gelen başlık bu hareketi sınırlar.
+
+@ tr722 kural
+? Arka koltukta kemersiz oturan yolcu, önden çarpmada ön koltuktakiler için neden tehlikelidir?
++ Öne savrulup onlara çarpabileceği için
+- Ön hava yastıklarını kapatabileceği için
+- Fren pedalının sertleşmesine neden olacağı için
+- Ön kemerlerin kilidini açabileceği için
+! Bağlı olmayan beden, aracın çarpmadan önceki hızıyla ilerlemeyi sürdürür. Bu yüzden arka kemer herkesi korur.
+
+@ tr723 kural
+? Sürücü, seyir hâlinde gösterge yanındaki ekrandan dizi izliyor. Bu davranış hakkında hangisi doğrudur?
++ Trafiğin yavaş aktığı yerde de yasaktır
+- Ses kapalıysa serbesttir
+- Otomatik vitesli araçlarda serbesttir
+- Yalnızca ağır taşıt sürücülerine yasaktır
+! Video görüntüsü dikkati yoldan uzaklaştırır. Navigasyon ve park kamerası gibi sürüşe yardım eden görüntüler bu yasağın dışındadır.
+
+@ tr724 kural
+? Ön cama, sürücünün görüşünü kapatan büyük süs eşyası asmak hakkında hangisi doğrudur?
++ Yasaktır
+- Eşya hafifse serbesttir
+- Yalnızca gece yasaktır
+- Yolcu izin verirse serbesttir
+! Görüş alanındaki eşya, küçük bir açıyla bile bir yayayı veya motosikletliyi saklayabilir.
+
+@ tr725 kural
+? Navigasyona yeni adres girmesi gereken sürücü için en güvenli davranış hangisidir?
++ Uygun bir yerde durup adresi girmek
+- Trafik seyrekken seyir hâlinde yazmak
+- Dizleriyle direksiyonu tutarak yazmak
+- Öndeki aracı izlerken kısa kısa yazmak
+! Adres yazmak gözü, eli ve düşünceyi aynı anda sürüşten ayırır. Birkaç saniyede onlarca metre kontrolsüz gidilir.
+
+@ tr726 kural
+? Ele alınmadan kullanılan telefon sistemiyle uzun ve gergin bir görüşme yapan sürücüde hangi risk sürer?
++ Dikkatinin yoldan uzaklaşması
+- Araç kliması nedeniyle sesin kısılması
+- Telefonun hız göstergesini bozması
+- Direksiyonun kendiliğinden kilitlenmesi
+! Eller direksiyonda olsa bile zihin konuşmadadır. Sürücü baktığı tehlikeyi algılamakta gecikebilir.
+
+@ tr727 kural
+? Grip ilacı kullanan sürücü, prospektüste "uyku yapabilir" uyarısını görüyor. Ne yapmalıdır?
++ Etkisi geçene kadar araç kullanmamalıdır
+- İlacın üzerine çay içip yola çıkmalıdır
+- İlacı iki katına çıkarıp hemen yola çıkmalıdır
+- Camları açıp daha hızlı gitmelidir
+! Uyku yapan ilaçlar tepki süresini uzatır. Uygun ilaç için hekime veya eczacıya danışılmalıdır.
+
+@ tr728 kural
+? Alkol aldıktan sonra soğuk duş yapmak ve kahve içmek hakkında hangisi doğrudur?
++ Kandaki alkolü düşürmez
+- Alkolün etkisini on dakikada bitirir
+- Sürücüyü yasal sınırın altına indirir
+- Yalnızca bira içenlerde işe yarar
+! Alkolü karaciğer belirli bir hızla parçalar ve bu süreç hızlandırılamaz. Tek çözüm zaman geçmesini beklemektir.
+
+@ tr729 kural
+? Kendi adına kayıtlı hususi kamyoneti kullanan sürücü için yasal alkol sınırı kaç promildir?
++ 0,20
+- 0,50
+- 0,80
+- 1,20
+! 0,50 promillik sınır yalnızca hususi otomobil içindir. Kamyonet otomobil sayılmadığından daha düşük sınır uygulanır.
+
+@ tr730 kural
+? Denetimde alkol ölçümü yaptırmayı reddeden sürücü için hangisi doğrudur?
++ Sürücü belgesi geri alınır
+- Sözlü uyarıyla yoluna devam eder
+- Ölçümü ertesi gün yaptırması yeterlidir
+- Belirti yoksa işlem yapılmadan bırakılır
+! Ölçümden kaçmak, alkollü araç kullanmayı gizleme yolu olamasın diye ayrı bir yaptırıma bağlanmıştır.
+
+@ tr731 kural
+? Uyuşturucu madde etkisinde araç kullandığı tespit edilen sürücünün belgesine ne yapılır?
++ İptal edilir
+- Bir hafta geri alınır
+- Yalnızca puan işlenir
+- Sınıfı düşürülerek geri verilir
+! Uyuşturucu madde algıyı, karar vermeyi ve hareketleri bozar. Bu nedenle promil gibi bir alt sınır tanınmaz.
+
+@ tr732 kural
+? Düğün konvoyundaki araçlar şeritleri kapatıp yolda durarak trafiği kesiyor. Bu davranış hakkında hangisi doğrudur?
++ Yasaktır
+- Dörtlü ikaz yakılırsa serbesttir
+- Beş dakikadan kısa sürerse serbesttir
+- Konvoyun önünde gelin arabası varsa serbesttir
+! Keyfî olarak yolu kesmek hem kaza riski yaratır hem de ambulans gibi araçların geçişini engeller.
+
+@ tr733 kural
+? Konvoy hâlinde giden araçlar aralarında nasıl bir boşluk bırakmalıdır?
++ Geçen araçların güvenle girebileceği kadar
+- Yabancı araç giremeyecek kadar kısa
+- Yalnızca bir motosiklet sığacak kadar
+- Bütün araçlar tampon tampona gelecek kadar
+! Konvoyu geçen sürücü gerektiğinde sağa girebilmelidir. Boşluk yoksa karşıdan gelen araçla karşı karşıya kalır.
+
+@ tr734 kural
+? Sürücü, kendisine yol vermeyen aracı takip edip kavga etmek için aracından inmek istiyor. Hangisi doğrudur?
++ Bu amaçla takip etmek ve araçtan inmek yasaktır
+- Karşı sürücü hatalıysa takip etmesi haklı görülür
+- Yalnızca yerleşim yeri içinde takip etmesi yasaktır
+- Araçtan inmeden sıkıştırması kurallara uygundur
+! Trafikteki öfke, küçük bir hatayı ağır bir suça ve kazaya dönüştürebilir. Uzaklaşmak ve gerekirse 112'yi aramak doğrudur.
+
+@ tr735 kural
+? Denetim noktasında görevlinin "dur" işaretini gören sürücü, belgelerini unuttuğunu fark ediyor. Ne yapmalıdır?
++ Güvenli biçimde durup durumu açıklamalıdır
+- Işıklarını söndürüp noktadan hızla geçmelidir
+- Ters yöne dönerek denetimden uzaklaşmalıdır
+- Aracını yolda bırakıp yürüyerek ayrılmalıdır
+! Dur emrinden kaçmak çok daha ağır yaptırım doğurur ve çevredekileri tehlikeye atar.
+
+@ tr736 kural
+? Hususi otomobile ambulans sireni ve mavi-kırmızı tepe lambası takmak hakkında hangisi doğrudur?
++ Yasaktır
+- Hasta taşınırken serbesttir
+- Yalnızca şehir dışında serbesttir
+- Lamba kapalı tutulursa zorunludur
+! Bu donanımlar geçiş üstünlüğü olan araçlara özeldir. Yaygınlaşırsa sürücüler gerçek acil araçları ayırt edemez.
+
+@ tr737 kural
+? Görüşün kapalı olduğu dağ yolu virajına gündüz yaklaşan sürücünün kısa bir korna çalması nasıl değerlendirilir?
++ Gelişini haber verdiği için uygundur
+- Her durumda yasak olduğu için yanlıştır
+- Yalnızca yaya görüldüğünde uygundur
+- Karşıdaki aracı durdurmak için zorunludur
+! Korna, yakın ilerisi görülmeyen yerlerde uyarı için kullanılabilir. Gerektiğinden uzun çalınması ise yasaktır.
+
+@ tr738 kural
+? Yağmurda yüksek hızla giden aracın direksiyonu birden hafifliyor. Lastikler su tabakası üzerinde kalmıştır. Ne yapılmalıdır?
++ Gazdan çekilip direksiyon düz tutulmalıdır
+- Frene ani ve kuvvetli basılmalıdır
+- Direksiyon hızla sağa kırılmalıdır
+- Lastikler tutunana kadar gaz artırılmalıdır
+! Suda kızaklama hız düşünce kendiliğinden azalır. Ani fren veya direksiyon, lastik yeniden tutunduğunda aracı savurur.
+
+@ tr739 kural
+? Uzun süredir yağış almamış yolda yağmurun ilk dakikaları neden özellikle tehlikelidir?
++ Toz ve yağ suyla karışıp yolu kayganlaştırdığı için
+- Asfalt aniden donduğu için
+- Silecekler ilk dakikalarda çalışmadığı için
+- Yağmur suyu lastikleri şişirdiği için
+! Yolda biriken yağ ve toz ince, kaygan bir tabaka oluşturur. Yağış sürdükçe bu tabaka büyük ölçüde yıkanır.
+
+@ tr740 kural
+? Seyir hâlinde motor kaputu birden açılıp ön camı kapatıyor. Sürücü ne yapmalıdır?
++ Yan camdan bakıp kademeli yavaşlamalıdır
+- Ani fren yapıp bulunduğu şeritte durmalıdır
+- Hızını artırarak kaputun kapanmasını sağlamalıdır
+- Direksiyonu bırakıp kaputu eliyle indirmelidir
+! Ani duruş arkadan çarpmaya yol açar. Yan camdan ve varsa kaputun altındaki aralıktan bakılarak güvenli kenara çıkılır.
+
+@ tr741 kural
+? Gaz pedalı basılı kalan düz vitesli aracın sürücüsü ne yapmalıdır?
++ Debriyaja basıp frenle durmalıdır
+- Kontak anahtarını çekip çıkarmalıdır
+- Bir üst vitese geçip beklemelidir
+- Pedala eliyle uzanıp kaldırmalıdır
+! Debriyaj motorun gücünü tekerleklerden ayırır. Anahtarın çıkarılması direksiyonu kilitleyebilir.
+
+@ tr742 kural
+? Tünelde ilerlerken aracından duman çıktığını gören sürücü, tünelin çıkışına çok yakınsa ne yapmalıdır?
++ Mümkünse aracı tünelin dışına çıkarmalıdır
+- Tünelin ortasında geri dönmelidir
+- Motor kaputunu tünel içinde açmalıdır
+- Farlarını söndürüp olduğu yerde beklemelidir
+! Kapalı alanda duman hızla birikir ve kaçışı zorlaştırır. Çıkılamıyorsa araç kenara alınır, motor durdurulur ve acil çıkışlar kullanılır.
+
+@ tr743 kural
+? Yolda bir koyun sürüsüyle karşılaşan sürücü nasıl davranmalıdır?
++ Yavaşlayıp gerekirse durmalıdır
+- Korna çalarak sürüyü dağıtmalıdır
+- Sürünün ortasından hızla geçmelidir
+- Uzun farlarını yakarak hayvanları kovalamalıdır
+! Ürken hayvanlar her yöne kaçabilir. Sürü geçene ya da çoban yol açana kadar beklemek en güvenlisidir.
+
+@ tr744 kural
+? Gün batımında güneş doğrudan gözüne gelen sürücü ne yapmalıdır?
++ Yavaşlayıp güneşliği kullanmalıdır
+- Bir gözünü kapatıp hızını korumalıdır
+- Öndeki araca yaklaşıp gölgesine girmelidir
+- Uzun farlarını yakıp sol şeride geçmelidir
+! Kamaşan göz, yayayı ve ışıkları geç seçer. Temiz bir ön cam da parlamayı belirgin biçimde azaltır.
+
+@ tr745 kural
+? Yol çalışması yapılan kesime yaklaşan sürücü, geçici işaretlerin eski yol çizgileriyle uyuşmadığını görüyor. Ne yapmalıdır?
++ Geçici işaret ve görevliyi izlemelidir
+- Eski yol çizgilerini izlemelidir
+- Çalışma alanının içinden geçmelidir
+- İki şeridin ortasında durup beklemelidir
+! Geçici düzenleme o andaki yol durumuna göre yapılmıştır. Eski çizgiler sürücüyü çalışanlara veya çukura yöneltebilir.
+
+@ tr746 kural
+? Sele kapılmış ve derinliği bilinmeyen bir alt geçide gelen sürücü ne yapmalıdır?
++ Geçide girmeyip başka yol seçmelidir
+- Hızlanıp suyu bir solukta geçmelidir
+- Kapıları açarak suyun içine girmelidir
+- Öndeki aracın geçtiği izden gitmelidir
+! Az görünen su bile aracı sürükleyebilir veya motoru durdurabilir. Alt geçitte su çok kısa sürede yükselir.
+
+@ tr747 kural
+? Yağmurlu gecede otomobilin camlarına görüntüyü değiştirecek koyulukta film yapıştırılmış olması hangi sonucu doğurur?
++ Yayaların geç fark edilmesine yol açar
+- Farların aydınlatma mesafesini uzatır
+- Karşıdan gelen aracı daha belirgin gösterir
+- Aynalardaki kör noktayı ortadan kaldırır
+! Koyu cam, zaten az olan ışığı daha da keser. Görüntüyü değiştirecek seviyede renkli film yasaktır.
+
+@ tr748 kural
+? Uzun yolculukta gözleri kapanan, son birkaç kilometreyi hatırlamayan sürücünün durumu neyin belirtisidir?
++ Kısa süreli uyku (mikro uyku) yaşadığının
+- Dikkatinin en yüksek düzeyde olduğunun
+- Yolun sürüşe çok uygun olduğunun
+- Aracın bakım zamanının geldiğinin
+! 90 km/saat hızda dört saniyelik uyku, yaklaşık yüz metreyi kontrolsüz gitmek demektir. Hemen güvenli bir yerde durulmalıdır.
+
+@ tr749 kural
+? Evcil hayvanıyla yolculuk eden sürücü için en güvenli yöntem hangisidir?
++ Hayvanı taşıma kafesinde veya bağlı taşımak
+- Hayvanı kucağına alarak araç kullanmak
+- Hayvanın başını camdan çıkarmasına izin vermek
+- Hayvanı fren pedalının yanına oturtmak
+! Serbest dolaşan hayvan pedallara girebilir veya sürücünün görüşünü kapatabilir. Ani frende savrulup yaralanabilir.
+
+@ tr750 kural
+? İzin alınmadan kara yolunda iki aracın yarışması hakkında hangisi doğrudur?
++ Yasaktır, belge geri alınır ve araç trafikten men edilir
+- Yol boşsa ve iki sürücü de razıysa serbesttir, işlem yapılmaz
+- Yalnızca yarışı düzenleyen kişi sorumlu tutulur, sürücülere işlem yapılmaz
+- Hız sınırı aşılmadığı sürece görevliler yarışa izin verebilir
+! Yarış için yetkili makamdan izin ve güvenlik önlemi gerekir. İzinsiz yarış, yoldaki diğer insanların yaşamını tehlikeye atar.
+
+@ tr751 yaya
+? Yaya geçidinden geçen yayalar geçidin hangi bölümünden yürümelidir?
++ Sağ bölümünden
+- Tam ortasından
+- Sol bölümünden
+- Çizgilerin dışından
+! Herkes sağdan yürüyünce karşılıklı gelen yayalar çarpışmaz ve geçiş daha çabuk tamamlanır.
+
+@ tr752 yaya
+? İki yanında kullanılabilir banket bulunan yolda yürüyen yaya, hangi banketi kullanmalıdır?
++ Gidiş yönüne göre soldakini
+- Gidiş yönüne göre sağdakini
+- Daha geniş olan herhangi birini
+- Güneş alan taraftakini
+! Sol bankette yürüyen yaya, kendisine en yakın şeritteki aracı karşıdan görür ve gerektiğinde kenara çekilebilir.
+
+@ tr753 yaya
+? Yan şeritteki aracın yaya geçidi önünde durduğunu gören sürücü ne yapmalıdır?
++ Durup geçitte yaya olup olmadığını görmelidir
+- Şeridi boş olduğu için hızını korumalıdır
+- Duran aracın arızalandığını düşünüp geçmelidir
+- Korna çalarak duran aracı ilerletmelidir
+! Duran araç, önünden geçen yayayı gizler. Yaya geçitlerindeki ağır kazaların bir bölümü bu yüzden olur.
+
+@ tr754 yaya
+? Park etmiş araçların arasından yola yuvarlanan bir top gören sürücü ne düşünmelidir?
++ Arkasından bir çocuk çıkabileceğini
+- Topun yolu işaretlemek için bırakıldığını
+- Oyunun bittiğini ve yolun boşaldığını
+- Topa çarpmamak için hızlanması gerektiğini
+! Çocuk topun peşinden giderken aracı fark etmez. Hemen yavaşlayıp durmaya hazır olunmalıdır.
+
+@ tr755 yaya
+? Işık yayaya kırmızıya dönerken yaşlı bir yaya hâlâ yolun ortasındadır. Yeşil yanan sürücü ne yapmalıdır?
++ Yayanın geçişini bitirmesini beklemelidir
+- Yaya kural dışı kaldığı için hareket etmelidir
+- Yavaşça üzerine giderek yayayı uyarmalıdır
+- Yayanın önünden dolaşarak geçmelidir
+! Yeşil ışık, yoldaki yayaya çarpma hakkı vermez. Yaşlılar aynı mesafeyi daha uzun sürede geçer.
+
+@ tr756 yaya
+? Yetkili yönetiminde yürüyen bir yaya kafilesi, yaya yolu ve banket bulunmayan iki yönlü yolda hangi kenarda yürür?
++ Sağ kenarda
+- Sol kenarda
+- Yolun ortasında
+- İki kenara bölünerek
+! Tek başına yürüyen yaya sol kenarı izler. Kafile ise yavaş giden bir araç gibi sağ kenarda ilerler.
+
+@ tr757 yaya
+? Diğer yayaları rahatsız edecek büyüklükte bir el arabasını iten kişi, gerekli önlemleri alarak nereden ilerleyebilir?
++ Taşıt yolunun en sağ şeridinden, az yer kaplayarak
+- Taşıt yolunun en sol şeridinden, trafikle karşılıklı
+- Bölünmüş yolun ayırıcısı üzerinden
+- Yalnızca otoyolun emniyet şeridinden
+! Büyük eşya kaldırımdaki yayalar için tehlikelidir. Bu durumda taşıt yolunun sağında, en az yer kaplanarak gidilir.
+
+@ tr758 yaya
+? Kolunda üç siyah yuvarlaklı sarı bant bulunan bir yaya yola adım atıyor. Sürücü bu işaretten ne anlamalıdır?
++ Yayanın görme engelli olduğunu
+- Yayanın trafik görevlisi olduğunu
+- Yayanın yol çalışanı olduğunu
+- Yayanın okul geçidi görevlisi olduğunu
+! Beyaz baston gibi bu bant da görme engelini bildirir. Sürücü yavaşlar, gerekirse durur ve yardımcı olur.
+
+@ tr759 yaya
+? Rehber köpeğiyle karşıya geçen görme engelli yayaya yaklaşan sürücü için hangisi yanlıştır?
++ Korna çalarak yol istemek
+- Hızını düşürmek
+- Gerekiyorsa durmak
+- Geçiş bitene kadar beklemek
+! Ani ses yayayı ve köpeği şaşırtır, yönlerini kaybetmelerine yol açabilir. Beklemek en güvenli davranıştır.
+
+@ tr760 yaya
+? Azami hız sınırı 70 km/saat olan bir caddede elektrikli skuter kullanmak hakkında hangisi doğrudur?
++ Yasaktır
+- Kask takılırsa serbesttir
+- Sağ şeritten gidilirse serbesttir
+- Gündüz saatlerinde serbesttir
+! Skuter, hız sınırı 50 km/saatin üzerinde olan yollarda kullanılamaz. Hız farkı büyüdükçe çarpışma ölümcül olur.
+
+@ tr761 yaya
+? Taşıt yolunun yanında bisiklet yolu bulunan bir caddede bisikletli nereden gitmelidir?
++ Bisiklet yolundan
+- Yaya kaldırımından
+- Taşıt yolunun sol şeridinden
+- Otobüs duraklarının önünden
+! Ayrı bisiklet yolu varken taşıt yolunda bisiklet sürmek yasaktır. Yol, bisikletliyi hızlı araçlardan ayırır.
+
+@ tr762 yaya
+? Bisikletini sürerken bir kamyonun arkasına tutunarak ilerleyen gencin davranışı nasıl değerlendirilir?
++ Yasaktır, ağır kazaya yol açabilir
+- Kamyon yavaş gidiyorsa güvenlidir
+- Yokuş yukarı çıkarken serbesttir
+- Kamyon sürücüsü biliyorsa serbesttir
+! Bisikletli kamyonun kör noktasındadır. Kamyon fren yaptığında veya döndüğünde tekerleklerin altına düşebilir.
+
+@ tr763 yaya
+? Motosiklet sürücüsü seyir hâlinde ellerini nasıl kullanmalıdır?
++ İki eli de sürekli gidonda olmalıdır
+- Bir eliyle yolcusunu tutmalıdır
+- Düz yolda iki elini de bırakabilir
+- Tek eliyle küçük paket taşıyabilir
+! Motosikletin dengesi, freni ve gazı iki elle yönetilir. Tek elle sürüşte ani bir engele karşılık verilemez.
+
+@ tr764 yaya
+? Kaskını takıp çene bağını bağlamayan motosiklet yolcusu için hangisi doğrudur?
++ Kask çarpma anında başından çıkabilir
+- Kask bağlanmadığında da aynı korumayı sağlar
+- Bağ yalnızca sürücüler için zorunludur
+- Bağın açık olması boynu çarpmaya karşı korur
+! Kask ancak başta kalırsa korur. Usulüne uygun kullanılmayan koruyucu, kullanılmamış sayılır.
+
+@ tr765 yaya
+? Sağa dönecek sürücünün sağ gerisinden bir bisikletli düz ilerliyor. Sürücü ne yapmalıdır?
++ Bisikletlinin geçmesini bekleyip sonra dönmelidir
+- Sinyal verdiği için hemen dönmelidir
+- Bisikletliyi geçip önüne kırarak dönmelidir
+- Korna çalıp bisikletlinin durmasını sağlamalıdır
+! Bu durumda bisikletli, dönen aracın yan tarafına çarpar. Dönmeden önce sağ ayna ve omuz üstü kontrol edilmelidir.
+
+@ tr766 yaya
+? Otobüsten inen yolcu karşıya geçmek istiyor. En güvenli davranış hangisidir?
++ Otobüs ayrıldıktan sonra uygun geçitten geçmek
+- Otobüsün hemen önünden koşarak geçmek
+- Otobüsün arkasından eğilerek yola çıkmak
+- Otobüs sürücüsünün el işaretine güvenerek geçmek
+! Duran otobüs hem yayanın hem sürücülerin görüşünü kapatır. Otobüs gidince iki taraf da birbirini görür.
+
+@ tr767 yaya
+? Gece şehirler arası yolda yürümek zorunda kalan kişi, kendisini araçlara nasıl göstermelidir?
++ Reflektif aksesuar veya ışık taşıyarak
+- Koyu renk giyip yolun sağından giderek
+- Araç geldiğinde el sallayıp yola çıkarak
+- Telefonla konuşup sesini duyurarak
+! Koyu giysili yaya, kısa farla çok yakından fark edilir. Yansıtıcı malzeme sürücüye durma zamanı kazandırır.
+
+@ tr768 yaya
+? Kulaklıkla yüksek sesli müzik dinleyerek karşıya geçen yayanın en önemli riski nedir?
++ Yaklaşan aracı duymamak
+- Yaya geçidini daha geniş algılamak
+- Trafik ışığını daha parlak görmek
+- Yürüyüş hızını olduğundan düşürmek
+! Yaya, görmediği yönden gelen aracı çoğu kez sesiyle fark eder. Kulaklık bu uyarıyı ortadan kaldırır.
+
+@ tr769 yaya
+? Yaya geçidinde ilk geçiş hakkı kendisinde olan yaya, hızla gelen ve duramayacak kadar yaklaşmış bir araç görüyor. Ne yapmalıdır?
++ Aracın geçmesini bekleyip sonra geçmelidir
+- Hakkı olduğu için hemen yola çıkmalıdır
+- Elini kaldırıp aracın önüne atlamalıdır
+- Geçidin ortasına kadar koşup durmalıdır
+! Geçiş hakkı fizik kurallarını değiştirmez. Duramayacak kadar yakın aracın önüne çıkmak yaşamı tehlikeye atar.
+
+@ tr770 yaya
+? Okul çıkışında kaldırımda itişen çocukların yanından geçecek sürücü nasıl davranmalıdır?
++ Hızını düşürüp yan mesafeyi açmalıdır
+- Korna çalıp hızını koruyarak geçmelidir
+- Çocuklara yakın geçerek onları uyarmalıdır
+- Kaldırımda oldukları için dikkate almamalıdır
+! Oyuna dalan çocuk bir anda yola itilebilir. Çocuklar araç hızını ve uzaklığını da doğru değerlendiremez.
+
+@ tr771 yaya
+? Küçük çocukların trafikte daha çok risk altında olmasının nedenlerinden biri hangisidir?
++ Araçların hız ve uzaklığını iyi kestirememeleri
+- Yetişkinlerden daha geniş bir görüş alanına sahip olmaları
+- Trafik seslerinin yönünü yetişkinden iyi bulmaları
+- Boyları nedeniyle sürücülerce daha kolay görülmeleri
+! Çocuğun algısı gelişmekte, boyu da park etmiş araçların arkasında kalmaktadır. Dikkat görevi bu nedenle sürücüdedir.
+
+@ tr772 yaya
+? Dış aynada gördüğü motosikletin uzaklığını kestirmeye çalışan otomobil sürücüsü neyi bilmelidir?
++ Dışbükey ayna, araçları olduğundan uzak gösterir
+- Aynadaki araçlar gerçekte her zaman daha uzaktadır
+- Aynalar yalnızca duran araçları doğru gösterir
+- Ayna kullanıldığında omuz üstü bakış gereksizdir
+! Bombeli ayna alanı genişletir ama görüntüyü küçültür. Motosiklet gibi dar araçlar bu yüzden daha uzakta sanılır.
+
+@ tr773 yaya
+? Taşıt yolunu kullanmak zorunda kalan hayvan sürüsünün boyu 30 metreyi aşıyorsa çoban ne yapmalıdır?
++ Sürüyü aralıklı kısımlara ayırmalıdır
+- Sürüyü yolun iki kenarına yaymalıdır
+- Sürüyü sol şeride alıp hızlandırmalıdır
+- Sürüyü yolda durdurup trafiğin bitmesini beklemelidir
+! Kısımlar arasında bırakılan boşluk, araçların sürüyü güvenle geçmesine yardımcı olur.
+
+@ tr774 yaya
+? Yağmurlu havada şemsiyesini öne eğmiş, koşarak yola yönelen bir yaya gören sürücü ne yapmalıdır?
++ Yayanın kendisini görmediğini varsayıp yavaşlamalıdır
+- Yayanın duracağını düşünüp hızını korumalıdır
+- Yayadan önce geçmek için gaza basmalıdır
+- Su sıçratarak yayayı kaldırımda tutmalıdır
+! Şemsiye yayanın görüşünü kapatır, acele dikkatini azaltır. Islak yolda durma mesafesi de uzundur.
+
+@ tr775 yaya
+? Bisiklet kullanan 14 yaşındaki çocuk koruma başlığı takmak zorunda mıdır?
++ Evet, bisiklet sürücüleri için de zorunludur
+- Hayır, yalnızca motosiklet sürücüleri için zorunludur
+- Yalnızca şehirler arası yolda sürüyorsa zorunludur
+- Yalnızca arkasında yolcu taşıyorsa zorunludur
+! Bisikletten düşmede en ağır yaralanmalar başta olur. Bisikletlilerde koruma gözlüğü ise aranmaz.
+
+@ tr776 yaya
+? Yaya kaldırımında elektrikli skuter süren kişiyle ilgili hangisi doğrudur?
++ Kural ihlali yapmaktadır
+- Yavaş sürdüğü sürece haklıdır
+- Yaya sayıldığı için serbesttir
+- Zil çalarsa önceliği vardır
+! Kaldırım yayalara ayrılmıştır. Sessiz ve hızlı gelen skuter, özellikle yaşlı ve görme engelli yayalar için tehlikelidir.
+
+@ tr777 yuk
+? Ağır valizleri arka koltuğa, bağlamadan koyan sürücü ani frenle karşılaşırsa ne olabilir?
++ Valizler öne fırlayıp yolcuları yaralayabilir
+- Valizler aracın daha kısa mesafede durmasını sağlar
+- Valizler emniyet kemerinin görevini üstlenir
+- Valizler arka lastiklerin basıncını artırır
+! Araç yavaşlarken bağlanmamış eşya eski hızıyla ilerler. Ağır eşya bagaja yerleştirilip sabitlenmelidir.
+
+@ tr778 yuk
+? Aracın arkasına takılan bisiklet taşıyıcısı plakayı ve fren lambasını kapatıyor. Sürücü ne yapmalıdır?
++ Plaka ve ışıklar görünecek biçimde düzenlemeden yola çıkmamalıdır
+- Arkadaki sürücülere yolculuk boyunca dörtlü ikazla durumu bildirmelidir
+- Yalnızca gündüz saatlerinde ve sağ şeritten giderek yolculuğu tamamlamalıdır
+- Plakanın fotoğrafını çekip denetimde göstermek üzere yanında taşımalıdır
+! Yük; plakayı, dur ve dönüş ışıklarını örtemez. Fren lambası görünmeyen araca arkadan çarpılma olasılığı artar.
+
+@ tr779 yuk
+? Kum taşıyan kamyonun kasasının üzeri neden örtülmelidir?
++ Dökülüp savrulan kum tehlike yarattığı için
+- Kumun ağırlığı örtüyle azaldığı için
+- Örtü, aracın azami yükünü artırdığı için
+- Güneş, kumun rengini değiştirdiği için
+! Savrulan kum arkadaki sürücünün görüşünü keser, camını kırar ve yolda kayganlık oluşturur.
+
+@ tr780 yuk
+? Kamyonet kasasındaki eşyanın üzerine oturarak yolculuk etmek hakkında hangisi doğrudur?
++ Yasaktır
+- Eşya bağlıysa serbesttir
+- Kısa mesafede serbesttir
+- En fazla iki kişi için serbesttir
+! Yük üzerindeki kişi tutunamaz, fren ve virajda düşer. Kayan yükün altında kalma tehlikesi de vardır.
+
+@ tr781 yuk
+? Freni sağlam, motoru arızalı otomobil başka bir araçla çekilirken hız saatte en fazla kaç km olabilir?
++ 20
+- 40
+- 60
+- 80
+! Çekilen aracın kontrolü zordur, bağlantı kopabilir veya araç öndekine çarpabilir. Fren bozuksa sınır daha da düşüktür.
+
+@ tr782 yuk
+? İki araç arasında 4 metrelik çekme halatı var. Gündüz bu halatla ilgili hangi önlem alınmalıdır?
++ Ortasına kırmızı bez veya yansıtıcı takılmalıdır
+- Halatın üzerine yeşil bir örtü serilmelidir
+- Halat yere değecek kadar gevşek bırakılmalıdır
+- Halatın yanında bir yaya yürümelidir
+! Halat uzaktan görünmez ve arasından geçmeye çalışan olabilir. Kırmızı işaret, iki aracın bağlı olduğunu gösterir.
+
+@ tr783 yuk
+? Kendi hareket gücü olmayan arızalı bir römork yolda nasıl götürülmelidir?
++ Kurtarıcı araçla
+- Otomobilin arkasına iple bağlanarak
+- İki kişinin itmesiyle
+- Traktörün önüne alınıp itilerek
+! Römorkun kendi direksiyonu ve sürücüsü yoktur. Bu nedenle halatla çekilmesi durumunda yönlendirilemez.
+
+@ tr784 yuk
+? Tehlikeli madde taşıyan araçta, sürücünün kolayca kullanabileceği yerde en az kaç yangın söndürme cihazı bulundurulur?
++ 2
+- 1
+- 5
+- 8
+! Yanıcı ve patlayıcı maddelerde ilk saniyeler belirleyicidir. İkinci cihaz, birincisi yetmediğinde veya çalışmadığında kullanılır.
+
+@ tr785 yuk
+? Yanıcı madde boşaltılan alana kaç metreden yakın mesafede sigara içilmesi yasaktır?
++ 30
+- 2
+- 5
+- 10
+! Yanıcı buhar gözle görülmeden çevreye yayılır. Uzaktaki bir çakmak ateşi bile buharı tutuşturabilir.
+
+@ tr786 yuk
+? Yanıcı madde yüklü bir tanker mola veriyor. Araçla ilgili hangisi doğrudur?
++ Sürücü, görevli veya bekçi gözetiminde olmalıdır
+- Kapıları kilitliyse gözetimsiz bırakılabilir
+- Motoru çalışır durumda tutulup terk edilmelidir
+- Diğer tankerlerle yan yana ve bitişik durmalıdır
+! Sızıntı ya da yangın başlangıcı ancak gözetimle erken fark edilir. Bu nedenle araç başıboş bırakılamaz.
+
+@ tr787 yuk
+? Tüp gaz taşıyan kamyonetin sürücüsü, boş kalan yere bir müşterinin mobilyasını da almak istiyor. Hangisi doğrudur?
++ Araca başka yük alınamaz
+- Mobilya tüplerin üzerine konursa alınabilir
+- Mobilya ahşap değilse alınabilir
+- Müşteri de araca binerse alınabilir
+! Tehlikeli maddenin yanına konan yük kayarak kaplara zarar verebilir, yangını da büyütebilir.
+
+@ tr788 yuk
+? Köprüyü tek parça olarak geçecek, boyutları sınırı aşan dev bir türbin taşınacaktır. Önceden nereden izin alınmalıdır?
++ Karayolları Genel Müdürlüğünden
+- En yakın muayene istasyonundan
+- Yükün sigortasını yapan acenteden
+- Mahalle muhtarlığından
+! Ağır ve geniş yük, yol ve köprülere zarar verebilir. İzin belgesi, güzergâh ile güvenlik önlemlerini belirler.
+
+@ tr789 yuk
+? Bagajı ve arka koltukları tam yüklenen otomobilde lastiklerle ilgili hangi işlem yapılmalıdır?
++ Basınç, üreticinin yüklü değerine ayarlanmalıdır
+- Basınç, yük nedeniyle yarıya indirilmelidir
+- Yalnızca ön lastiklerin havası boşaltılmalıdır
+- Lastikler ıslatılarak ağırlığa hazırlanmalıdır
+! Düşük basınçlı lastik yük altında ezilir, ısınır ve patlayabilir. Yüklü değer, araçtaki etikette veya kılavuzda yazar.
+
+@ tr790 yuk
+? Bagajı ağır yüklenen otomobilin arkası çöküp önü kalkıyor. Gece sürüşünde bu durum hangi soruna yol açar?
++ Kısa farın karşıdaki sürücünün gözünü alması
+- Farların yolu yalnızca tamponun önüne kadar aydınlatması
+- Sinyal lambalarının sürekli yanıp sönmesi
+- Uzun farın kendiliğinden kapanması
+! Önü kalkan aracın farları yukarıya bakar. Yükseklik ayar düğmesi varsa farlar yüke göre indirilir.
+
+@ tr791 yuk
+? Taşıma sınırını aşan sayıda yolcu bulunan minibüs denetimde durduruluyor. Fazla yolculara ne yapılır?
++ En yakın yerleşim biriminde indirilir
+- Kısa mesafeyse araçta kalmalarına izin verilir
+- Bagaj bölümüne geçmeleri istenir
+- Durdurulan yerde, yol kenarında bırakılır
+! Fazla yolcu frenlemeyi ve tahliyeyi zorlaştırır. Yolcuların güvenliği için indirme yerleşim yerinde yapılır.
+
+@ tr792 yuk
+? Yüksekçe yüklenmiş aracıyla alt geçide yaklaşan sürücü, yükseklik sınırı levhasını görüyor. İlk olarak neyi bilmelidir?
++ Yükü dâhil aracının toplam yüksekliğini
+- Alt geçidin kaç yılında yapıldığını
+- Aracının boş ağırlığını ve motor gücünü
+- Yükün satın alındığı yerin adresini
+! Levhadaki değerden yüksek araç tavana çarpar, yük devrilir ve yol kapanır. Emin olunmazsa geçide girilmez.
+
+@ tr793 yuk
+? Yola çıkmadan önce bağlanan yükün, bir süre gidildikten sonra yeniden kontrol edilmesinin nedeni nedir?
++ Titreşimle bağların gevşeyebilmesi
+- Yükün yolda ağırlık kazanabilmesi
+- Bağların güneşte kısalarak kopması
+- Yükün gövdeye kendiliğinden yapışması
+! Yük, ilk kilometrelerde yerine oturur ve kayışlar bollaşır. Kısa bir mola kontrolü yük düşmesini önler.
+
+@ tr794 yuk
+? Yolda ilerlerken aracından bir koli düştüğünü fark eden sürücü ne yapmalıdır?
++ Güvenli yerde durup önlem almalı ve yolu açtırmalıdır
+- Kolinin değeri düşükse durmadan yoluna devam etmelidir
+- Hemen geri geri giderek kolinin yanına ulaşmalıdır
+- Arkadaki sürücülerin koliyi kaldırmasını beklemelidir
+! Yoldaki cisim, ani fren ve direksiyon hareketine yol açar. Sürücü hem yükünden hem doğan tehlikeden sorumludur.
+
+@ tr795 yuk
+? Motosikletle giden kurye, büyük bir paketi elinde tutarak sürmek istiyor. Hangisi doğrudur?
++ Elde paket taşıyarak sürmek yasaktır
+- Paket hafifse tek elle sürebilir
+- Yolculuk şehir içindeyse serbesttir
+- Paketi yolcusu değil sürücü tutmalıdır
+! Tek elle fren ve denge sağlanamaz. Paket, araca uygun ve sabit bir taşıma kutusuna konmalıdır.
+
+@ tr796 yuk
+? Tarım işçileri traktör römorkuyla tarlaya götürülürken aşağıdakilerden hangisi zorunludur?
++ İşçilerin oturarak taşınması
+- İşçilerin römork kenarına çıkması
+- İşçilerin yükün üzerinde durması
+- Römork kapaklarının açık bırakılması
+! Ayakta duran işçi sarsıntıda düşebilir. Römorka alınacak kişi sayısı da taşıma sınırına göre belirlenir.
+
+@ tr797 yuk
+? Taşınan borular kamyonetin arkasından dışarı sarkıyor. En büyük tehlike hangisidir?
++ Arkadaki aracın çıkıntıyı geç fark edip çarpması
+- Kamyonetin direksiyonunun daha hafif dönmesi
+- Boruların rüzgârda ses çıkarıp yayaları uyarması
+- Kamyonetin yakıt göstergesinin yanlış ölçmesi
+! İnce ve sivri uçlar arkadan bakıldığında zor seçilir. Yönetmelik, sivri çıkıntı oluşturan yüklemeyi yasaklar.
+
+@ tr798 yuk
+? Yatak gibi geniş ve hafif bir eşyayı tavana, elle tutarak taşımak neden tehlikelidir?
++ Rüzgâr eşyayı koparıp uçurabileceği için
+- Eşya aracın motorunu soğutacağı için
+- Eşya fren mesafesini aşırı kısaltacağı için
+- Tavandaki hafif eşya lastikleri patlatacağı için
+! Hız arttıkça geniş yüzeye gelen kuvvet çok büyür ve elle tutulamaz. Eşya kayışlarla tavan taşıyıcısına bağlanmalıdır.
+
+@ tr799 agir
+? Ağır taşıtlarda 4,5 saatlik sürüşün ardından verilmesi gereken 45 dakikalık mola bölünerek kullanılırsa her parça en az kaç dakika olmalıdır?
++ 15
+- 2
+- 5
+- 8
+! Çok kısa duraklar dinlenme sağlamaz. Bu nedenle molanın parçaları için alt sınır konmuştur.
+
+@ tr800 agir
+? Sabahtan beri toplam 9 saat kamyon süren şoför, varış yerine yalnızca bir saat kaldığını görüyor. Ne yapmalıdır?
++ Sürüşü bırakıp günlük dinlenmesini yapmalıdır
+- Kısa bir çay molası verip yolu tamamlamalıdır
+- Hızını artırarak kalan süreyi kısaltmalıdır
+- Takografı kapatıp varış yerine kadar sürmelidir
+! Bu araçlarda 24 saatlik toplam sürüş 9 saati aşamaz. Yorgun sürücünün tepkisi, alkollü sürücününki gibi yavaşlar.
+
+@ tr801 agir
+? Sürüş süresi dolan şoförün, iş arkadaşının kartını takarak sürmeye devam etmesi hakkında hangisi doğrudur?
++ Yasaktır
+- Arkadaşının izni varsa serbesttir
+- Araç boş gidiyorsa serbesttir
+- Yalnızca hafta sonu serbesttir
+! Sürücü kartı kişiye özeldir. Başkasının kartı, gerçek sürüş ve dinlenme süresini gizleyerek denetimi boşa çıkarır.
+
+@ tr802 agir
+? Azami yükseklik gibi genişlik de sınırlıdır. Frigorifik olmayan araçlarda genel azami genişlik kaç metredir?
++ 2,55
+- 1,80
+- 3,50
+- 4,00
+! Şerit genişliğine sığmayan araç, yan şerittekilerle çarpışma tehlikesi yaratır. Yük de bu ölçünün dışına taşmamalıdır.
+
+@ tr803 agir
+? Uzun ve dik bir inişe gelen yüklü kamyon sürücüsü frenlerini nasıl korumalıdır?
++ Küçük viteste, motor freni ve yavaşlatıcıyla inerek
+- Yokuş boyunca fren pedalına sürekli basarak
+- Vitesi boşa alıp yalnızca el freniyle yavaşlayarak
+- Büyük viteste hızlanıp düzlükte frene basarak
+! Sürekli basılan fren aşırı ısınır ve tutmaz hâle gelir. Motor freni bu ısınmayı önler.
+
+@ tr804 agir
+? Freni tutmayan bir kamyonun dik inişte kullanabileceği, çakıl dolu acil kaçış rampasını gören otomobil sürücüsü ne yapmalıdır?
++ Bu alanı boş bırakmalıdır
+- Manzara izlemek için burada durmalıdır
+- Lastiklerini soğutmak için rampaya girmelidir
+- Yolcularını burada indirip bindirmelidir
+! Freni boşalan ağır taşıt bu rampaya ansızın girer. Orada duran araç, onun tek kurtuluş yolunu kapatır.
+
+@ tr805 agir
+? Dar bir sokağa dönen uzun aracın arka tekerlekleri, ön tekerleklere göre nasıl bir yol izler?
++ Dönüşün iç tarafına daha yakın geçer
+- Ön tekerleklerin izinden tam olarak geçer
+- Dönüşün dış tarafına doğru savrulur
+- Dönüş bitene kadar hiç yer değiştirmez
+! Araç uzadıkça iç taraftaki sapma büyür. Köşede bekleyen yaya ve bisikletli arka tekerleğin altında kalabilir.
+
+@ tr806 agir
+? Kırmızı ışıkta kamyonun hemen önünde, ona çok yakın duran yaya için hangi tehlike vardır?
++ Yüksek kabindeki sürücünün onu görememesi
+- Kamyonun geri geri giderek uzaklaşması
+- Kamyonun farlarının yayayı ısıtması
+- Kamyon sürücüsünün yayayı olduğundan uzun görmesi
+! Büyük araçların ön tamponunun dibinde de kör nokta vardır. Yaya, sürücüyle göz teması kurabilecek uzaklıkta olmalıdır.
+
+@ tr807 agir
+? Yarı dolu bir sıvı tankeri virajda neden daha kolay devrilebilir?
++ Sıvının çalkalanıp ağırlığı yana kaydırması yüzünden
+- Boş kısımdaki havanın aracı yukarı kaldırması yüzünden
+- Az yükte lastiklerin yola daha sıkı tutunması yüzünden
+- Tankerin farlarının virajı aydınlatamaması yüzünden
+! Hareket eden sıvı, direksiyon hareketinin ardından aracı ikinci kez iter. Bu nedenle viraja çok düşük hızla girilir.
+
+@ tr808 agir
+? Aynı yönde üç şeritli yolda kamyon sürücüsünün, sola dönme dışında kullanamayacağı şerit hangisidir?
++ En soldaki
+- En sağdaki
+- Ortadaki
+- Tırmanma şeridi
+! Kamyonlar sağdaki iki şeritle sınırlıdır. Sağdan ikinci şeride de geçme amacıyla çıkabilirler.
+
+@ tr809 agir
+? Yol kenarında arızalanan otobüsün arkasına normal hava koşullarında en az kaç metreden görülebilen engel işareti konulmalıdır?
++ 150
+- 10
+- 25
+- 40
+! Otobüs ve kamyon şeridin büyük bölümünü kapatır. Hızlı gelen sürücünün şerit değiştirmek için erken uyarıya gereksinimi vardır.
+
+@ tr810 agir
+? Şehirler arası otobüste emniyet kemeriyle ilgili hangisi doğrudur?
++ Yolcular kalkıştan önce kemer için uyarılmalıdır
+- Kemer yalnızca ön sıradaki iki yolcu içindir
+- Kemer yalnızca gece yolculuğunda takılır
+- Kemer takıp takmamak yolcunun isteğine bırakılmıştır
+! Devrilen otobüste ölümlerin çoğu, yolcuların savrulmasından olur. Uyarı sürücü, görevli, ekran veya simgelerle yapılabilir.
+
+@ tr811 agir
+? Boş yarı römorkla giden çekici sürücüsü, ıslak yolda sert fren yaparsa hangi risk artar?
++ Yarı römorkun savrulup çekiciyi katlaması
+- Aracın yük almış gibi daha kısa sürede durması
+- Yarı römorkun kendiliğinden ayrılıp park etmesi
+- Çekicinin yakıtının ön tekerleklere akması
+! Boş römorkun tekerlekleri az yük bindiği için kolay kilitlenir. Kayan römork çekiciyi yandan iter, bu duruma makaslama denir.
+
+@ tr812 agir
+? Azami yüklü ağırlığı 3.500 kilogramı geçen motorlu aracı eğimli yolda park eden sürücünün yanında hangi gereç bulunmalıdır?
++ Tekerlek takozu
+- Tavan bagajı
+- Çocuk koltuğu
+- Bisiklet taşıyıcısı
+! Ağır araçta yalnızca el freni yeterli olmayabilir. Takoz, aracın kendiliğinden hareket etmesini önler.
+
+@ tr813 agir
+? Takograf kayıtlarının araçta belirli süre saklanmasının amacı nedir?
++ Yol denetiminde geçmiş sürelerin görülebilmesi
+- Aracın ikinci el değerinin artırılması
+- Yükün ağırlığının sonradan hesaplanması
+- Yolculara yol bilgisi verilmesi
+! Yorgunluk günler içinde birikir. Denetleyen görevli yalnızca o günü değil önceki sürüş ve dinlenmeleri de incelemelidir.
+
+@ tr814 agir
+? Kamyonu geçen motosikletli, kamyonun önüne çıktığı anda neyle karşılaşabilir?
++ Ani yan rüzgârla
+- Yolun birden kurumasıyla
+- Motorunun kendiliğinden durmasıyla
+- Kamyonun çekim gücüyle hızlanmayla
+! Kamyonun gövdesi rüzgârı keser, önüne geçilince rüzgâr birden geri gelir. Gidon iki elle ve sağlam tutulmalıdır.
+
+@ tr815 agir
+? Arkasında uzun araç kuyruğu oluşan yavaş bir kamyonun sürücüsü, dar yolda ne yapmalıdır?
++ Uygun yerde sağa yanaşıp arkadakilere yol vermelidir
+- Kuyruktakilerin geçmesini önlemek için ortadan gitmelidir
+- Kuyruk dağılsın diye art arda ani fren yapmalıdır
+- Sol sinyalini açık tutarak "geç" işareti vermelidir
+! Uzun süre bekleyen sürücüler tehlikeli geçişlere kalkışır. Yönetmelik, yavaş araçların geçişi kolaylaştırmasını ister.
+
+@ tr816 agir
+? Otoparktan çıkacak otobüs sürücüsü aracın arkasını ve yanını tam göremiyor. Hangi önlemi almalıdır?
++ Gözcü bulundurmalıdır
+- Uzun farlarını yakmalıdır
+- Çıkışı hızla tamamlamalıdır
+- Yalnızca kornaya güvenmelidir
+! Büyük aracın yakınındaki çocuk veya alçak engel aynada görünmez. Dışarıdaki gözcü sürücüyü zamanında uyarır.
+
+@ tr817 agir
+? Yüklü kamyonun önündeki geniş boşluğa sürekli araç giriyor. Kamyon sürücüsünün doğru tepkisi hangisidir?
++ Yavaşlayıp mesafeyi yeniden açmak
+- Boşluk kalmasın diye öndekine yaklaşmak
+- Araya giren aracı uzun farla sıkıştırmak
+- Araya girilmesin diye iki şeridi kaplamak
+! Ağır aracın durma mesafesi uzundur. Boşluk kapandığında ani frende öndeki araca çarpmak kaçınılmaz olur.
+
+@ tr818 agir
+? Haftalık araç kullanma süresini dolduran ticari kamyon şoförünün hafta tatili en az kaç saat olmalıdır?
++ 24
+- 4
+- 8
+- 12
+! Günlük dinlenme, birikmiş yorgunluğu tümüyle gidermez. En fazla altı günlük sürüşün ardından bir tam gün ara verilir.
+
+@ tr819 agir
+? Otomobil sürücüsü, geçtiği kamyonun hemen önüne girip fren yapıyor. Bu davranış neden çok tehlikelidir?
++ Kamyon aynı mesafede duramayacağı için
+- Kamyonun fren lambaları yanmayacağı için
+- Kamyon sürücüsü otomobili daha büyük göreceği için
+- Otomobilin lastikleri kamyondan etkileneceği için
+! Yüklü kamyonun durması otomobilden çok daha uzun sürer. Kamyon, iki farı birden iç aynada görülmeden önüne geçilmemelidir.
+
+@ tr820 agir
+? Yüksek hız yapmasını önlemek için bazı otobüs, kamyon ve çekicilerde bulundurulan cihaz hangisidir?
++ Hız sınırlayıcı
+- Taksimetre
+- Alkolmetre
+- Park sensörü
+! Cihaz, belirlenen hızdan sonra motorun gücünü kısar. Ağır araçta hız arttıkça çarpışmanın şiddeti çok büyür.

@@ -36,7 +36,7 @@ class ExamRecord {
   final Map<Topic, int> byTopic;
   final ExamKind kind;
 
-  /// Yalnızca sabit denemelerde: deneme numarası.
+  /// Sabit denemede deneme numarası, günün sınavında gün kodu (20261222).
   final int? no;
   final int total;
   final Duration duration;
@@ -92,7 +92,7 @@ class ActiveExam {
   final int seed;
   final ExamKind kind;
 
-  /// Yalnızca sabit denemelerde: deneme numarası.
+  /// Sabit denemede deneme numarası, günün sınavında gün kodu (20261222).
   final int? no;
   final Duration duration;
 
@@ -187,6 +187,9 @@ class AppStore extends ChangeNotifier {
   List<ExamRecord> exams = [];
   Set<String> readLessons = {};
   Set<String> knownSigns = {};
+
+  /// Konu testi kimliği -> en iyi doğru sayısı (10 üzerinden).
+  Map<String, int> testBest = {};
   ActiveExam? activeExam;
   DateTime? examDate;
   int dailyGoal = 30;
@@ -222,6 +225,8 @@ class AppStore extends ChangeNotifier {
         read(() => exams = [for (final e in j['exams']) ExamRecord.fromJson(e)]);
         read(() => readLessons = Set<String>.from(j['read']));
         read(() => knownSigns = Set<String>.from(j['known']));
+        // Konu testlerinden önceki kayıtlarda bu alan yoktur.
+        read(() => testBest = Map<String, int>.from(j['tests'] ?? const {}));
         read(() => examDate = date('examDate'));
         read(() => dailyGoal = j['goal']);
         read(() => themeMode = ThemeMode.values[j['theme']]);
@@ -269,6 +274,7 @@ class AppStore extends ChangeNotifier {
           'exams': [for (final e in exams) e.toJson()],
           'read': readLessons.toList(),
           'known': knownSigns.toList(),
+          'tests': testBest,
           'examDate': examDate?.millisecondsSinceEpoch,
           'goal': dailyGoal,
           'theme': themeMode.index,
@@ -329,6 +335,16 @@ class AppStore extends ChangeNotifier {
 
   void markLessonRead(String id) {
     if (readLessons.add(id)) _changed();
+  }
+
+  /// Biten konu testini kaydeder; yalnızca en iyi sonuç saklanır.
+  void recordTest(String id, int correct, int total) {
+    if (total <= 0) return;
+    // Az sorulu test de 10 üzerinden saklanır; hepsi doğru değilse 10 olmaz.
+    final score = (correct * 10 ~/ total).clamp(0, 10);
+    if (score <= (testBest[id] ?? -1)) return;
+    testBest[id] = score;
+    _changed();
   }
 
   // --- İlerleme ---
@@ -421,16 +437,31 @@ class AppStore extends ChangeNotifier {
     return rec;
   }
 
+  /// Numaralı denemelerin ya da günün sınavlarının en iyi sonuçları: numara veya gün kodu -> kayıt.
+  Map<int, ExamRecord> bestByNo(ExamKind kind) {
+    final out = <int, ExamRecord>{};
+    for (final e in exams) {
+      final no = e.no;
+      if (e.kind != kind || no == null) continue;
+      final old = out[no];
+      if (old == null || e.score > old.score) out[no] = e;
+    }
+    return out;
+  }
+
+  /// Tamamlanan günün sınavı sayısı; aynı gün iki kez çözülürse bir sayılır.
+  int get dailyDone => bestByNo(ExamKind.gunun).length;
+
   /// Sabit denemenin bütün çözümleri, eskiden yeniye.
   List<ExamRecord> fixedExamRecords(int no) =>
       exams.where((e) => e.kind == ExamKind.sabit && e.no == no).toList();
 
-  /// [r] ile karşılaştırılacak önceki sınav: aynı numaralı deneme varsa o, yoksa aynı
+  /// [r] ile karşılaştırılacak önceki sınav: aynı numaralı deneme ya da gün varsa o, yoksa aynı
   /// uzunluktaki son sınav.
   ExamRecord? previousExam(ExamRecord r) {
     final i = exams.indexOf(r);
     final before = (i < 0 ? exams : exams.sublist(0, i)).reversed;
-    if (r.kind == ExamKind.sabit) {
+    if (r.no != null) {
       for (final e in before) {
         if (e.kind == r.kind && e.no == r.no) return e;
       }
@@ -477,6 +508,7 @@ class AppStore extends ChangeNotifier {
     exams = [];
     readLessons = {};
     knownSigns = {};
+    testBest = {};
     await saveActiveExam(null);
     await _prefs.remove('state_bozuk');
     _changed();

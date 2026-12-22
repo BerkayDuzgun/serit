@@ -1,1 +1,1201 @@
 # Biçim: CONTRIBUTING.md
+
+@ ta201 kavram
+? Önündeki araç stop ettiği için yeşil ışığı kaçıran sürücü, korna çalmadan bir sonraki yeşili bekliyor. Bu sürücü hangi değere sahiptir?
++ Sabır
+- Dürüstlük
+- Girişkenlik
+- Tutumluluk
+! Gecikmeyi sakince karşılayıp beklemek sabırdır. Korna, stop eden sürücüyü yalnızca telaşlandırır.
+
+@ ta202 kavram
+? Acelesi olduğu hâlde yolda kalan bir aileyi en yakın servise bırakan ve para teklifini kabul etmeyen sürücünün davranışı hangi kavramla açıklanır?
++ Diğerkâmlık
+- Alçak gönüllülük
+- Öz güven
+- Tarafsızlık
+! Kendi işini ikinci plana atıp karşılık beklemeden iyilik yapmak diğerkâmlıktır.
+
+@ ta203 kavram
+? Kavşakta geçiş hakkı kendisinde olan sürücü, karşıdakinin zor durumda olduğunu görüp hakkından kendi isteğiyle vazgeçiyor. Bu davranış hangi kavramla ifade edilir?
++ Feragat
+- İnatlaşma
+- Kararsızlık
+- Tarafsızlık
+! Feragat, sahip olunan bir haktan gönüllü olarak vazgeçmektir. Kararsızlıktan farkı, bilinçli bir tercih olmasıdır.
+
+@ ta204 kavram
+? Dar bir köprüde karşılaşan iki sürücü, "Önce sen geri git." diyerek dakikalarca bekliyor ve trafik kilitleniyor. Bu durum hangi kavramla açıklanır?
++ İnatlaşma
+- Temkinlilik
+- Çekingenlik
+- Tarafsızlık
+! İki taraf da geri adım atmayınca sorun çözülmez, yoldaki herkes zarar görür.
+
+@ ta205 kavram
+? Sıkışık trafikte kimse yanına yaklaşmasın diye aracını iki şeridin ortasında süren kişinin tutumu hangi kavramla açıklanır?
++ Bencillik
+- Çekingenlik
+- Dalgınlık
+- Öz denetim
+! Kendi rahatını başkalarının yol hakkının önüne koymak bencilliktir.
+
+@ ta206 kavram
+? Bir toplumun trafikle ilgili bilgi, tutum, alışkanlık ve değerlerinin bütününe ne ad verilir?
++ Trafik kültürü
+- Trafik denetimi
+- Trafik mevzuatı
+- Trafik mühendisliği
+! Kültür, yazılı kurallarla sınırlı değildir. İnsanların bu kuralları nasıl yaşadığını da kapsar.
+
+@ ta207 kavram
+? Aynı park yerine aynı anda gelen iki sürücü konuşuyor, kısa işi olan önce park edip yeri sonra diğerine bırakmayı kabul ediyor. Bu sonuç hangi kavramla açıklanır?
++ Uzlaşma
+- Rekabet
+- Kayıtsızlık
+- Öz eleştiri
+! Uzlaşma, iki tarafın da kabul edebileceği bir çözümde buluşmasıdır.
+
+@ ta208 kavram
+? Yol kenarında trafik ekibini görünce emniyet kemerini takan, ekip gözden kaybolunca çıkaran sürücünün davranışını ne belirlemektedir?
++ Dış denetim
+- İç denetim
+- Öz eleştiri
+- Toplumsal dayanışma
+! Davranış, denetleyen kişi varken ortaya çıkıp o gidince kayboluyorsa kaynağı dış denetimdir.
+
+@ ta209 kavram
+? Yola düşmüş büyük bir dalı gören sürücü, "Benlik bir şey yok." diyerek kimseye haber vermeden geçip gidiyor. Bu tutum hangi kavramla açıklanır?
++ Duyarsızlık
+- Alçak gönüllülük
+- Tarafsızlık
+- Temkinlilik
+! Başkalarını bekleyen tehlikeyi umursamamak duyarsızlıktır. Yetkililere haber vermek bir kazayı önleyebilir.
+
+@ ta210 kavram
+? Yanlışlıkla yolunu kesip özür dileyen sürücüye "Olur böyle şeyler." diyerek gülümseyen kişi hangi değeri göstermiştir?
++ Hoşgörü
+- Tutumluluk
+- Dürüstlük
+- Öz eleştiri
+! Hoşgörü, istemeden yapılan hatayı büyütmeden karşılamaktır.
+
+@ ta211 kavram
+? Eve dönünce "Bugün yayayı geç fark ettim, geçitlere daha yavaş yaklaşmalıyım." diye düşünen sürücü ne yapmaktadır?
++ Öz eleştiri
+- Bahane üretme
+- Aşırı genelleme
+- Akran baskısı
+! Kendi davranışını dürüstçe değerlendirip düzeltmeye çalışmak öz eleştiridir ve sürücüyü geliştirir.
+
+@ ta212 kavram
+? Önündeki yavaş aracın sürücüsünü görmeden "Kesin yaşlıdır, yaşlılar araç kullanamaz." diyen kişinin tutumu hangi kavramla açıklanır?
++ Ön yargı
+- Öz eleştiri
+- Temkinlilik
+- Sorumluluk
+! Bilgi sahibi olmadan, kişiyi ait olduğu grup üzerinden yargılamak ön yargıdır.
+
+@ ta213 kavram
+? Trafik adabıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
++ Denetim olmayan yerlerde de geçerliliğini korur
+- Kurala uyan kişiden ayrıca beklenmez
+- Deneyim kazanıldıkça önemini yitirir
+- Yalnızca yoğun trafikte gerekli olur
+! Adap, kişinin kendi değerlerinden gelir. Bu yüzden yolun ıssız olması ya da deneyim onu gereksiz kılmaz.
+
+@ ta214 kavram
+? Dar sokakta geri çekilerek kendisine yer açan sürücüye camını açıp "Teşekkür ederim, zahmet oldu." diyen kişinin davranışı hangisine örnektir?
++ Nezaket
+- Çekingenlik
+- Tarafsızlık
+- Öz eleştiri
+! Yapılan iyiliği güzel bir sözle karşılamak nezakettir ve olumlu davranışı özendirir.
+
+@ ta215 kavram
+? Aşağıdakilerden hangisi trafikte empati kurmayı zorlaştırır?
++ Karşıdakini dinlemeden onun hakkında hüküm vermek
+- Davranışın olası nedenlerini düşünmek
+- Karşıdakine soru sorup yanıtını beklemek
+- O anda ne hissettiğinin farkında olmak
+! Yargı, anlamaya çalışmanın yerini alır. Neden düşünmek, sormak ve kendi duygusunu tanımak ise empatiyi kolaylaştırır.
+
+@ ta216 kavram
+? Manevralarını önceden belli eden ve ani hareketlerden kaçınan sürücü, çevresindeki sürücülerde en çok hangi duyguyu oluşturur?
++ Güven
+- Rekabet
+- Kaygı
+- Merak
+! Ne yapacağı kestirilebilen sürücünün yanında diğerleri de rahat karar verir.
+
+@ ta217 kavram
+? Yola yuvarlanan bir topu gören sürücü, ardından çocuk çıkabileceğini düşünerek hemen yavaşlıyor. Bu sürücünün en belirgin özelliği nedir?
++ Öngörülü olması
+- Kararsız davranması
+- Aşırı kaygılı olması
+- Yolu iyi tanıması
+! Öngörü, tehlike ortaya çıkmadan ipuçlarını okuyup önlem almaktır.
+
+@ ta218 kavram
+? Aşağıdaki davranışlardan hangisi yazılı bir kuraldan çok trafik adabının gereğidir?
++ Yol veren sürücüye el kaldırıp teşekkür etmek
+- Yolculuk boyunca emniyet kemeri takmak
+- Öndeki araçla takip mesafesini korumak
+- Kırmızı ışıkta durma çizgisinde beklemek
+! Kemer, takip mesafesi ve kırmızı ışık kurallarla düzenlenmiştir. Teşekkür etmeyi ise hiçbir kural zorunlu kılmaz.
+
+@ ta219 kavram
+? Uzun yoldan dönen sürücü, arızalanan aracın yanında tek başına kalan kişi için dinlenmesinden vazgeçip çekici gelene kadar bekliyor. Bu davranış hangi değeri gösterir?
++ Fedakârlık
+- Alçak gönüllülük
+- Tutumluluk
+- Dürüstlük
+! Bir başkası için kendi zamanından ve rahatından vazgeçmek fedakârlıktır.
+
+@ ta220 kavram
+? Aşağıdaki kavram ve davranış eşleştirmelerinden hangisi doğrudur?
++ Öz denetim: Issız yolda da kırmızıda durmak
+- Empati: Ceza almamak için radara yaklaşırken yavaşlamak
+- Nezaket: Aracının fren bakımını zamanında yaptırmak
+- Sabır: Öndeki aracı aralıklarla selektörle uyarmak
+! Kimse görmediğinde de kurala uymak öz denetimdir. Ceza kaygısı dış denetimle, fren bakımı sorumlulukla ilgilidir.
+
+@ ta221 kavram
+? Yirmi yıllık sürücü, yeni ehliyet almış kızının uyarısına "Haklısın, gözümden kaçmış." diye karşılık veriyor. Bu davranış hangi özelliği gösterir?
++ Alçak gönüllülük
+- Akran baskısına uyma
+- Kararsızlık
+- Öz güven eksikliği
+! Deneyimine sığınmadan uyarıyı kabul etmek alçak gönüllülüktür. Hatayı kabul etmek öz güven eksikliği değildir.
+
+@ ta222 davranis
+? Market otoparkında eşyalarını aracına yerleştiren sürücü, boş alışveriş arabasını ne yapmalıdır?
++ Arabaların toplandığı yere geri götürmelidir
+- Yandaki boş park alanına bırakmalıdır
+- Kaldırımın kenarına dayayıp ayrılmalıdır
+- Görevlinin alması için aracın arkasında bırakmalıdır
+! Ortada kalan araba park yerini kapatır, rüzgârla kayıp başka araçlara ya da insanlara çarpabilir.
+
+@ ta223 davranis
+? Çocuğunu okula bırakan bir veli için hem güvenli hem saygılı davranış hangisidir?
++ Uygun bir yere yanaşıp kaldırım tarafındaki kapıdan indirmek
+- Okul kapısının tam önünde ikinci sırada durup hızla indirmek
+- Yolun karşısında indirip araçların arasından geçmesini beklemek
+- Trafik zaten yavaşken şeritte durup kapıyı açmak
+! Kaldırım tarafından inen çocuk araçların arasında kalmaz. İkinci sırada durmak ise görüşü kapatır ve yolu tıkar.
+
+@ ta224 davranis
+? Karlı bir sabah yola çıkacak sürücü, aracın tavanındaki kalın kar için ne yapmalıdır?
++ Yola çıkmadan önce tümünü temizlemelidir
+- Hızlanınca rüzgârla dağılmasını beklemelidir
+- Yalnızca ön cama sarkan bölümünü almalıdır
+- Kaloriferi açıp yolda erimesini sağlamalıdır
+! Tavandan kopan kar ya da buz arkadaki aracın camına çarpabilir, frende ise kendi ön camını kapatabilir.
+
+@ ta225 davranis
+? Toprak bir köy yolunda yürüyen insanların yanından geçecek sürücünün düşünceli davranışı hangisidir?
++ Toz kaldırmamak için iyice yavaşlayarak geçmek
+- Tozdan çabuk kurtulmaları için hızla geçmek
+- Yolun dışına çıkmaları için uzaktan korna çalmak
+- Hızını değiştirmeden yolun öbür kenarından geçmek
+! Hız arttıkça kalkan toz ve sıçrayan taş da artar. Yavaş geçmek yürüyenleri korur.
+
+@ ta226 davranis
+? Kum taşıyan bir kamyonun sürücüsü, arkasındaki araçları düşünerek yola çıkmadan önce ne yapmalıdır?
++ Kumun üzerini branda ile sıkıca örtmelidir
+- Kumu kasanın arkasına doğru yığmalıdır
+- Arkasına mesafe uyarısı yazmakla yetinmelidir
+- Dökülen kumu varınca temizlemeyi planlamalıdır
+! Uçuşan kum arkadakinin görüşünü kapatır, yolu kayganlaştırır. Uyarı yazısı bu tehlikeyi gidermez.
+
+@ ta227 davranis
+? Eczaneye uğrayacak sürücü yakında park yeri bulamıyor. Uygun davranış hangisidir?
++ Biraz uzaktaki uygun bir yere park edip yürümek
+- Dörtlü flaşörleri yakıp ikinci sıraya park etmek
+- Aracı çalışır bırakıp köşe başında durmak
+- Aracı yolda bırakıp yolcudan göz kulak olmasını istemek
+! Dörtlü flaşör yanlış parkı haklı çıkarmaz. İkinci sıradaki araç yolu daraltır ve park etmiş araçları kapatır.
+
+@ ta228 davranis
+? Gece bir aracı arkadan takip eden sürücü, uzun farlarının öndeki sürücüyü rahatsız ettiğini fark ediyor. Ne yapmalıdır?
++ Kısa farlara geçip mesafesini korumalıdır
+- Uzun farları aralıklı yakıp söndürmelidir
+- Öndeki aracın aynasını ayarlamasını beklemelidir
+- Uzun farlarla birlikte sis farlarını da yakmalıdır
+! Uzun far, aynalardan yansıyarak öndeki sürücünün de gözünü kamaştırır.
+
+@ ta229 davranis
+? Sürücü, arkadaşını beklerken bir evin penceresinin altında motoru uzun süre çalışır durumda tutuyor. Uygun davranış hangisidir?
++ Motoru durdurup arkadaşını öyle beklemek
+- Motor çalışırken kaputu açık tutmak
+- Egzoz diğer yöne gelsin diye aracı çevirmek
+- Motoru soğutmamak için ara sıra gaza basmak
+! Rölantide çalışan motor gürültü ve egzoz gazı yayar, yakıtı da boşa harcar.
+
+@ ta230 davranis
+? Halka açık istasyonda şarjı tamamlanan elektrikli aracın sürücüsü ne yapmalıdır?
++ Aracı oradan çekip yeri sıradakine bırakmalıdır
+- Alışverişi bitene kadar aracı orada bırakmalıdır
+- Kabloyu söküp aracı aynı yerde park hâlinde tutmalıdır
+- Bekleyen biri gelirse yer vermek için kabloyu takılı bırakmalıdır
+! Şarj yeri otopark değildir. İşi biten sürücünün ayrılması, sıradakinin yola devam edebilmesini sağlar.
+
+@ ta231 davranis
+? Otoyolda çıkışı az önce kaçırdığını fark eden sürücü nasıl davranmalıdır?
++ Yoluna devam edip bir sonraki çıkışı kullanmalıdır
+- Emniyet şeridinden geri geri gelmelidir
+- Taralı alandan geçerek çıkışa dönmelidir
+- Sağda durup yolun boşalmasını beklemelidir
+! Birkaç kilometre fazla gitmek küçük bir bedeldir. Otoyolda geri gelmek ya da durmak herkesin hayatını tehlikeye atar.
+
+@ ta232 davranis
+? Yolda yürüyen bir yaya kornaya hiç tepki vermiyor. Sürücünün en doğru yaklaşımı hangisidir?
++ Duymuyor olabileceğini düşünüp yavaşlamak ve beklemek
+- Bilerek çekilmediğini düşünüp kornayı uzun çalmak
+- Fark etmesi için aracı iyice yanına yaklaştırmak
+- Uyarı görevini yaptığı için aynı hızla devam etmek
+! Yaya işitme engelli olabilir ya da kulaklık takıyor olabilir. Uyarmış olmak, sürücünün dikkat yükümlülüğünü kaldırmaz.
+
+@ ta233 davranis
+? Kalabalık otobüste oturan genç, ayakta duran hamile bir yolcuyu görüyor. Adaba en uygun davranış hangisidir?
++ Beklemeden yerini ona teklif etmek
+- Yer istemesini bekleyip sonra kalkmak
+- Boş yer açılınca ona haber vermek
+- Başka bir yolcudan yerini vermesini istemek
+! İhtiyaç sahibinin istemesini beklemeden yer vermek hem düşünceli hem güvenli bir davranıştır.
+
+@ ta234 davranis
+? Paylaşımlı elektrikli scooter ile gideceği yere varan kişi, aracı nereye bırakmalıdır?
++ Yaya geçişini kapatmayan izinli bir yere
+- Kolay görülmesi için kaldırımın ortasına
+- Bir sonraki kullanıcıya yakın olsun diye rampanın önüne
+- Kaldırımı boş bırakmak için yolun sağ şeridine
+! Gelişigüzel bırakılan scooter, özellikle görme engelliler ve tekerlekli sandalye kullananlar için tehlikedir.
+
+@ ta235 davranis
+? Siparişi geciken bir motosikletli kuryenin uygun davranışı hangisidir?
++ Gecikmeyi durduğunda bildirip kurallara uygun sürmek
+- Boş kaldırımlardan geçerek süreyi kısaltmak
+- Yalnızca tenha kavşaklarda ışığı beklemeden geçmek
+- Müşteriyi sürüş sırasında arayıp yeni bir saat vermek
+! Gecikme telafi edilebilir, kaza edilemez. Haber vermek için de güvenli bir yerde durulur.
+
+@ ta236 davranis
+? Adres sormak isteyen sürücü için uygun davranış hangisidir?
++ Trafiği engellemeyen güvenli bir yerde durup sormak
+- Şeritte yavaşlayıp camdan yayaya seslenmek
+- Kırmızı ışıkta inip yan araca gitmek
+- Ana yolda yan araçla aynı hizada gidip sormak
+! Akan trafikte durmak ya da yan yana gitmek arkadakileri tehlikeye sokar.
+
+@ ta237 davranis
+? Köy yolunda ata binen bir kişinin yanından geçecek sürücü nasıl davranmalıdır?
++ Yavaşlayıp korna çalmadan açıktan geçmelidir
+- Atı uyarmak için yaklaşırken kısa kısa korna çalmalıdır
+- Çabuk uzaklaşmak için motor devrini artırarak geçmelidir
+- Atın kenara çekilmesi için selektör yaparak yaklaşmalıdır
+! Ani ses ve ışık atı ürkütebilir. Ürken hayvan hem binicisini hem yoldakileri tehlikeye sokar.
+
+@ ta238 davranis
+? Piknikten dönen aile, aracında biriken çöpleri ne yapmalıdır?
++ Uygun bir çöp kutusu bulana kadar araçta tutmalıdır
+- Poşetin ağzını bağlayıp yol kenarına bırakmalıdır
+- Yalnızca meyve kabuklarını camdan atmalıdır
+- Dinlenme alanında bir ağacın dibine koymalıdır
+! Yol kenarına bırakılan çöp çevreyi kirletir, hayvanları yola çeker. Kabuk gibi atıklar da araçtan atılmaz.
+
+@ ta239 davranis
+? Dar bir kaldırımda yan yana yürüyen dört arkadaş, karşıdan bebek arabalı birinin geldiğini görüyor. Ne yapmaları uygundur?
++ Tek sıra olup bebek arabasına yer açmaları
+- Bebek arabalının yola inmesini beklemeleri
+- Kaldırımda durup aralarından geçmesini istemeleri
+- Taşıt yoluna inip yan yana yürümeyi sürdürmeleri
+! Kaldırım ortak alandır. Yer açmak, kimseyi taşıt yoluna inmek zorunda bırakmaz.
+
+@ ta240 davranis
+? Çok şeritli yolda yan şeritteki araç yaya geçidinin önünde duruyor. Geçidi tam göremeyen sürücü ne yapmalıdır?
++ Geçitte yaya olabileceğini düşünüp durmalıdır
+- Aracın arızalandığını düşünüp yanından geçmelidir
+- Kendi şeridi boş olduğu için hızını korumalıdır
+- Duran aracın sürücüsünü kornayla uyarmalıdır
+! Duran araç, geçmekte olan yayayı gizliyor olabilir. Yanından hızla geçmek ağır kazalara yol açar.
+
+@ ta241 davranis
+? Aracı seyir hâlindeyken arızalanan sürücünün başkalarını düşünen davranışı hangisidir?
++ Aracı yoldan alıp görünür biçimde uyarı işareti koymak
+- Aracı şeritte bırakıp yardım aramaya yürümek
+- Kaputu açık tutarak şeritte onarmaya çalışmak
+- Yolcuların araçta kalıp el sallamasını istemek
+! Aracı olabildiğince yol dışına almak ve uzaktan görülmesini sağlamak arkadan çarpma riskini azaltır.
+
+@ ta242 davranis
+? Takside yolculuk eden kişinin hangi davranışı uygundur?
++ Gideceği yeri yola çıkmadan önce açıkça söylemek
+- Yetişmek için ödül vererek hızlanmasını istemek
+- Dönüşleri son anda haber vererek yön göstermek
+- Trafiğin ortasında inmek için hemen durmasını istemek
+! Adresi baştan söylemek sürücünün yolunu planlamasını sağlar, ani manevra yapmasını önler.
+
+@ ta243 davranis
+? Kiraladığı aracı teslim edecek kişi, bagajdaki reflektörün kırıldığını fark ediyor. Uygun davranış hangisidir?
++ Kırığı teslim sırasında görevliye söylemek
+- Görevli sorarsa açıklamaya karar vermek
+- Aracı kontrol edilmeyecek bir saatte bırakmak
+- Kırığı görünmeyecek şekilde kutusuna yerleştirmek
+! Sonraki sürücü arızalandığında bu reflektöre güvenecektir. Eksiği bildirmek onun güvenliğini korur.
+
+@ ta244 hak
+? Geçen ambulansın hemen arkasına takılıp açılan yoldan ilerleyen sürücünün davranışı hangi kavramla açıklanır?
++ Fırsatçılık
+- Dayanışma
+- Kararsızlık
+- Öngörülülük
+! Yol ambulans için açılmıştır. Bunu kendi çıkarına kullanmak yol verenlerin hakkını yer, kapanan koridorda kaza riski doğurur.
+
+@ ta245 hak
+? Taksi durağında bekleyen on kişi varken biraz ileriye yürüyüp durağa gelen taksiyi çeviren kişi ne yapmış olur?
++ Önce gelip bekleyenlerin hakkını çiğnemiş olur
+- Taksiyi daha kısa sürede boşa çıkarmış olur
+- Pratik davranıp kalabalığı azaltmış olur
+- Sıra durakta geçerli olduğu için doğru davranmış olur
+! Yer değiştirmek bekleyenlerin önceliğini ortadan kaldırmaz. Sıraya saygı, başkasının zamanına saygıdır.
+
+@ ta246 hak
+? Engelli annesine verilen park kartını, annesi araçta yokken yer bulmak için kullanan kişi hakkında hangisi söylenebilir?
++ Engelli kişiye tanınan hakkı kötüye kullanmaktadır
+- Kart aileye ait olduğu için hakkını kullanmaktadır
+- Yer boşsa kimseye zarar vermemektedir
+- Kısa süre kaldığında uygun davranmaktadır
+! Bu hak engelli kişinin ulaşımı için tanınmıştır. Başkası kullandığında gerçekten ihtiyacı olan yer bulamaz.
+
+@ ta247 hak
+? Otobüs durağına park edilmiş bir araç yüzünden otobüs yolun ortasında duruyor. Bu durumdan en çok kim zarar görür?
++ Otobüse binip inen yolcular
+- Durağın karşısındaki yayalar
+- Park eden aracın sahibi
+- Karşı yönden gelen sürücüler
+! Otobüs durağa yanaşamayınca yaşlı, engelli ve çocuklu yolcular taşıt yolunda inip binmek zorunda kalır.
+
+@ ta248 hak
+? Yangın musluğunun önüne "Zaten yangın yok." diyerek park eden kişi neyi göz ardı etmektedir?
++ Acil durumun önceden haber vermeyeceğini
+- Musluğun suyunun aracına zarar verebileceğini
+- Park yerinin ona uzak kalacağını
+- Musluğun yalnızca gündüz kullanıldığını
+! Yangında dakikalar önemlidir. Musluğun önündeki araç, itfaiyenin suya ulaşmasını geciktirir.
+
+@ ta249 hak
+? Kaldırımdaki kabartmalı sarı çizgilerin üzerine bırakılan bir motosiklet, en çok kimin yolunu keser?
++ Görme engellilerin
+- Bisiklet sürücülerinin
+- Bebek arabası kullananların
+- Otobüs bekleyen yolcuların
+! Bu yüzeyler, görme engellilerin bastonla ya da ayakla izleyerek yön bulması için yapılmıştır.
+
+@ ta250 hak
+? Yeşil ışıkta sağa dönen sürücü, girdiği yolda yayaların karşıya geçtiğini görüyor. Doğru davranış hangisidir?
++ Durup yayaların geçişini tamamlamasını beklemek
+- Işığı yeşil olduğu için önce dönmek
+- Yayaların arasında boşluk bulup geçmek
+- Kornayla dönüş yapacağını bildirmek
+! Yeşil ışık, dönüş yapan sürücüye yayaların önüne geçme hakkı vermez.
+
+@ ta251 hak
+? "Vergimi ödüyorum, yolu istediğim gibi kullanırım." diyen sürücünün gözden kaçırdığı nokta hangisidir?
++ Yolun, üzerindeki herkesin ortak hakkı olduğu
+- Verginin yalnızca şehir içi yolları kapsadığı
+- Kullanım hakkının ödenen vergiye göre arttığı
+- Bu hakkın yalnızca yoğun saatlerde sınırlandığı
+! Yolu herkes kullanır. Bir kişinin hakkı, başkasının güvenliğinin ve hakkının başladığı yerde sınırlanır.
+
+@ ta252 hak
+? Geçiş üstünlüğünü kullanan bir itfaiye aracının sürücüsü için hangisi doğrudur?
++ Can ve mal güvenliğini yine gözetmelidir
+- Kavşaklara hiç yavaşlamadan girebilir
+- Kaza hâlinde hiçbir sorumluluk taşımaz
+- Görev dönüşünde de bu hakkı sürdürebilir
+! Geçiş üstünlüğü yalnızca görev sırasında, başkalarını tehlikeye atmadan kullanılır. Hak, dikkat yükümlülüğünü kaldırmaz.
+
+@ ta253 hak
+? Egzozunu daha gürültülü ses çıkaracak biçimde değiştirip gece mahallede dolaşan kişi, en çok hangi hakkı ihlal eder?
++ Dinlenme hakkını
+- Haber alma hakkını
+- Seyahat özgürlüğünü
+- Mülk edinme hakkını
+! Gece gürültüsü hastaları, bebekleri ve ertesi gün çalışacakları uykusuz bırakır.
+
+@ ta254 hak
+? Dükkânının önündeki kaldırıma tezgâh ve duba koyan esnaf, öncelikle hangi hakkı engellemektedir?
++ Yayaların kaldırımda güvenle yürüme hakkını
+- Müşterilerin ürün karşılaştırma hakkını
+- Sürücülerin sokağa park etme hakkını
+- Komşu esnafın reklam yapma hakkını
+! Kaldırım yürümek için ayrılmıştır. Geçiş kapanınca yayalar taşıt yoluna iner.
+
+@ ta255 hak
+? Önündeki bisikletliye "Senin yolda ne işin var?" diye bağıran sürücünün bilmesi gereken nedir?
++ Bisikletlinin de yolu kullanma hakkı olduğu
+- Bisikletin yalnızca parklarda kullanılabildiği
+- Bisikletlinin araçlara her zaman yol vermesi gerektiği
+- Bisikletlinin yolda ancak grupla gidebildiği
+! Bisiklet de bir taşıttır. Kurallara uyan bisikletli, yolun eşit bir kullanıcısıdır.
+
+@ ta256 hak
+? Trafikte beklememek için hasta taşıyormuş gibi dörtlü flaşörlerini yakıp ilerleyen sürücünün en olumsuz etkisi hangisidir?
++ Gerçek acil durumlara duyulan güveni zedelemesi
+- Flaşör ampullerinin daha kısa sürede eskimesine yol açması
+- Kendi yolculuk süresini beklediğinden fazla kısaltması
+- Diğer sürücülerin sinyal vermeyi unutmasına neden olması
+! İnsanlar sık sık kandırılırsa, gerçekten hasta taşıyan bir sürücüye yol vermekte de duraksar.
+
+@ ta257 hak
+? Öğrenci indiren okul taşıtının "DUR" ışığı yanarken yanından geçen sürücü, en başta kimin hakkını tehlikeye atar?
++ İnen öğrencilerin
+- Servis şirketinin
+- Arkada bekleyen sürücülerin
+- Karşı kaldırımdaki yayaların
+! Öğrenci, taşıtın önünden ya da arkasından aniden yola çıkabilir. Bu ışık yanarken durup beklemek gerekir.
+
+@ ta258 hak
+? Ağladığı için bebeğini çocuk koltuğundan alıp kucağında taşıyan yolcu, bebeğin en çok hangi hakkını riske atar?
++ Güvenli yolculuk hakkını
+- Oyun ve eğlence hakkını
+- Yakınlarıyla birlikte olma hakkını
+- Kendi yerini seçme hakkını
+! Çarpışmada kucaktaki bebek tutulamaz. Ağlıyorsa güvenli bir yerde durulup ilgilenilir.
+
+@ ta259 hak
+? Sitede komşusunun numaralı park yerine "Bu saatte gelmez." diyerek park eden kişinin davranışı nasıl değerlendirilir?
++ Komşunun kullanım hakkı çiğnenmiştir
+- Yer boş kaldığı için verimli bir kullanımdır
+- Telefonu bırakılırsa izin alınmış sayılır
+- Komşu gelene kadar sakıncası yoktur
+! Ayrılmış yer boş olsa da izin sahibinden alınır. Tahmin, izin yerine geçmez.
+
+@ ta260 hak
+? Dar bir sokakta karşılaşan iki tanıdık, araçlarını yan yana durdurup sohbete başlıyor ve arkada araçlar birikiyor. Bu davranış neden yanlıştır?
++ Başkalarının yolu kullanmasını engellediği için
+- Sohbetin araç içinde yapılması uygun olmadığı için
+- Araçların aküsü bu sürede boşalabileceği için
+- Sokakta yalnızca tek yönlü trafiğe izin verildiği için
+! Yol sohbet yeri değildir. Uygun bir yere park edip konuşmak kimsenin zamanını çalmaz.
+
+@ ta261 hak
+? Kendisine kırmızı yanarken "Araçlar beni bekler." diyerek yola çıkan yaya, öncelikle kimin geçiş hakkını ihlal eder?
++ Yeşil yanan sürücülerin
+- Karşı kaldırımda bekleyen yayaların
+- Kavşağa sonradan gelecek sürücülerin
+- Aynı yönde yürüyen diğer yayaların
+! Haklar karşılıklıdır. Işıklı geçitte yayalar da kendi ışıklarına uymak zorundadır.
+
+@ ta262 hak
+? Toplu taşıma aracına ücret ödemeden arka kapıdan binen kişinin davranışı için hangisi söylenebilir?
++ Ortak hizmette herkesin hakkına girmiştir
+- Yalnızca sürücünün kazancını azaltmıştır
+- Araç kalabalıksa haklı bir seçim yapmıştır
+- Kısa mesafe gittiği için sorun oluşturmamıştır
+! Toplu taşıma ortak kaynaklarla yürür. Ödemeyen kişinin yükünü ödeyenler taşır.
+
+@ ta263 hak
+? Kazada yaralanan birinin yüzünü açıkça gösteren görüntüyü paylaşan kişi, onun hangi hakkını ihlal eder?
++ Özel hayatının gizliliğini
+- Seyahat etme özgürlüğünü
+- Eğitim alma hakkını
+- Çalışma ve dinlenme hakkını
+! Yaralı kişi görüntülenmeye rıza gösterecek durumda değildir. Görüntü, yakınlarını da derinden üzebilir.
+
+@ ta264 hak
+? Park hâlindeki aracına çarpıp kaçan sürücünün plakasını alan kişi hakkını nasıl aramalıdır?
++ Olayı plakayla birlikte yetkililere bildirerek
+- Plakayı sosyal medyada paylaşarak
+- Sürücünün evini bulup ödeme isteyerek
+- Aynı araca benzer bir zarar vererek
+! Hak, yasal yollarla aranır. Hedef göstermek ya da karşılık vermek haklı kişiyi haksız duruma düşürür.
+
+@ ta265 deger
+? Aracını satan kişi, alıcı sormadığı hâlde fren sistemindeki arızayı söylüyor. Bu davranış öncelikle hangi değerle açıklanır?
++ Dürüstlük
+- Hoşgörü
+- Sabır
+- Alçak gönüllülük
+! Kazancı azalacak olsa da gerçeği söylemek dürüstlüktür. Gizlenen arıza bir cana mal olabilir.
+
+@ ta266 deger
+? Kazaya tanık olan kişi, kusurlu taraf arkadaşı olmasına rağmen gördüklerini kimseyi kayırmadan anlatıyor. Hangi değere uygun davranmıştır?
++ Adalet
+- Sabır
+- Yardımseverlik
+- Alçak gönüllülük
+! Adil kişi, yakınlığına göre değil gerçeğe göre davranır.
+
+@ ta267 deger
+? Kar nedeniyle kapanan yolda bekleyen sürücüler yiyecek, su ve battaniyelerini birbirleriyle paylaşıyor. Bu durum hangi değere örnektir?
++ Dayanışma
+- Alçak gönüllülük
+- Tarafsızlık
+- Öz denetim
+! Zor durumda eldekini paylaşıp birbirine destek olmak dayanışmadır.
+
+@ ta268 deger
+? Yakın mesafelere aracıyla değil yürüyerek ya da bisikletle giden kişi, öncelikle hangi değere katkı sağlar?
++ Çevreye duyarlılığa
+- Tarafsız davranmaya
+- Hoşgörülü olmaya
+- Bağışlayıcı olmaya
+! Kısa mesafede araç kullanmamak egzoz gazını, gürültüyü ve trafik yoğunluğunu azaltır.
+
+@ ta269 deger
+? Trafik levhasını boyamaya çalışan arkadaşlarını "Bu levha hepimizin güvenliği için." diyerek vazgeçiren genç hangi bilinci göstermiştir?
++ Ortak malı koruma
+- Kişisel çıkarı gözetme
+- Rekabette öne geçme
+- Kendi başarısını kanıtlama
+! Levhalar kamunun malıdır. Okunmayan bir levha, tehlikeyi bilmeyen bir sürücünün kaza yapmasına yol açabilir.
+
+@ ta270 deger
+? Her gün söz verdiği saatte gelen, hızını ve güzergâhını hiç bozmayan servis sürücüsü hakkında veliler en çok hangi değeri vurgular?
++ Güvenilirlik
+- Yardımseverlik
+- Bağışlayıcılık
+- Alçak gönüllülük
+! Sözünde duran ve tutarlı davranan kişi güvenilirdir.
+
+@ ta271 deger
+? Her gün geçtiği kavşakta devrilmiş bir "DUR" levhası gören sürücü durumu hemen yetkililere bildiriyor. Bu davranış neyi gösterir?
++ Vatandaşlık bilincini
+- Aşırı kuralcı olmayı
+- Dikkat çekme isteğini
+- Başkasının işine karışmayı
+! Ortak güvenliği ilgilendiren bir eksikliği bildirmek bilinçli vatandaşlıktır. Bilmeyen sürücüler kavşağa durmadan girebilir.
+
+@ ta272 deger
+? Yol kenarında yaralı bir köpek gören sürücü, aracını güvenli yere park edip hayvan için ilgili birimi arıyor. Davranışının temelinde hangi duygu vardır?
++ Merhamet
+- Öz güven
+- Rekabet
+- Bağımsızlık
+! Acı çeken bir canlıya üzülüp ona yardım etmek istemek merhamettir. Önce trafik güvenliğinin sağlanması da doğrudur.
+
+@ ta273 deger
+? Arkadaşları gülse de "Herkes kemerini takmadan hareket etmem." diyen ve bundan vazgeçmeyen sürücünün en belirgin özelliği hangisidir?
++ Kararlılık
+- Hoşgörü
+- Tarafsızlık
+- Alçak gönüllülük
+! Doğru bildiğinden baskı altında vazgeçmemek kararlılıktır. Kemer arka koltukta da hayat kurtarır.
+
+@ ta274 deger
+? Çocuğu, kemer takmayı unutan babasını uyarıyor. Babanın hangi davranışı doğru değerleri aktarır?
++ Teşekkür edip kemerini hemen takması
+- Uyarıyı duyduğunu söyleyip sonraya bırakması
+- Büyüklerin uyarılmayacağını nazikçe anlatması
+- Kısa yolda gerekmediğini örnekle açıklaması
+! Uyarıya değer vermek, çocuğa hem kuralın önemini hem de hatayı kabul etmeyi öğretir.
+
+@ ta275 deger
+? "Kuralları sınavı geçecek kadar öğrensem yeter." diyen sürücü adayı neyi göz ardı etmektedir?
++ Kuralların hayatı korumak için konulduğunu
+- Sınavda soruların her zaman değişebileceğini
+- Deneyim kazandıkça kuralların azalacağını
+- Kuralların yalnızca yeni sürücüleri ilgilendirdiğini
+! Sınav birkaç saat sürer, sürücülük ise yıllarca. Kuralın amacı puan değil, can güvenliğidir.
+
+@ ta276 deger
+? Lüks araçlara hemen yol veren, eski araçları ise bekleten sürücü en çok hangi değere aykırı davranmaktadır?
++ Eşitliğe
+- Tutumluluğa
+- Kararlılığa
+- Çevre duyarlılığına
+! Yol hakkı aracın fiyatına göre değişmez. Trafikte herkes eşit saygıyı hak eder.
+
+@ ta277 deger
+? Arkadaşının geçmişte ağır bir kaza yaşadığını bilen sürücü, onu taşırken daha yavaş ve yumuşak sürüyor. Bu davranış neyi gösterir?
++ Duyarlılığı
+- Kararsızlığı
+- Tarafsızlığı
+- Öz güven eksikliğini
+! Başkasının kaygısını fark edip davranışını buna göre ayarlamak duyarlılıktır.
+
+@ ta278 deger
+? Aynı iş yerine giden dört komşu, dört araç yerine sırayla tek araç kullanıyor. Bu uygulama öncelikle neyi destekler?
++ Kaynakların tutumlu kullanımını
+- Sürücüler arasındaki rekabeti
+- Araçların daha hızlı gitmesini
+- Trafik kurallarının esnetilmesini
+! Araç paylaşımı yakıt tüketimini, park ihtiyacını ve trafik yoğunluğunu azaltır.
+
+@ ta279 deger
+? Yolunu kaybetmiş bir turiste haritadan yol gösterip doğru durağa kadar eşlik eden kişinin davranışı hangi değerle açıklanır?
++ Yardımseverlik
+- Alçak gönüllülük
+- Adalet
+- Kararlılık
+! Zorda kalan birine vakit ayırıp destek olmak yardımseverliktir.
+
+@ ta280 deger
+? Geri manevrada park hâlindeki araca çarpan kişi, tartışma başlamadan "Ben çarptım, hata bende." diyor. Bu davranış öncelikle neyi gösterir?
++ Sorumluluk üstlenmeyi
+- Akran baskısına uymayı
+- Tartışmadan korkup kaçmayı
+- Öz güven eksikliğini
+! Yaptığının sonucunu açıkça kabul etmek sorumluluktur ve sorunun çözümünü hızlandırır.
+
+@ ta281 deger
+? "Sürücü belgesi bir emanettir." sözüyle anlatılmak istenen en iyi hangisidir?
++ Başkalarının güvenliğinden de sorumlu olunduğu
+- Belgenin kaybolmaması için özenle saklanması gerektiği
+- Belgenin istendiğinde yakınlara ödünç verilebileceği
+- Belge alındıktan sonra öğrenmenin tamamlandığı
+! Direksiyona geçen kişi yalnızca aracı değil, yolcuların ve yoldakilerin güvenliğini de üstlenir.
+
+@ ta282 deger
+? Yeni aracı ağır hasar gören sürücüye yakını "Araç yerine gelir, sen iyisin ya." diyor. Bu söz hangi anlayışı yansıtır?
++ İnsan hayatının her şeyden önemli olduğunu
+- Maddi hasarın hiçbir zaman önemsenmediğini
+- Kazanın nedeninin araştırılmasının gereksiz olduğunu
+- Yeni araçların onarımının daha kolay olduğunu
+! Trafik kurallarının ve adabının temel amacı insanın canını korumaktır.
+
+@ ta283 deger
+? Sabah kendisine yol verilen sürücü, akşam kavşakta bekleyen başka birine yol veriyor. Bu durum neyi gösterir?
++ İyi davranışın insandan insana yayıldığını
+- Yol vermenin borç sayıldığını
+- Sürücülerin birbirini taklit ederek yarıştığını
+- Geçiş önceliğinin sırayla el değiştirdiğini
+! Olumlu davranış gören kişi, onu başkasına da gösterme eğiliminde olur. Trafik kültürü böyle gelişir.
+
+@ ta284 deger
+? Başka bir ilin plakasını taşıyan araca "Bunlar bizim yolları bilmez." diyerek yol vermeyen sürücü ne yapmaktadır?
++ Ayrımcılık
+- Öz eleştiri
+- Uzlaşma
+- Temkinli sürüş
+! Kişiye geldiği yere göre farklı davranmak ayrımcılıktır. Yolu bilmeyen sürücüye daha çok anlayış gösterilmelidir.
+
+@ ta285 deger
+? Emekli bir öğretmen, her sabah gönüllü olarak okul yolunda çocukların güvenle karşıya geçmesine destek oluyor. Bu davranış topluma en çok ne kazandırır?
++ Trafik güvenliğinde ortak sorumluluk anlayışı
+- Sürücülerin okul çevresinde yavaşlamasına gerek kalmaması
+- Çocukların trafik kurallarını öğrenme ihtiyacının azalması
+- Görevlilerin okul çevresindeki denetimi bırakabilmesi
+! Gönüllü katkı, güvenliğin yalnızca görevlilerin işi olmadığını gösterir. Sürücünün ve çocuğun dikkati yine gereklidir.
+
+@ ta286 deger
+? Ustası "Bu lastikler artık güvenli değil." deyince, tatil planını erteleyip lastiklerini yenileyen sürücü neye öncelik vermiştir?
++ Can güvenliğine
+- Gösterişe
+- Kişisel rahatlığına
+- Zaman kazanmaya
+! Tatil ertelenebilir. Aşınmış lastik ise fren mesafesini uzatır ve yağmurda kaymaya yol açar.
+
+@ ta287 iletisim
+? Öndeki aracın bagaj kapağının açık kaldığını gören sürücü, bunu nasıl bildirmelidir?
++ Güvenli mesafeden kısa bir uyarıyla
+- Aracın önüne geçip ani fren yaparak
+- Yan yana gelip uzun uzun anlatarak
+- Tamponuna yaklaşıp sürekli selektör yaparak
+! Uyarı yeni bir tehlike oluşturmamalıdır. Öndeki sürücünün telaşlanmadan durabilmesi gerekir.
+
+@ ta288 iletisim
+? Dönüşünü tamamladığı hâlde sinyali açık kalan araç, diğer sürücüleri nasıl etkiler?
++ Aracın döneceği yönünde yanlış beklentiye sokar
+- Aracın arızalı olduğunu bildirir
+- Geçiş hakkını onlara bırakır
+- Daha uzun mesafe bırakmaya zorlar
+! Diğerleri aracın döneceğini sanıp yola çıkabilir. Kapatılmayan sinyal, yanlış mesajdır.
+
+@ ta289 iletisim
+? Otoyolda trafiğin aniden durduğunu gören sürücü yavaşlarken dörtlü flaşörlerini de yakıyor. Bununla neyi amaçlar?
++ Arkadakileri tehlikeden haberdar etmeyi
+- Öndekilerden yol açmalarını istemeyi
+- Emniyet şeridini kullanacağını bildirmeyi
+- Geçiş üstünlüğü bulunduğunu göstermeyi
+! Erken uyarı, hızla gelen araçların zamanında yavaşlamasına ve zincirleme kazanın önlenmesine yardım eder.
+
+@ ta290 iletisim
+? Aradığı arkadaşının o sırada araç kullandığını öğrenen kişi ne yapmalıdır?
++ Durunca aramasını isteyip görüşmeyi hemen bitirmelidir
+- Hoparlörü açmasını isteyip konuşmayı sürdürmelidir
+- Konuyu hızlıca anlatıp hemen yanıt istemelidir
+- Aramak yerine mesaj yazıp yanıt beklemelidir
+! Arayan kişi de sürücünün dikkatinden sorumludur. Mesaj yazmak, dikkati daha da fazla dağıtabilir.
+
+@ ta291 iletisim
+? Şehirler arası otobüste sürücünün mesaj yazdığını gören yolcu için en uygun ilk adım hangisidir?
++ Kaygısını görevliye sakince iletmek
+- Sürücünün elinden telefonu almaya çalışmak
+- Diğer yolcuları bağırarak uyarmak
+- Yolculuk bitene kadar susup beklemek
+! Sakin ve açık bir uyarı tehlikeyi azaltır. Bağırmak ya da müdahale etmek sürücünün dikkatini daha çok dağıtır.
+
+@ ta292 iletisim
+? Yaya geçidine adım atmadan önce sürücüyle göz teması kuran yaya, en çok neyi anlamaya çalışır?
++ Sürücünün kendisini fark edip etmediğini
+- Sürücünün kaç yaşında olduğunu
+- Sürücünün yolu bilip bilmediğini
+- Aracın hangi yöne döneceğini
+! Göz teması, "Seni gördüm." mesajını doğrular. Öncelik yayada olsa da görüldüğünden emin olmak güvenlidir.
+
+@ ta293 iletisim
+? Yanlışlıkla önünüze geçen sürücü elini kaldırıp özür diliyor. Gerginliği bitirecek en uygun karşılık hangisidir?
++ Başla selam verip yola devam etmek
+- Özrü duymazlıktan gelip bakışlarını dikmek
+- Camı açıp nerede hata yaptığını anlatmak
+- Aynı hareketi yaparak ne hissettiğini göstermek
+! Özrün kabul edildiğini kısaca göstermek olayı kapatır. Uzatılan her tepki dikkati yoldan ayırır.
+
+@ ta294 iletisim
+? "İlerleyebilir misiniz?" cümlesi bir sürücüye rica, diğerine azar gibi geliyor. Bu farkı en çok ne oluşturur?
++ Konuşanın ses tonu ve yüz ifadesi
+- Cümlenin soru biçiminde olması
+- Kullanılan sözcüklerin sayısı
+- Söyleyen kişinin araç markası
+! İnsanlar yalnızca sözü değil, sözün nasıl söylendiğini de anlamlandırır.
+
+@ ta295 iletisim
+? Denetimde durdurulan sürücünün görevliyle iletişimi nasıl olmalıdır?
++ Sakin kalıp istenen belgeleri vermelidir
+- Tanıdığı yetkililerin adını söyleyerek başlamalıdır
+- Neden başkalarının durdurulmadığını tartışmalıdır
+- Araçtan inip görevlinin yanına hızla yürümelidir
+! Saygılı iletişim denetimi kısaltır ve güvenli kılar. İtirazlar yasal yollarla yapılabilir.
+
+@ ta296 iletisim
+? Trafik kazasını 112'ye bildiren kişinin iletişimi nasıl olmalıdır?
++ Yeri ve durumu açık, sakin biçimde anlatmalı
+- Kazanın nedenini ve kusurlu tarafı uzun uzun açıklamalı
+- Yalnızca adını söyleyip telefonu hemen kapatmalı
+- Soruları beklemeden aynı cümleyi yinelemeli
+! Doğru adres ve yaralı bilgisi ekibin hızlı ve hazırlıklı gelmesini sağlar. Telefonu önce görevli kapatmalıdır.
+
+@ ta297 iletisim
+? "Siz motosikletliler hep böylesiniz!" sözündeki iletişim hatası hangisidir?
++ Genelleme yapmak
+- Ben dili kullanmak
+- Geri bildirim almak
+- Etkin biçimde dinlemek
+! Bir kişinin davranışını bütün gruba yüklemek hem haksızdır hem de karşıdakini savunmaya iter.
+
+@ ta298 iletisim
+? Kaza sonrasında karşı tarafı dinleyen sürücü, "Yani beni görünce fren yaptınız, doğru mu anladım?" diye soruyor. Bu soru ne işe yarar?
++ Söylenenin yanlış anlaşılmasını önler
+- Karşı tarafın kusurunu kanıtlar
+- Konuşmayı başka bir konuya çeker
+- Karşı tarafı çelişkiye düşürür
+! Duyduğunu özetleyip doğrulatmak, etkin dinlemenin parçasıdır ve karşıdakine değer verildiğini gösterir.
+
+@ ta299 iletisim
+? Sürücü, ileride yavaşlayacağını bildiği için frene erken ve yumuşak basıyor. Bu davranışın iletişim yönü nedir?
++ Arkadakine yavaşladığını önceden bildirir
+- Arkadakinden şerit değiştirmesini ister
+- Öndeki araca yaklaştığını haber verir
+- Karşıdan gelene geçiş hakkı tanır
+! Fren lambaları da bir iletişim aracıdır. Erken yanan lamba arkadaki sürücüye hazırlanma zamanı verir.
+
+@ ta300 iletisim
+? Garajının önü kapatılan kişi, araca bir not bırakacak. Yapıcı iletişime en uygun not hangisidir?
++ "Garajdan çıkamadık, burayı boş bırakır mısınız?"
+- "Okuman yazman yok mu, garaj levhasını nasıl görmedin?"
+- "Bir daha burada görürsem aracının başına geleceklere karışmam!"
+- "Senin gibiler yüzünden bu sokakta kimse rahat edemiyor!"
+! Uygun not sorunu ve isteği saygıyla söyler. Aşağılama ve tehdit, çözüm yerine çatışma getirir.
+
+@ ta301 iletisim
+? Yeni sürücünün yanında oturan deneyimli kişi, onu nasıl yönlendirmelidir?
++ Dönüşlerden önce, kısa ve sakin cümlelerle
+- Hata yaptığı anda sesini yükselterek
+- Aynı anda birkaç uyarıyı art arda söyleyerek
+- Hiç konuşmayıp hataları yol bitince sayarak
+! Sürücünün sözü anlayıp uygulayacak zamana ihtiyacı vardır. Bağırmak ve çok bilgi vermek dikkati böler.
+
+@ ta302 iletisim
+? Kaza sonrası konuşurken sürekli telefonuna bakan sürücü, karşısındakine hangi mesajı verir?
++ Onu ve söylediklerini önemsemediğini
+- Anlaşmaya hazır olduğunu
+- Söylenenleri dikkatle izlediğini
+- Hatasını kabul ettiğini
+! Beden dili sözden önce anlaşılır. Göz temasının kesilmesi, karşıdakine değersiz hissettirebilir.
+
+@ ta303 iletisim
+? Park tartışmasında aşağıdaki sözlerden hangisi çözüme odaklıdır?
++ "İkimizin de işini görecek bir yol bulalım, ne dersiniz?"
+- "Buraya ilk ben geldim, konuşacak başka bir şey yok."
+- "Yıllardır bu sokakta oturuyorum, burası benim yerim sayılır."
+- "Tartışmayı sen başlattın, önce sen aracını çekeceksin."
+! Çözüm odaklı dil geçmişteki suçluyu aramaz, iki tarafın da kabul edeceği sonucu arar.
+
+@ ta304 iletisim
+? Aracının arkasına "Acemi sürücü" yazısı koyan kişi, diğer sürücülere öncelikle ne iletmek ister?
++ Biraz mesafe ve anlayış beklediğini
+- Kural hatalarından sorumlu olmadığını
+- Yolda geçiş önceliğinin bulunduğunu
+- Kendisini hemen geçmeleri gerektiğini
+! Yazı, çevredekilerin olası duraksamalara hazırlıklı olmasını sağlar. Kural sorumluluğunu ya da önceliği değiştirmez.
+
+@ ta305 iletisim
+? Yol veren sürücüye elini kaldırıp gülümseyen yaya, sürücü üzerinde nasıl bir etki bırakır?
++ Olumlu davranışını yineleme isteğini artırır
+- Yol vermenin gereksiz olduğunu düşündürür
+- Hızını artırması için onu yönlendirir
+- Bir daha yol vermemesine neden olur
+! Takdir edilen davranışın yinelenme olasılığı artar. Küçük bir selam yeterlidir.
+
+@ ta306 iletisim
+? Sağa sinyal verdiği hâlde sola yönelen sürücünün iletişim hatası hangisidir?
++ Çelişkili mesaj vermesi
+- Mesajı çok erken vermesi
+- Beden dilini fazla kullanması
+- Aynı mesajı gereksiz yinelemesi
+! Verilen işaret ile yapılan hareket uyuşmayınca, diğer sürücüler doğru karar veremez.
+
+@ ta307 iletisim
+? Kaza yaptığı sürücü Türkçe bilmiyorsa, iletişim kurmak için hangisi uygundur?
++ Basit işaretler kullanıp yavaş ve yalın konuşmak
+- Aynı cümleyi giderek daha yüksek sesle yinelemek
+- Anlamadığı için belgeleri onun yerine doldurmak
+- Konuşmayı bırakıp olay yerinden ayrılmak
+! Bağırmak dili anlaşılır kılmaz. Yalın işaretler, çeviri uygulaması ve gerekirse görevli desteği iletişimi sağlar.
+
+@ ta308 iletisim
+? Aşağıdaki sözlerden hangisi kişiliğe değil, davranışa yönelik bir eleştiridir?
++ "Az önce sinyal vermeden şerit değiştirdiniz."
+- "Siz gerçekten çok düşüncesiz bir insansınız."
+- "Dikkatsizlik sizin karakterinizde var."
+- "Sizden iyi bir sürücü olmayacağı belli."
+! Davranış düzeltilebilir, bu yüzden dinlenir. Kişiliğe yönelen söz ise hakaret gibi algılanır.
+
+@ ta309 ofke
+? Öfkelenen sürücünün tepki vermeden önce içinden ona kadar sayması ne sağlar?
++ Tepkisini düşünerek seçmesine zaman tanır
+- Karşısındaki sürücünün hatasını düzeltir
+- Öfkenin bir daha ortaya çıkmasını engeller
+- Tepki süresini kısaltarak sürüşü hızlandırır
+! İlk dürtü genellikle kısa sürede zayıflar. Araya giren zaman, pişman olunacak davranışı önler.
+
+@ ta310 ofke
+? Kendisine korna çalan sürücüyü cezalandırmak için bilerek çok yavaş gitmeye başlayan kişi ne yapmaktadır?
++ Öfkesini dolaylı yoldan dışa vurmaktadır
+- Öfkesini sağlıklı biçimde yatıştırmaktadır
+- Arkadaki sürücüye empati göstermektedir
+- Trafiği güvenli hâle getirip düzenlemektedir
+! Öfke her zaman bağırarak gösterilmez. Bilerek engellemek de saldırgan bir tutumdur ve gerginliği artırır.
+
+@ ta311 ofke
+? İş yerinde müdürüne kızan ama ona bir şey diyemeyen kişi, dönüşte küçük bir hata yapan sürücüye bağırıyor. Bu durum nasıl açıklanır?
++ Öfkesini başkasına yöneltmiştir
+- Olaya aşırı hoşgörü göstermiştir
+- Öfkesinin gerçek kaynağını çözmüştür
+- Hatayı tarafsız biçimde değerlendirmiştir
+! Biriken öfke, ilgisiz kişilere taşabilir. Kaynağını fark etmek bu aktarımı önler.
+
+@ ta312 ofke
+? Öfkelenip hızlanan sürücünün yanındaki yolcu nasıl davranmalıdır?
++ Alçak sesle uygun bir yerde mola vermeyi önermelidir
+- Sürücüye öfkesinde haklı olduğunu söyleyip desteklemelidir
+- Bağırarak kendisine gelmesini istemelidir
+- Direksiyona uzanarak aracı kenara çekmelidir
+! Sakin bir ses gerginliği düşürür. Bağırmak öfkeyi, direksiyona uzanmak ise kaza riskini artırır.
+
+@ ta313 ofke
+? Trafikte öfke ile ilgili aşağıdakilerden hangisi doğrudur?
++ Doğal bir duygudur, önemli olan nasıl ifade edildiğidir
+- Yalnızca deneyimsiz sürücülerde ortaya çıkan bir duygudur
+- İyi bir sürücünün hiç hissetmemesi gereken bir duygudur
+- Hemen dışa vurulduğunda sürüşü daha güvenli kılan bir duygudur
+! Öfkelenmek herkes için olağandır. Davranışı seçmek ise kişinin sorumluluğundadır.
+
+@ ta314 ofke
+? Birbirine kızan iki sürücü, sırayla öne geçip birbirinin önünde fren yapıyor. Bu durum en iyi hangi kavramla açıklanır?
++ Misilleme
+- Uzlaşma
+- Dalgınlık
+- Dayanışma
+! Her karşılık yeni bir karşılık doğurur. Zinciri kırmanın yolu, birinin çekilmesidir.
+
+@ ta315 ofke
+? Trafikte büyük bir öfke yaşayan sürücü, sakinleştikten sonra ne yaparsa benzer durumlara daha iyi hazırlanır?
++ Onu neyin, neden kızdırdığını düşünürse
+- Karşı tarafa vereceği cevabı prova ederse
+- Olayı abartarak arkadaşlarına anlatırsa
+- Olayı hiç yaşanmamış sayıp unutursa
+! Tetikleyicisini bilen kişi, bir dahaki sefere öfkesini daha erken fark edip önlem alabilir.
+
+@ ta316 ofke
+? Kurala uygun sollama yaparken arkadan selektörle sıkıştırılan sürücü ne yapmalıdır?
++ Geçişini bitirip uygun olunca sağa geçmelidir
+- Kızdığını göstermek için sollamayı uzatmalıdır
+- Baskıdan kurtulmak için hız sınırını aşmalıdır
+- Yanındaki aracın önüne hemen kırmalıdır
+! Baskı, ne inatlaşmanın ne de acele manevranın gerekçesidir. Güvenle yol açmak kışkırtmayı sona erdirir.
+
+@ ta317 ofke
+? Yazın sıkışık trafikte bunalan sürücünün, öfkelenme olasılığını azaltmak için aracında yapabileceği uygun düzenleme hangisidir?
++ Aracın içini serinletip gürültüyü kısmak
+- Ön cama güneşi tümüyle kesen örtü sermek
+- Koltuğu yatırıp ayaklarını uzatmak
+- Hareketli müziğin sesini sonuna kadar açmak
+! Sıcak ve gürültü tahammülü azaltır. Rahat bir ortam yardımcı olur, ancak görüşü ve sürüş konumunu bozmamalıdır.
+
+@ ta318 ofke
+? Her yolculukta kendisini hızlı süren arkadaşına kızan yolcu, bu öfkesini nasıl ifade ederse sonuç alma olasılığı artar?
++ Yola çıkmadan önce sakince konuşarak
+- Hız yaptığı anda koluna vurarak
+- Hiç söylemeyip yüzünü asarak
+- Başkalarının yanında alay ederek
+! Öfkeyi içine atmak sorunu çözmez, biriktirir. Uygun zamanda söylenen açık söz ise dinlenir.
+
+@ ta319 ofke
+? Yan araçtaki sürücü size el kol hareketi yapıyor. Olayı büyütmemek için ne yapmalısınız?
++ Bakışınızı yola çevirip karşılık vermemelisiniz
+- Aynı hareketle karşılık verip hemen uzaklaşmalısınız
+- Yanına yaklaşıp neden kızdığını sormalısınız
+- Alaycı biçimde gülümseyip el sallamalısınız
+! Kışkırtma, karşılık buldukça sürer. İlgilenmemek hem öfkeyi söndürür hem dikkati yolda tutar.
+
+@ ta320 ofke
+? Yolunu kesen aracın plakasını "Bunu bulun!" diyerek sosyal medyada paylaşan kişi için hangisi söylenebilir?
++ Öfkeyi başkalarına da yayıp çatışmayı büyütmektedir
+- Olayı yetkili makama bildirmiş sayılmaktadır
+- Trafik denetimine uygun bir katkı yapmaktadır
+- Karşı tarafla yapıcı iletişim kurmaktadır
+! Hedef göstermek yeni şiddet olaylarına, hatta yanlış kişinin suçlanmasına yol açabilir. İhlal yetkililere bildirilir.
+
+@ ta321 ofke
+? İki sürücü trafikte tartışıyor. Yolculardan biri olayı yatıştırmak isterse nasıl davranmalıdır?
++ Taraf tutmadan iki tarafı da sakinliğe çağırmalı
+- Kendi sürücüsünün haklı olduğunu yüksek sesle savunmalı
+- Kimin önce bağırdığını ortaya çıkarmaya çalışmalı
+- Taraflardan birini tutup aracına doğru itmeli
+! Taraf tutmak ve suçlu aramak tartışmayı besler. Tehlike sezilirse araya girmek yerine 112 aranır.
+
+@ ta322 ofke
+? Arka koltukta çocuğu varken diğer sürücülere bağırıp hakaret eden ebeveyn, çocuğuna en çok neyi öğretir?
++ Sorunların bağırarak çözüldüğünü
+- Trafikte dikkatli olunması gerektiğini
+- Hakkını yasal yollarla aramayı
+- Duygularını sözle paylaşmayı
+! Çocuk, öfkeyle başa çıkmayı yetişkinleri izleyerek öğrenir ve ileride benzer biçimde davranabilir.
+
+@ ta323 ofke
+? Önündeki araca öfkelenen sürücü, yan yoldan çıkan motosikletliyi son anda fark ediyor. Bunun en olası nedeni hangisidir?
++ Dikkatinin tek noktaya daralması
+- Motosikletin çok yavaş gitmesi
+- Görüş açısının öfkeyle genişlemesi
+- Aynalarının fazla geniş ayarlanması
+! Öfkeli kişi kızdığı araca kilitlenir ve çevreden gelen diğer tehlikeleri kaçırır.
+
+@ ta324 ofke
+? Kazada kusursuz olan sürücü, karşı tarafa hakaret edip omzundan itiyor. Bu davranışın sonucu için hangisi söylenebilir?
++ Haklıyken haksız duruma düşebilir
+- Kusursuz olduğu için sorumlu tutulmaz
+- Öfkesi anlaşılacağı için önemsenmez
+- Karşı tarafın kusurunu artırmış olur
+! Kazada kusursuz olmak, hakaret ve şiddeti haklı kılmaz. Bunların ayrıca hukuki sonucu olur.
+
+@ ta325 ofke
+? Trafik tamamen durmuşken sürücünün kendine söyleyebileceği en yatıştırıcı söz hangisidir?
++ "Bunu değiştiremem ama sakin kalmayı seçebilirim."
+- "Hep benim bulunduğum şerit ilerlemiyor."
+- "Bu yolu yapanların hiçbiri işini bilmiyor."
+- "Yolun açıldığı ilk yerde bu süreyi telafi ederim."
+! Denetleyemediği durumu kabul etmek gerginliği azaltır. Süreyi telafi etme düşüncesi ise hız baskısı oluşturur.
+
+@ ta326 ofke
+? Zikzak çizerek ve bağırarak giden öfkeli bir sürücüyü fark ettiniz. En güvenli davranış hangisidir?
++ Araya mesafe koyup onun uzaklaşmasını beklemek
+- Önünü keserek başkalarına zarar vermesini önlemek
+- Yanına gelip camdan sakin olmasını söylemek
+- Hemen arkasından giderek görüntüsünü çekmek
+! Öfkeli sürücünün ne yapacağı kestirilemez. Uzak durmak ve güvenli olduğunda yetkililere bildirmek gerekir.
+
+@ ta327 ofke
+? Gece nöbetinden çıkan sürücü, normalde önemsemeyeceği küçük olaylara çok kızdığını fark ediyor. Bunun en olası nedeni nedir?
++ Uykusuzluk ve yorgunluğun tahammülü azaltması
+- Sabah trafiğinde herkesin hata yapması
+- Kural bilgisinin zamanla zayıflaması
+- Aracın bakım zamanının gelmiş olması
+! Uykusuzluk hem duygu kontrolünü hem dikkati bozar. Dinlenmeden araç kullanmamak en doğrusudur.
+
+@ ta328 ofke
+? Direksiyonu sıktığını ve çenesinin kasıldığını fark eden sürücü için bu farkındalık neden önemlidir?
++ Öfkesi büyümeden önlem alabileceği için
+- Direksiyonu daha sağlam kavradığı için
+- Karşı tarafın hatasını kanıtladığı için
+- Kaslar gerilince daha hızlı fren yaptığı için
+! Beden, öfkeyi çoğu zaman düşünceden önce haber verir. Erken fark eden kişi yavaşlayıp gevşeyebilir.
+
+@ ta329 ofke
+? "Kibar davranırsam beni ezerler." diye düşünen sürücünün yanılgısı hangisidir?
++ Saygıyı zayıflık sanması
+- Öfkeyi doğal bir duygu sayması
+- Kuralların herkese eşit uygulandığını düşünmesi
+- Karşısındakinin de hata yapabileceğini bilmesi
+! Saygılı davranmak hakkından vazgeçmek değildir. Gücünü sertlikle göstermeye çalışmak öfkeyi körükler.
+
+@ ta330 psikoloji
+? Borçlarını düşünerek araç kullanan sürücü, yola baktığı hâlde kırmızı ışığı geç fark ediyor. Bu durum en iyi nasıl açıklanır?
++ Zihinsel dikkat dağınıklığıyla
+- Akran baskısının etkisiyle
+- Işıkların yanlış ayarlanmasıyla
+- Aşırı güven ve gösteriş isteğiyle
+! Gözün yolda olması yetmez. Zihin başka yerdeyse görülen şey geç algılanır.
+
+@ ta331 psikoloji
+? "Kulaklıkla konuşuyorum, ellerim boş; hiç sorun olmaz." diyen sürücü neyi göz ardı etmektedir?
++ Konuşmanın zihnini yoldan uzaklaştırdığını
+- Kulaklığın telefondan pahalı olduğunu
+- Konuşurken direksiyonu daha sıkı tuttuğunu
+- Kısa görüşmelerin pili daha çabuk bitirdiğini
+! Dikkat yalnızca ellerle ilgili değildir. Yoğun bir konuşma, tehlikeyi fark etmeyi geciktirebilir.
+
+@ ta332 psikoloji
+? Son üç kazasının her birinde yalnızca yolu, havayı ve diğer sürücüleri suçlayan kişi için hangisi söylenebilir?
++ Olaylarda kendi payını görmekten kaçınmaktadır
+- Olayları tarafsız biçimde incelemektedir
+- Kendine aşırı eleştirel yaklaşmaktadır
+- Riskleri önceden görüp önlem almaktadır
+! Kendi payını görmeyen kişi davranışını değiştirmez, bu yüzden aynı hatayı yineleyebilir.
+
+@ ta333 psikoloji
+? Ehliyetini yeni alan ve yoğun trafikten çekinen sürücü, bu kaygısını azaltmak için ne yapmalıdır?
++ Tenha yollarda ve sakin saatlerde kısa sürüşlerle başlamalıdır
+- İlk günden en yoğun saatte tek başına çıkmalıdır
+- Kaygısı kendiliğinden geçene kadar hiç sürmemelidir
+- Kendini cesaretlendirmek için hızlı sürmeye alışmalıdır
+! Beceri adım adım artınca güven de sağlam gelişir. Tümüyle kaçınmak ise kaygıyı sürdürür.
+
+@ ta334 psikoloji
+? Ağır bir kazadan aylar sonra araca binince titreyen ve çarpıntı yaşayan kişi için en uygun öneri hangisidir?
++ Bir ruh sağlığı uzmanına başvurup destek almak
+- Kimseye söylemeden kendini araç kullanmaya zorlamak
+- Belirtiler başlayınca hızlanıp yolu kısaltmak
+- Yola çıkmadan önce yakınının ilacını kullanmak
+! Kaza sonrası korku, zayıflık değildir ve tedavi edilebilir. Başkasının ilacı sürüş yeteneğini de bozabilir.
+
+@ ta335 psikoloji
+? Sınırın üzerinde giden sürücü "Yoldaki herkes bu hızla gidiyor." diyor. Davranışını en çok ne etkilemiştir?
++ Çoğunluğa uyma eğilimi
+- Öz denetim becerisi
+- Geçmiş kaza deneyimi
+- Yolu tanımama kaygısı
+! İnsan, kalabalığın yaptığını doğru sanabilir. Yanlışı çok kişinin yapması riski azaltmaz.
+
+@ ta336 psikoloji
+? Araba yarışı oyununda çok başarılı olduğu için gerçek yolda da hızlı gidebileceğini düşünen genç neyi karıştırmaktadır?
++ Sanal ortamdaki başarı ile gerçek riski
+- Takip mesafesi ile duruş mesafesini
+- Kural bilgisi ile ilk yardım bilgisini
+- Akran baskısı ile sorumluluk duygusunu
+! Oyunda kaza yapan yeniden başlar. Gerçek yolda ise hatanın geri dönüşü olmayabilir.
+
+@ ta337 psikoloji
+? Düz ve tekdüze bir otoyolda son kilometreleri nasıl geçtiğini hatırlamayan sürücü ne yapmalıdır?
++ Uygun ve güvenli bir yerde durup mola vermelidir
+- Dikkatini toplamak için hızını artırmalıdır
+- Telefonundan ilgi çekici bir yayın açmalıdır
+- Öndeki aracı yakından izleyerek uyanık kalmalıdır
+! Tekdüze yol, dikkati uyuşturur. Kısa bir yürüyüş ve dinlenme, hızlanmaktan ya da ekrana bakmaktan güvenlidir.
+
+@ ta338 psikoloji
+? Göz kapakları ağırlaşan sürücü, evine yirmi dakika kaldığı için durmak istemiyor. En doğru karar hangisidir?
++ Uygun ve güvenli bir yerde durup kısa süre uyumak
+- Camı açıp serin havayla eve kadar gitmek
+- Yirmi dakikayı kısaltmak için hızlanmak
+- Radyonun sesini açıp şarkıya eşlik etmek
+! Serin hava ve müzik uykuyu gidermez. Birkaç saniyelik uyuklama bile yoldan çıkmaya yeter.
+
+@ ta339 psikoloji
+? Uzun süre otoyolda giden sürücü, şehir içine girince hızını olduğundan düşük algılıyor. Ne yapmalıdır?
++ Sık sık hız göstergesine bakıp yavaşlamalıdır
+- Hislerine güvenip aynı hızla gitmelidir
+- Öndeki aracın hızını ölçü almalıdır
+- Motor sesini dinleyerek karar vermelidir
+! Göz yüksek hıza alışır ve düşük hız çok yavaş gelir. Bu yanılgıya karşı güvenilir bilgi göstergededir.
+
+@ ta340 psikoloji
+? Tehlikeli sollamalardan heyecan duyduğunu söyleyen sürücünün davranışı en çok hangi özellikle ilgilidir?
++ Risk arama eğilimiyle
+- Öz denetimin yüksekliğiyle
+- Kaza sonrası oluşan korkuyla
+- Yol ve hava bilgisinin fazlalığıyla
+! Heyecan ihtiyacı trafikte değil, kimseyi tehlikeye atmayan güvenli etkinliklerle karşılanmalıdır.
+
+@ ta341 psikoloji
+? Yeni aracıyla mahalleden geçerken lastiklerini öttüren sürücünün bu davranışının altında en çok hangi istek yatar?
++ Beğenilme isteği
+- Tasarruf etme isteği
+- Aracı koruma isteği
+- Çevreyi uyarma isteği
+! Beğenilme isteği doğaldır, ancak başkalarını tehlikeye atarak karşılanması bencilce bir davranıştır.
+
+@ ta342 psikoloji
+? Seyir hâlindeyken telefonda bir yakınının hastaneye kaldırıldığını öğrenen ve elleri titreyen sürücü ilk olarak ne yapmalıdır?
++ Uygun ve güvenli bir yere yanaşıp durmalıdır
+- Dörtlü flaşörleri yakıp hastaneye hızla gitmelidir
+- Yolda diğer yakınlarını arayıp bilgi almalıdır
+- Titremesi geçene kadar düşük hızla sürmelidir
+! Yoğun duygu, tepkileri bozar. Durup sakinleşmek ve gerekirse başkasından götürmesini istemek gerekir.
+
+@ ta343 psikoloji
+? "İki sokak öteye gidiyorum, kemere ne gerek var?" diyen sürücünün düşünce hatası hangisidir?
++ Kısa yolu risksiz sanması
+- Hız sınırını yanlış bilmesi
+- Kemerin ömrünü kısa sanması
+- Yolun uzunluğunu yanlış hesaplaması
+! Kaza, evin yakınında ve düşük hızda da olabilir. Kemer her yolculukta takılır.
+
+@ ta344 psikoloji
+? Birkaç kez kırmızıda geçip kaza yapmayan sürücü, bunu artık her gün yapıyor. Bu durum en iyi nasıl açıklanır?
++ Şansının yaver gitmesini güvenlik sanmasıyla
+- Trafik ışıklarının gereksiz hâle gelmesiyle
+- Kavşağı tanıdıkça riskin ortadan kalkmasıyla
+- Dikkatinin her geçişte biraz daha artmasıyla
+! Kötü sonuç yaşanmaması, davranışın güvenli olduğunu göstermez. Yinelenen risk sonunda kazaya yol açabilir.
+
+@ ta345 psikoloji
+? "Aracımda her türlü güvenlik sistemi var." diyerek yağmurda hızını düşürmeyen sürücünün hatası hangisidir?
++ Donanımın gücüne aşırı güvenmesi
+- Donanımın bakımını geciktirmesi
+- Kendi becerisini küçümsemesi
+- Yağmurdan gereğinden çok korkması
+! Güvenlik sistemleri yardımcıdır, ıslak yolda tutunmanın sınırını ortadan kaldırmaz.
+
+@ ta346 psikoloji
+? Geceleri eskisi kadar iyi göremediğini fark eden yaşlı sürücü, göz muayenesi olana kadar gece araç kullanmamaya karar veriyor. Bu karar neyi gösterir?
++ Kendi sınırlarını tanıdığını
+- Sürüş becerisini yitirdiğini
+- Trafikten tümüyle korktuğunu
+- Çevresinin baskısına boyun eğdiğini
+! Değişen durumunu kabul edip önlem almak, güvenli sürücünün özelliğidir.
+
+@ ta347 psikoloji
+? Kırmızı ışıkta yan yana duran iki sürücü, birbirine bakıp gaza basıyor ve yeşilde ani kalkış yapıyor. Bu davranışı en çok ne tetiklemiştir?
++ Rekabet duygusu
+- Zaman planlaması
+- Sorumluluk bilinci
+- Dikkat yorgunluğu
+! Yol, üstünlük kanıtlama yeri değildir. Ani kalkış, geçidi henüz boşaltmamış bir yayaya çarpmaya yol açabilir.
+
+@ ta348 psikoloji
+? Önemli bir toplantıya yetişemeyeceğini anlayan sürücünün, stresini en sağlıklı biçimde yönettiği davranış hangisidir?
++ Durup gecikeceğini haber vermek, sonra normal hızla sürmek
+- Sık sık saate bakarak yetişme olasılığını hesaplamak
+- Toplantıya direksiyon başındayken telefonla katılmak
+- Yalnızca boş kesimlerde hız sınırını aşarak ilerlemek
+! Haber vermek baskıyı azaltır. Saate bakmak, telefonla toplantı ve hız ise dikkati ve güvenliği bozar.
+
+@ ta349 psikoloji
+? Araç kullanırken sandviç yiyip bir yandan da navigasyonu ayarlayan sürücü için hangisi doğrudur?
++ Dikkatini böldüğü için tepkisi gecikir
+- Çok iş yaptığı için daha uyanık kalır
+- Bir eli direksiyondaysa risk oluşmaz
+- Yolu bildiği sürece dikkati etkilenmez
+! İnsan zihni aynı anda birkaç işe tam dikkat veremez. Navigasyon yola çıkmadan ayarlanır, yemek için durulur.
+
+@ ta350 psikoloji
+? Navigasyonun gösterdiği varış süresini her yolculukta birkaç dakika kısaltmaya çalışan sürücü hangi riske girer?
++ Yolculuğu yarışa dönüştürme
+- Yolu gereğinden iyi öğrenme
+- Navigasyona hiç güvenmeme
+- Aşırı temkinli davranma
+! Süreyi rakip gibi görmek hız ve hatalı sollama baskısı oluşturur. Süre bir hedef değil, tahmindir.

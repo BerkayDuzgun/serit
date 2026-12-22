@@ -1,3 +1,4 @@
+import 'bank.dart' show signDistractors;
 import 'models.dart';
 
 SignGroup signGroupOf(String id) => trafficSigns.firstWhere((s) => s.id == id).group;
@@ -321,3 +322,382 @@ const trafficSigns = <TrafficSign>[
   TrafficSign('B-59', 'Tramvay istasyonu', SignGroup.bilgi,
       'Tramvaya binilebilecek yeri gösterir.'),
 ];
+
+/// Levhanın adını ele vermeyen açıklamalar. Birden çok levhaya uyabilecek olanlar bilerek yoktur.
+const _clues = <String, String>{
+  'TT-1':
+      'Kavşağa gelen sürücü yavaşlar, gerekirse durur ve geçiş hakkını öteki yoldaki araçlara bırakır.',
+  'TT-2':
+      'Yol boş görünse bile tekerlekler tam olarak hareketsiz kalmadan geçilmez.',
+  'TT-3':
+      'Yol daralmaktadır; bu levhayı gören sürücü, öteki yönden yaklaşan araçların geçmesini bekler.',
+  'B-37':
+      'Yol daralmaktadır; ilk geçme hakkı bu levhayı gören sürücünündür, öteki yönden yaklaşan bekler.',
+  'B-38':
+      'Sürücü, kavşaklarda geçiş hakkının kendisinde olduğu bir yoldadır.',
+  'B-39':
+      'Sürücünün kavşaklardaki geçiş önceliği bu noktadan sonra kalkar.',
+  'TT-4':
+      'Taşıtlar yola bu yönden giremez; öteki yönden trafik akabilir.',
+  'TT-5':
+      'Yol, iki yönden de bütün araçlara kapatılmıştır.',
+  'TT-6':
+      'Yola otomobil ve kamyon giremez, iki tekerlekli motorlu taşıtlar girebilir.',
+  'TT-20':
+      'Yükü dâhil eni 2,30 metreyi aşan araçlar yola alınmaz.',
+  'TT-21':
+      'Alçak köprü veya tünellerden önce görülür; yükü dâhil 3,50 metreyi aşan araçlar geçemez.',
+  'TT-22':
+      'Boyu 10 metreyi aşan araçlar yola alınmaz.',
+  'TT-23':
+      'Sınır aracın toplam ağırlığına değil, tek aksa binen yüke konmuştur.',
+  'TT-24':
+      'Yüküyle birlikte toplamı 7 tonu aşan araçlar yola alınmaz.',
+  'TT-25':
+      'Aynı yönde giden iki araç arasında en az 70 metre bırakılması zorunludur.',
+  'TT-26c':
+      'Sürücünün geldiği yöne geri dönmesi yasaktır.',
+  'TT-27':
+      'Bu yol kesiminde sürücülerin sollama yapması yasaktır.',
+  'TT-28':
+      'Sollama yasağı yalnızca yük taşıyan büyük araçların sürücülerini bağlar.',
+  'TT-29-50':
+      'Saatte 50 kilometrenin üzerine çıkmak yasaktır.',
+  'TT-29b':
+      'Belirli bir alandaki bütün yollarda saatte 30 kilometrenin üzerine çıkılamaz.',
+  'TT-30':
+      'Hastane çevresi gibi sessizlik gereken yerlerde korna çalınması yasaklanmıştır.',
+  'TT-31':
+      'Sınır kapısındaki denetim için her araç durmak zorundadır.',
+  'TT-32':
+      'Daha önce levhalarla konmuş hız ve geçme sınırlarının tamamı kalkmıştır.',
+  'P-1':
+      'Yolcu indirmek için kısa süre durulabilir, ancak araç uzun süre bırakılamaz.',
+  'P-2':
+      'Yolcu indirmek için bile kısa süreliğine durulamaz.',
+  'TT-35c':
+      'Hiçbir yöne dönülemez, yalnızca düz devam edilir.',
+  'TT-35d':
+      'Düz gitmek ve sağa dönmek serbesttir, sola dönülemez.',
+  'TT-35e':
+      'Düz gitmek ve sola dönmek serbesttir, sağa dönülemez.',
+  'TT-35f':
+      'Düz devam edilemez, iki yandan birine dönülür.',
+  'TT-35g':
+      'Sürücü, önündeki kavşakta sağa dönmek zorundadır.',
+  'TT-35h':
+      'Sürücü, önündeki kavşakta sola dönmek zorundadır.',
+  'TT-36a':
+      'Yoldaki ada veya engel, sürücünün solunda kalacak şekilde geçilir.',
+  'TT-36b':
+      'Yoldaki ada veya engel, sürücünün sağında kalacak şekilde geçilir.',
+  'TT-36c':
+      'Yoldaki engelin hem sağından hem solundan geçilebilir.',
+  'TT-37':
+      'Dönel kavşakta orta bölümün çevresi okların yönünde dolaşılır.',
+  'TT-38a':
+      'Pedallı taşıt kullananlar bu yoldan gitmek zorundadır; başka taşıtlar buraya giremez.',
+  'TT-39a':
+      'Yalnızca yürüyenlere ayrılmıştır, hiçbir taşıt kullanamaz.',
+  'TT-41a-30':
+      'Güvenlik gerektirmedikçe saatte 30 kilometrenin altına inilmez.',
+  'TT-41b-30':
+      'Saatte en az 30 kilometreyle gitme zorunluluğu kalkmıştır.',
+  'TT-42a':
+      'Karlı ve buzlu yolda tekerleklere ek donanım takılmadan ilerlenemez.',
+  'TT-42b':
+      'Kar için tekerleklere takılan ek donanım bu noktadan sonra çıkarılabilir.',
+  'TT-43a':
+      'Turuncu plaka taşıyan araçların hangi tarafa gideceğini gösterir.',
+  'TT-44a':
+      'Yürüyenler ve pedal çevirenler, arada çizgi olmayan aynı yolu paylaşır.',
+  'TT-45a':
+      'Yürüyenler ve pedal çevirenler, çizgiyle bölünmüş yolun kendilerine ait kısmını kullanır.',
+  'T-1a':
+      'Yol ileride tek bir kez sağa doğru keskin biçimde kıvrılır.',
+  'T-1b':
+      'Yol ileride tek bir kez sola doğru keskin biçimde kıvrılır.',
+  'T-2a':
+      'Art arda gelen keskin dönemeçlerin ilki sağadır.',
+  'T-2b':
+      'Art arda gelen keskin dönemeçlerin ilki soladır.',
+  'T-3a':
+      'Yol ileride dikleşerek alçalır; küçük vitese geçilir ve motor freninden yararlanılır.',
+  'T-3b':
+      'Yol ileride dikleşerek yükselir; uygun vitese zamanında geçilir.',
+  'T-4a':
+      'Yolun genişliği ileride iki kenardan birden azalır.',
+  'T-4b':
+      'Yolun genişliği ileride yalnızca sağ kenardan azalır.',
+  'T-4c':
+      'Yolun genişliği ileride yalnızca sol kenardan azalır.',
+  'T-5':
+      'Yol, deniz araçları geçerken kalkan bir yapının üzerinden devam eder.',
+  'T-6':
+      'Yol ileride suyun kenarında sona erer.',
+  'T-7':
+      'Yol yüzeyinde çukur veya tümsekler vardır.',
+  'T-9':
+      'Tekerleklerden çakıl veya taş sıçrayabilir; takip mesafesi artırılır.',
+  'T-10':
+      'Yamaçtan yola taş veya toprak düşebilir.',
+  'T-12':
+      'İleride öğrencilerin karşıya geçtiği bir yer vardır; yaklaşırken yavaşlanır.',
+  'T-13':
+      'Yola pedallı taşıt kullananlar çıkabilir.',
+  'T-14a':
+      'Yola inek ve koyun gibi sahipli hayvanlar çıkabilir.',
+  'T-14b':
+      'Yola geyik ve domuz gibi yabani hayvanlar çıkabilir.',
+  'T-15':
+      'Yol üzerinde onarım ekipleri ve iş makineleri bulunabilir.',
+  'T-16':
+      'İleride trafik, kırmızı, sarı ve yeşil lambalarla yönetilmektedir.',
+  'T-17':
+      'Üstten geçen uçakların ani gürültüsü sürücüyü şaşırtabilir.',
+  'T-18':
+      'Araç açık kesimlerde hava akımıyla sürüklenebilir; direksiyon sıkı tutulur.',
+  'T-19':
+      'Tek yönlü yol sona ermekte, karşıdan da araç gelmektedir.',
+  'T-20':
+      'Kendine özgü levhası olmayan bir tehlikeyi bildirir.',
+  'T-21':
+      'İleride ışık, levha veya görevli bulunmayan bir yol kesişimi vardır.',
+  'T-24':
+      'İleride, ortasındaki adanın çevresinde dolaşılan bir yol kesişimi vardır.',
+  'T-25':
+      'İleride bariyerle kapatılabilen bir tren yolu geçişi vardır.',
+  'T-26':
+      'İleride bariyeri bulunmayan bir tren yolu geçişi vardır.',
+  'T-27a':
+      'Geçidin hemen önünde bulunur; üzerinden geçilecek ray hattının bir tane olduğunu gösterir.',
+  'T-27b':
+      'Geçidin hemen önünde bulunur; üzerinden geçilecek birden çok ray hattı olduğunu gösterir.',
+  'T-28a-b':
+      'Üzerindeki üç eğik çizgi, tren yolu geçişine kalan uzaklığı bildirir.',
+  'T-29a-b':
+      'Üzerindeki iki eğik çizgi, tren yolu geçişine kalan uzaklığı bildirir.',
+  'T-30a-b':
+      'Üzerindeki tek eğik çizgi, tren yolu geçişine kalan uzaklığı bildirir.',
+  'T-33a':
+      'Dönemecin içinde bulunur ve dönülecek tarafı okla gösterir.',
+  'T-36':
+      'Yolun kenarı asfalt yüzeyinden alçakta kalır; tekerlek dışarı düşürülmemelidir.',
+  'T-37':
+      'Yolda gözle fark edilmeyen donmuş bölümler olabilir.',
+  'T-38':
+      'İleride araç kuyruğu oluşabilir, ani frene hazır olunur.',
+  'T-39':
+      'Yol ileride şehir içi raylı taşıma hattıyla kesişir.',
+  'P-3b':
+      'Araç, bütün tekerlekleri yaya kaldırımına gelecek şekilde bırakılır.',
+  'P-3c':
+      'Araç, bir yanı yaya kaldırımında, öteki yanı yolda kalacak şekilde bırakılır.',
+  'P-3f':
+      'Araç, üstü örtülü bir yerde bırakılabilir.',
+  'P-3g':
+      'Araç burada bırakılır, yolculuk yer altı treniyle sürdürülür.',
+  'P-3h':
+      'Araç burada bırakılır, yolculuk cadde üzerinde giden raylı araçla sürdürülür.',
+  'B-15':
+      'Yakında yatarak tedavi yapılan bir sağlık kuruluşu vardır; gürültü yapılmaz.',
+  'B-16':
+      'Trafik bu yolda yalnızca işaret edilen tarafa doğru akar.',
+  'B-17':
+      'Yol ileride kapanır; araçlar geldiği yerden geri dönmek zorunda kalır.',
+  'B-24':
+      'Arızalanan aracın onarılabileceği yeri gösterir.',
+  'B-26':
+      'Aracın deposunun doldurulabileceği yeri gösterir.',
+  'B-27':
+      'Geceyi geçirmek için oda tutulabilecek yeri gösterir.',
+  'B-28':
+      'Yolcuların oturup sıcak yemek yiyebileceği işletmeyi gösterir.',
+  'B-29':
+      'Kısa bir mola verip çay veya kahve içilebilecek yeri gösterir.',
+  'B-33':
+      'Çadır kurularak konaklanabilecek alanı gösterir.',
+  'B-42':
+      'Çevredeki ormanda ateş yakılmaması ve izmarit atılmaması gerektiğini bildirir.',
+  'B-43':
+      'Yol bilgisi yayınının hangi kanaldan dinlenebileceğini gösterir.',
+  'B-44':
+      'Yol, konaklama veya gezilecek yerler hakkında soru sorulabilecek yeri gösterir.',
+  'B-45a':
+      'Yayaların basamaklarla inip çıktığı alt veya üst geçidi gösterir.',
+  'B-45c':
+      'Tekerlekli sandalye kullananlar için eğimli geçiş bulunduğunu gösterir.',
+  'B-46':
+      'Plaj veya denize girilebilecek alanı gösterir.',
+  'B-49':
+      'İçinde geri gidilmeyen, dönülmeyen ve park edilmeyen kapalı yol bölümünün başladığını bildirir.',
+  'B-49b':
+      'Yol, denizin veya nehrin altından geçerek devam eder.',
+  'B-53a':
+      'Geldiği yöne geri gitmek isteyen sürücülerin kullanabileceği yeri gösterir.',
+  'B-55a':
+      'Freni tutmayan araçların sığınıp durabileceği yerin burada olduğunu gösterir.',
+  'B-55c':
+      'Freni tutmayan araçların sığınabileceği yere yarım kilometre kaldığını bildirir.',
+  'B-56':
+      'Yürüyenler yolun tamamını kullanabilir; taşıtlar çok yavaş ilerler.',
+  'B-58a':
+      'Raylı sistemle şehirler arası yolculuğa başlanabilecek yeri gösterir.',
+};
+
+/// Açıklamadan levhayı bulma soruları: görselsiz, şıkları levha adlarıdır.
+List<Question> signMeaningQuestions() => [
+      for (final s in trafficSigns)
+        if (_clues[s.id] case final clue?)
+          Question(
+            id: 'la_${s.id}',
+            topic: Topic.trafik,
+            sub: 'levha',
+            text: 'Aşağıdaki açıklama hangi trafik levhasına aittir?\n"$clue"',
+            options: [s.name, ...signDistractors(s, 3)],
+            explanation: '${s.name}: ${s.description}',
+          ),
+    ];
+
+/// Birbirine benzeyen iki levha ve aralarındaki fark.
+typedef SignPair = ({String a, String b, String text});
+
+const confusedSigns = <SignPair>[
+  (
+    a: 'T-11',
+    b: 'B-14a',
+    text: 'Üçgen levha geçide yaklaştığını haber verir, yavaşlarsın. Dörtgen mavi levha geçidin tam yerini gösterir.',
+  ),
+  (
+    a: 'T-12',
+    b: 'B-14b',
+    text: 'Üçgen olan ileride okul geçidi bulunduğunu söyler. Dörtgen mavi olan geçidin yanında durur.',
+  ),
+  (
+    a: 'P-1',
+    b: 'P-2',
+    text: 'Tek çizgide yolcu indirmek için kısa süre durabilirsin. Çarpı varsa duraklamak da yasaktır.',
+  ),
+  (
+    a: 'TT-1',
+    b: 'TT-2',
+    text: 'Yol ver levhasında yol uygunsa durmadan geçebilirsin. Dur levhasında yol boş olsa bile tam durursun.',
+  ),
+  (
+    a: 'TT-3',
+    b: 'B-37',
+    text: 'Senin yönünü gösteren ok kırmızıysa beklersin. Mavi dörtgende senin okun beyazdır ve öncelik sendedir.',
+  ),
+  (
+    a: 'TT-4',
+    b: 'TT-5',
+    text: 'Kırmızı zeminde beyaz çizgi yalnızca bu yönden girişi yasaklar. Kırmızı çerçeveli boş daire yolu iki yönden de taşıtlara kapatır.',
+  ),
+  (
+    a: 'TT-6',
+    b: 'TT-18',
+    text: 'Yalnızca otomobil çizilmişse motosiklet girebilir. Otomobilin yanında motosiklet de varsa hiçbir motorlu taşıt giremez.',
+  ),
+  (
+    a: 'TT-8',
+    b: 'TT-38a',
+    text: 'Kırmızı kenarlı olan bisikletin girmesini yasaklar. Mavi olan bisikletlilerin bu yolu kullanmasını zorunlu kılar.',
+  ),
+  (
+    a: 'TT-12',
+    b: 'TT-39a',
+    text: 'Kırmızı kenarlı olan yayaya yolu kapatır. Mavi olan yolu yalnızca yayalara ayırır.',
+  ),
+  (
+    a: 'TT-29-50',
+    b: 'TT-41a-30',
+    text: 'Kırmızı kenar en yüksek hızı, mavi zemin en düşük hızı bildirir.',
+  ),
+  (
+    a: 'TT-29-50',
+    b: 'TT-33-50',
+    text: 'Kırmızı kenar sınırı başlatır. Kırmızısı olmayan, üstü çizgili levha aynı sınırı bitirir.',
+  ),
+  (
+    a: 'TT-27',
+    b: 'TT-28',
+    text: 'Kırmızı çizilen taşıt otomobilse geçme yasağı bütün sürücüleri, kamyonsa yalnızca kamyonları bağlar.',
+  ),
+  (
+    a: 'TT-20',
+    b: 'TT-21',
+    text: 'Siyah üçgenler yanlardaysa genişlik, üstte ve alttaysa yükseklik sınırlanmıştır.',
+  ),
+  (
+    a: 'TT-23',
+    b: 'TT-24',
+    text: 'Aks simgesi varsa sınır tek dingile binen yüktür. Yalnızca ton yazıyorsa taşıtın yüklü ağırlığıdır.',
+  ),
+  (
+    a: 'TT-35a',
+    b: 'TT-35g',
+    text: 'Düz ok, levhanın bulunduğu yerden sağa gideceğini söyler. Kıvrılan ok, sağa ilerideki kavşakta döneceğini söyler.',
+  ),
+  (
+    a: 'TT-37',
+    b: 'T-24',
+    text: 'Mavi daire adanın çevresinde dönmeni zorunlu kılar. Üçgen, ileride dönel kavşak olduğu için seni uyarır.',
+  ),
+  (
+    a: 'TT-44a',
+    b: 'TT-45a',
+    text: 'Arada çizgi yoksa yaya ve bisikletli yolu paylaşır. Çizgi varsa herkes kendi bölümünü kullanır.',
+  ),
+  (
+    a: 'T-1a',
+    b: 'T-2a',
+    text: 'Tek kıvrımlı ok bir viraj olduğunu bildirir. Zikzak ok, ilki sağa olan art arda virajları bildirir.',
+  ),
+  (
+    a: 'T-9',
+    b: 'T-10',
+    text: 'İlkinde tehlike yerdedir, tekerlekten taş sıçrar. İkincisinde tehlike yandadır, yamaçtan taş düşer.',
+  ),
+  (
+    a: 'T-14a',
+    b: 'T-14b',
+    text: 'İnek evcil hayvanları, sıçrayan geyik yabani hayvanları bildirir.',
+  ),
+  (
+    a: 'T-25',
+    b: 'T-26',
+    text: 'Çit simgesi geçidin bariyerli, tren simgesi bariyersiz olduğunu anlatır.',
+  ),
+  (
+    a: 'T-19',
+    b: 'B-16b',
+    text: 'Üçgendeki iki ok karşıdan da araç geleceğini söyler. Mavi dörtgendeki tek ok yolun tek yönlü olduğunu gösterir.',
+  ),
+  (
+    a: 'B-38',
+    b: 'B-39',
+    text: 'Sarı kare ana yolda olduğunu gösterir. Üstü çizgiliyse ana yol önceliğin bitmiştir.',
+  ),
+  (
+    a: 'B-18',
+    b: 'B-20',
+    text: 'Yeşil zemin otoyolun, mavi zemin motorlu taşıt yolunun başladığını gösterir. İkisine de yaya ve bisiklet giremez.',
+  ),
+  (
+    a: 'TT-26c',
+    b: 'B-53a',
+    text: 'Kırmızı kenarlı olan U dönüşünü yasaklar. Mavi olan geri dönebileceğin yeri gösterir.',
+  ),
+];
+
+/// Günün levhası. Aynı gün herkeste aynıdır; bütün levhalar bitmeden tekrar etmez.
+TrafficSign signOfDay(DateTime now) {
+  final day = DateTime.utc(now.year, now.month, now.day).difference(DateTime.utc(2024)).inDays;
+  final n = trafficSigns.length;
+  // Art arda günlerde hep aynı gruptan levha gelmesin diye adım adım atlanır.
+  var step = 47;
+  while (step.gcd(n) != 1) {
+    step++;
+  }
+  return trafficSigns[day * step % n];
+}

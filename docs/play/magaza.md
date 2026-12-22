@@ -17,31 +17,34 @@ Ehliyet teorik sınavına hazırlık: sorular, denemeler, levhalar ve kavşaklar
 ## Uzun açıklama
 
 ```uzun
-Şerit, ehliyet teorik sınavına telefonundan hazırlanman için yapılmış bağımsız bir çalışma uygulamasıdır. 830 sorunun hepsinde açıklama var. Soruların, derslerin ve denemelerin tamamı herkese açıktır. Üyelik, abonelik ya da ücretli bölüm yoktur. Çalışmak için internet gerekmez.
+Şerit, ehliyet teorik sınavına telefonundan hazırlanman için yapılmış bağımsız bir çalışma uygulamasıdır. 2100'den fazla sorunun hepsinde açıklama var. Soruların, derslerin ve denemelerin tamamı herkese açıktır. Üyelik, abonelik ya da ücretli bölüm yoktur. Çalışmak için internet gerekmez.
 
 RESMÎ UYGULAMA DEĞİLDİR
 Şerit hiçbir devlet kurumunu temsil etmez. Millî Eğitim Bakanlığı veya başka bir resmî kurumla bağlantısı yoktur. Sorular özgündür, gerçek sınav soruları değildir. Uygulama üzerinden sınav başvurusu yapılamaz, randevu alınamaz ve resmî sonuç öğrenilemez.
 
 DENEME SINAVI
-50 soru, 45 dakika. İlk Yardım 12, Trafik ve Çevre 23, Araç Tekniği 9, Trafik Adabı 6 soru. Geçme notu 70. Emin olmadığın soruyu işaretleyip sonra dönebilirsin. Yarıda bırakırsan kaldığın yerden sürdürürsün. Sonunda ders ders sonucunu görür, yanlışlarını açıklamalarıyla incelersin. Vaktin azsa 20 soruluk mini sınav çözebilirsin.
+50 soru, 45 dakika. İlk Yardım 12, Trafik ve Çevre 23, Araç Tekniği 9, Trafik Adabı 6 soru. Geçme notu 70. Emin olmadığın soruyu işaretleyip sonra dönebilirsin. Yarıda bırakırsan kaldığın yerden sürdürürsün. Sonunda ders ders sonucunu görür, yanlışlarını açıklamalarıyla incelersin. 30 numaralı deneme, her gün yeni bir günün sınavı ve vaktin azsa 20 soruluk mini sınav var.
 
 KISA ÇALIŞMALAR
-Her cevaptan sonra doğrusunu ve nedenini görürsün. Yanlış yaptığın sorular Yanlışlarım bölümünde toplanır. Dönmek istediğin soruları yıldızlayabilirsin.
+Konuyu önce oku, sonra o konunun sorularını çöz. Her konu 10 soruluk testlere bölünmüştür. Her cevaptan sonra doğrusunu ve nedenini görürsün. Yanlış yaptığın sorular Yanlışlarım bölümünde toplanır. Dönmek istediğin soruları yıldızlayabilirsin.
 
-HAREKETLİ KAVŞAKLAR
-İlk kim geçer? Geçiş önceliği sorularında araçların hangi sırayla geçtiğini animasyonla izlersin.
+HAREKETLİ SORULAR
+İlk kim geçer? Sollanır mı, durulur mu? 100'den fazla kavşak, sollama, yaya geçidi, hemzemin geçit ve park sahnesinde doğru davranışı animasyonla izlersin.
 
 LEVHALAR VE GÖSTERGELER
-Trafik levhalarını ve araç gösterge ışıklarını anlamlarıyla incele, kartlarla ezberle, testle dene.
+Trafik levhalarını ve araç gösterge ışıklarını anlamlarıyla incele, kartlarla ezberle, testle dene. Birbirine karışan levhaları yan yana karşılaştır.
 
-KONU ANLATIMLARI VE SINAV REHBERİ
-Dört dersten 31 kısa anlatım, sınav günü yanında bulunması gerekenler, puanlama ve itiraz adımları tek yerde.
+KONU ANLATIMLARI VE REHBERLER
+Dört dersten 54 kısa anlatım, sınav taktikleri ve ezber kartları, sınav günü yanında bulunması gerekenler, puanlama ve itiraz adımları tek yerde. Direksiyon sınavı için hareketler, hata türleri ve sınav günü listesi de var.
+
+ARAMA VE SESLİ OKUMA
+Levha, gösterge, ders ve sorularda tek yerden ara. Soruları ve dersleri telefonunun Türkçe sesiyle dinle.
 
 İLERLEMEN
-Günlük hedef koy, son yedi gününü ve deneme sonuçlarını izle. Yeterince soru çözdüğünde uygulama bir geçme tahmini gösterir. Bu yalnızca bir tahmindir, sonuç garantisi vermez. İstersen günlük hatırlatma açabilir, telefon değiştirirken çalışma kaydını yedekleyip taşıyabilirsin.
+Günlük hedef koy, son yedi gününü ve deneme sonuçlarını izle, zorlandığın konuları gör, rozet kazan. Yeterince soru çözdüğünde uygulama bir geçme tahmini gösterir. Bu yalnızca bir tahmindir, sonuç garantisi vermez. İstersen günlük hatırlatma açabilir, telefon değiştirirken çalışma kaydını yedekleyip taşıyabilirsin.
 
 REKLAMLAR
-Şerit'in geliri reklamdan gelir. Soru çözerken, sınavda ve ders okurken reklam çıkmaz. Ana sekmelerin altında küçük bir reklam alanı bulunur. En az 20 soruluk bir testi bitirip sonuç ekranından çıkarken bazen tam ekran reklam gösterilebilir. İstersen bir reklam izleyip bütün reklamları 24 saat kapatabilirsin.
+Şerit'in geliri reklamdan gelir. Soru çözerken, sınavda ve ders okurken reklam çıkmaz. Ana sekmelerin altında küçük bir reklam alanı, liste ve sonuç sayfalarının en sonunda bir reklam kutusu bulunur. En az 20 soruluk bir testi bitirip sonuç ekranından çıkarken bazen tam ekran reklam gösterilebilir. İstersen bir reklam izleyip bütün reklamları 24 saat kapatabilirsin.
 
 GİZLİLİK
 Cevapların ve sonuçların cihazında tutulur, geliştiriciye gönderilmez. Reklamlar Google AdMob ile gösterilir; AdMob'un işlediği veriler gizlilik politikasında yazar:
@@ -54,9 +57,7 @@ Trafik işaretleri (Karayolları Genel Müdürlüğü): https://www.kgm.gov.tr
 
 Kurallar değişebilir. Sınavdan önce güncel bilgiyi bu adreslerden kontrol et.
 
-AÇIK KAYNAK
-Kaynak kodu ve sorular herkese açıktır. Hatalı bulduğun soruyu uygulamadaki bayrak düğmesiyle bildirebilirsin:
-https://github.com/BerkayDuzgun/serit
+Hatalı bulduğun soruyu uygulamadaki bayrak düğmesiyle bildirebilirsin.
 ```
 
 ## Diğer alanlar

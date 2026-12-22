@@ -1,0 +1,191 @@
+# "@ kimlik Başlık | açıklama", gövde ders biçimindedir, "[] kimlik metin" işaretlenebilir madde
+
+@ akis Sınavın akışı | Süre, değerlendirme, sınav hakkı
+## Genel çerçeve
+- Direksiyon dersine, teorik sınavı geçtikten sonra başlanır.
+- Sınav hafta sonları, 07:00 ile 21:00 arasında yapılır.
+- Süre her aday için en az 40 dakikadır. Erken bitirirsen kalan süre sürüşle tamamlanır.
+- Güzergâh önceden bellidir, o gün hangi rotanın kullanılacağı sabah kurayla belirlenir.
+## Araçta kim nerede oturur? (B sınıfı)
+- Sen sürücü koltuğunda, komisyon başkanı yanında
+- Komisyon üyesi sağ arkada, usta öğreticin sol arkada
+- Herkes emniyet kemeri takar.
+## Üç bölüm
+- 1. Araç bilgisi: ilk 5 dakikada sorular ve göstermeler
+- 2. Hazırlık, kalkış ve uygulama alanı: geri park, dar alanda dönüş, geri gitme, geri giderken sağa dönüş
+- 3. Akan trafik: kavşak, şerit, hız, eğimde kalkış, ani fren
+## Değerlendirme
+Komisyon, davranışları renklere ayrılmış bir formla izler:
+- Mavi (araç bilgisi): 5 soruyu bilemezsen sınav biter.
+- Sarı: iki sarı hata sınavı bitirir. Aynı hatanın iki kez yapılması da iki sayılır.
+- Kırmızı: tek hata sınavı bitirir.
+## Kaç hakkın var?
+- İlk kayıtta 4 sınav hakkın olur.
+- Her başarısız sınavdan sonra yeniden girmek için en az 2 saat ders alman ve ücretini ödemen gerekir.
+- Dört hak biterse, son sonuçtan itibaren 60 gün içinde başvurup dersleri yeniden alarak 4 hak daha kullanabilirsin.
+- Teorik sınavı geçmişsen, son sınavından sonraki üç yıl içinde yeniden kayıtta teorik ders ve sınavdan muaf olursun.
+! Güzergâh, ücret, araç ve saat ilçeye göre değişir. Bu ayrıntıları kursuna sor.
+
+@ arac Araç bilgisi | İlk 5 dakikada sorulanlar
+Aşağıdakileri sınavda kullanacağın araçta, usta öğreticinle birlikte tek tek bul. Beş eksik, sınavın sonu demektir.
+## Kaputun altı
+- Kaputu açabilmek
+- Akünün yeri
+- Motor yağı kapağı ve ölçüm çubuğu
+- Soğutma suyu deposu
+- Cam suyu deposu
+## Bagaj ve lastik
+- Bagajı açabilmek
+- Stepne veya tamir kiti, kriko, bijon anahtarı
+- Reflektör ve ilk yardım çantası
+- Lastik havasını gözle veya ayakla kontrol etmek
+## Gösterge ve kumandalar
+- Yağ ve hararet göstergeleri, hangi durumda tehlike bildirdikleri
+light: yag hararet
+- Yakıt, hız ve devir göstergeleri
+- Kısa ve uzun far, korna, silecek ve sinyal kolları
+- İç aydınlatma, iç ve dış ayna ayarları
+- El freni, fren, gaz ve debriyaj pedalları
+- Vites sayısı. Otomatikte P (park), R (geri), N (boş), D (ileri)
+## Elektrikli araçla giriyorsan
+- Sigorta kutusu, şarj girişi ve şarj göstergesi
+! Ezberleme, göster. Komisyon anlatmanı değil, bulmanı bekler.
+
+@ hazirlik Hazırlık ve kalkış | Kemer, ayna, sinyal, omuz bakışı
+## Koltuğa oturunca
+- 1. Koltuğu ayarla.
+- 2. Aynaları ayarla.
+- 3. Kemerini tak. Takmamak tek başına sınavı bitirir.
+Ayarlar doğru görünse bile elinle kontrol et, komisyon görsün.
+## Motoru çalıştırma
+- Debriyaja bas veya vitesi boşa al. Otomatikte frene bas.
+- Motor çalışınca anahtarı hemen bırak.
+## Kalkış sırası
+- 1. Birinci vitese geç, otomatikte D konumuna al.
+- 2. İç ve dış aynadan trafiği kontrol et.
+- 3. Sola sinyal ver.
+- 4. Omuz üstünden kör noktaya bak.
+- 5. El frenini indir, yol uygunsa yumuşakça kalk.
+- 6. Şeridine yerleş.
+! Aynaya bakmamak ve sinyal vermemek kırmızı hatadır. Omuz bakışını unutmak sarıdır. Bu üçlü sınav boyunca her kalkışta istenir.
+
+@ gerigitme Geri gitme ve geri sağa dönüş | 25 metre düz, sonra L
+## 25 metre düz geri gitme
+- Şerit en fazla 3,5 metre genişliktedir. Lastiklerin çizgiye veya kaldırıma değmemesi gerekir.
+- Geri vitese tak, aynalara ve arkaya bak.
+- Debriyajla, yürüme hızında git.
+- Direksiyonu küçük hareketlerle düzelt. Araç hangi yana kaysın istiyorsan direksiyonun üstünü o yana azıcık çevir.
+## Geri giderken sağa (L) dönüş
+- Dönüş 90 derecedir ve tek hamlede tamamlanır.
+- Önce sinyal ve ayna, sonra yavaş geri hareket.
+- Sağ aynada çizgi ile lastiğin arasını izle, ön sol köşenin açıldığını unutma.
+- Bitince "Dönüş işlemini tamamladım." de. Değerlendirme bundan sonra yapılır.
+- Yola çıkarken ayna, sinyal ve omuz bakışını yeniden yap.
+! Yavaşlık burada kusur değildir. Çizgiye veya koniye dokunmak ise kırmızı hatadır.
+
+@ park Geri park ve dar alanda dönüş | Hamle sayıları ve ölçüler
+## Geri park (konilerin arası)
+- Alanın boyu aracın bir buçuk katı, eni araçtan 50 cm geniştir.
+- Yaklaşırken sağa sinyal ver, aynaları kontrol et.
+- Koniler arasına geri viteste tek hamlede girilir. Giremezsen bir hakkın daha vardır.
+- Girdikten sonra en fazla iki hamlede düzeltirsin.
+- Araç kaldırıma paralel, en fazla 50 cm açıkta ve ön tekerlekler düz olur.
+- Bitince "Park işlemini tamamladım." de.
+## Parktan çıkarken
+- Ayna, sola sinyal, omuz bakışı. Üçünü de yap.
+- Konilere değmeden çık.
+## Dar alanda geri dönüş (yalnız B sınıfı)
+- En fazla üç hamle: ileri, geri, ileri.
+- Başlamadan önce döneceğin yöne sinyal ver.
+- Direksiyonu araç çok yavaş ilerlerken çevir, alanın dışına çıkma.
+! Koniye dokunduktan sonra düzeltmek hatayı silmez. Emin değilsen değmeden önce dur, bak, sonra devam et.
+
+@ trafik Akan trafikte sürüş | Şerit, kavşak, hız
+## Şerit değiştirme
+- Ayna, sinyal, omuz bakışı, geçiş. Hep aynı sırayla.
+- İki şeridi birden kullanma, sol şeritte gereksiz kalma, emniyet şeridine girme.
+## Kavşaklar
+- Yaklaşırken yavaşla, döneceğin yöne uygun şeride erkenden geç.
+- Sinyali zamanında ver, karşıyı ve yanları kontrol et.
+- Geçiş hakkı kimdeyse onu bekle, dönüşten sonra doğru şeride gir.
+scene: donel
+## Geçitler ve öncelikler
+- Yaya, okul ve bisiklet geçitlerine yavaşlayarak yaklaş, geçene yol ver.
+scene: yaya
+- Işığa, levhaya ve trafik görevlisine uy. Sarı yanarken geçmek de hata sayılır.
+- Siren duyunca yer aç.
+## Hız ve vites
+- Sınırı aşma ama trafiği tıkayacak kadar yavaş da gitme.
+- Yolun ve aracın azami hızına ulaşman istenir, sınır elverişliyse hızlanmaktan çekinme.
+- Vitese bakmadan geç. Yola bakmayı bırakmak kırmızı hatadır.
+- Kasis ve çukura yavaş gir.
+## Araç geçerken
+- Ayna, sinyal, omuz bakışı, sonra geçiş.
+- Biri seni geçiyorsa hızlanma, sağa yakın kal.
+! Kontrollerini belirgin yap. Aynaya yalnızca gözünle değil, başını da hafifçe çevirerek bak.
+
+@ yokus Eğimde kalkış ve ani fren | İki kısa ama kritik hareket
+## Eğimde kalkış
+En az yüzde 7 eğimli yolda durup yeniden kalkman istenir.
+- 1. Ayna ve sinyalle sağ şeritte dur, el frenini çek.
+- 2. Kalkarken birinci vites, ayna, sola sinyal, omuz bakışı.
+- 3. Debriyajı aracın burnu hafif kalkana kadar bırak, biraz gaz ver.
+- 4. El frenini indir, yumuşakça ilerle.
+- 50 cm'den fazla geri kaymak sarı hatadır.
+Aracında yokuş kalkış desteği varsa nasıl çalıştığını kursundaki araçta dene.
+## Ani fren
+- 30 km/saat hızla giderken, komisyon başkanı trafiği kontrol edip komut verir.
+- Komutu duyunca frene hızla ve sonuna kadar bas, debriyaja da bas ki motor durmasın.
+- Direksiyonu düz tut.
+- Yeniden kalkarken ayna, sinyal ve omuz bakışı yine gerekir.
+! Motorun bir kez durması sınavı bitirmez, tek sarı hatadır. Sakin ol: fren, debriyaj, yeniden çalıştır, kontrollerini yap, devam et.
+
+@ bitis Sınavı bitirme | Son otuz saniye de puanlanır
+## Yanaşma
+- Ayna, sağa sinyal, yumuşak duruş.
+- Kaldırıma yeterince yaklaş ama değme.
+- Duraklama ve park yasağı olan yerde durma.
+sign: P-1 P-2
+## İnmeden önce
+- El frenini çek.
+- Otomatikte önce P konumuna al, sonra motoru durdur.
+- Kapıyı açmadan aynadan arkayı kontrol et.
+! Otomatik araçta P konumuna almadan motoru durdurmak kırmızı hatadır.
+
+@ hatalar Sık yapılan hatalar | Neden olur, nasıl önlenir?
+## Unutulan kontroller
+- Kalkışta omuz bakışı yapılmıyor. Çözüm: "ayna, sinyal, omuz" sözünü her derste sesli söyle.
+- Parktan çıkarken sinyal unutuluyor. Park bitti diye rahatlama, çıkış da değerlendirilir.
+- Sinyal dönüşe çok geç veriliyor. Döneceğin yeri görür görmez aynaya bak ve sinyal ver.
+## Araç hâkimiyeti
+- Debriyaj hızlı bırakılıyor, motor duruyor. Kavrama noktasını boş bir alanda gaz vermeden çalış.
+- Vites değiştirirken kola bakılıyor. Araç dururken gözün kapalı vites geçmeyi dene.
+- Virajda ve geri giderken acele ediliyor. Önce yavaşla, sonra çevir.
+## Trafik algısı
+- Heyecanla yalnızca öndeki araca bakılıyor. Bakışını uzağa taşı, aynalara düzenli dön.
+- Yaya geçidinde yavaşlanmıyor. Geçit levhasını görünce ayağını gazdan çek.
+- Komisyonun söylediği yön ile kural çatışıyor sanılıyor. Şerit elvermiyorsa kurala uy, uygun yerden dön.
+## Heyecan
+- Yön tarifini anlamadıysan sor, tekrar edilmesini iste.
+- Yaptığın hatayı düşünme, sıradaki harekete odaklan.
+! Bir kontrolün yapıldığı komisyonca görülmezse yapılmamış sayılabilir. Hareketlerini gizleme.
+
+@ gun Sınav günü listesi | İşaretledikçe kaydedilir
+## Birkaç gün önce
+[] saat Sınav yerini, saatini ve hangi araçla gireceğimi kursumdan öğrendim
+[] guzergah Güzergâhı usta öğreticimle gezdim
+[] aracbilgi Araç bilgisi maddelerini sınav aracında tek tek gösterdim
+[] manevra Geri park, dar alanda dönüş ve geri gitmeyi tekrar ettim
+[] yokus Eğimde kalkış ve ani freni çalıştım
+## Bir gün önce
+[] kimlik Geçerli kimliğimi çantama koydum
+[] belge Kursun istediği diğer belgeleri sordum ve hazırladım
+[] ayakkabi İnce tabanlı, ayağımdan çıkmayan ayakkabı seçtim
+[] gozluk Gerekiyorsa gözlüğümü veya lensimi hazırladım
+[] uyku Erken yattım, alkol almadım
+## Sınavdan hemen önce
+[] erken Sınav yerine erken vardım
+[] telefon Telefonumu kapattım
+[] koltuk Koltuk, ayna, kemer sırasını aklımdan geçirdim
+[] uclu "Ayna, sinyal, omuz" üçlüsünü kendime hatırlattım
+! İlacın dikkatini etkiliyorsa bunu sınavdan önce hekimine danış.

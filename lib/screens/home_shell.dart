@@ -58,7 +58,13 @@ class _HomeShellState extends State<HomeShell> with WidgetsBindingObserver {
             body: SafeArea(
               bottom: false,
               child: IndexedStack(
-                  index: tab, children: const [HomeTab(), StudyTab(), SignsTab(), ProgressTab()]),
+                  index: tab,
+                  children: [
+                    HomeTab(onOpenSigns: () => setState(() => tab = 2)),
+                    const StudyTab(),
+                    const SignsTab(),
+                    const ProgressTab(),
+                  ]),
             ),
             bottomNavigationBar: Column(mainAxisSize: MainAxisSize.min, children: [
               const BannerSlot(),

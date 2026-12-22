@@ -1,10 +1,10 @@
 import 'dart:async';
 import 'dart:math';
 
-import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../core/ads.dart';
+import '../core/haptics.dart';
 import '../core/review.dart';
 import '../core/store.dart';
 import '../data/bank.dart';
@@ -70,7 +70,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
     if (s != before) {
       e.remaining = s;
       remaining.value = s;
-      if (before > _lastMinutes && s <= _lastMinutes) HapticFeedback.lightImpact();
+      if (before > _lastMinutes && s <= _lastMinutes) Haptics.light();
       if (s ~/ 10 != before ~/ 10) _save();
     }
     timer = Timer(clock.untilNextSecond, _tick);
@@ -567,7 +567,7 @@ class _ResultScreenState extends State<ResultScreen> {
   String _comparison(ExamRecord prev) {
     final r = widget.record;
     final what = switch (r.kind) {
-      ExamKind.sabit when prev.kind == r.kind && prev.no == r.no => '${r.title} için önceki sonucuna göre',
+      ExamKind.sabit || ExamKind.gunun when prev.kind == r.kind && prev.no == r.no => '${r.title} için önceki sonucuna göre',
       ExamKind.mini => 'Bir önceki mini sınavına göre',
       _ => 'Bir önceki denemene göre',
     };
@@ -713,6 +713,8 @@ class _ResultScreenState extends State<ResultScreen> {
                   onPressed: () => push(context, ReviewScreen(title: 'Bütün sorular', exam: exam, questions: qs)),
                   child: const Text('Bütün soruları incele'),
                 ),
+                const SizedBox(height: 20),
+                const InlineAd(),
               ],
             ),
           ),

@@ -11,10 +11,13 @@ import 'package:url_launcher/url_launcher.dart';
 import '../config.dart';
 import '../core/ads.dart';
 import '../core/backup.dart';
+import '../core/haptics.dart';
 import '../core/reminder.dart';
+import '../core/speech.dart';
 import '../core/store.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/speak_button.dart';
 import 'onboarding.dart';
 
 class SettingsScreen extends StatefulWidget {
@@ -27,6 +30,29 @@ class _SettingsScreenState extends State<SettingsScreen> {
   late final Future<bool> privacyOptions = Ads.privacyOptionsRequired();
   late final Future<PackageInfo> info = PackageInfo.fromPlatform();
   bool loadingAd = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadSound();
+  }
+
+  Future<void> _loadSound() async {
+    await Future.wait([Speech.load(), Haptics.load()]);
+    if (mounted) setState(() {});
+  }
+
+  Future<void> _setRate(double rate) async {
+    await Speech.stop();
+    await Speech.setRate(rate);
+    if (mounted) setState(() {});
+  }
+
+  Future<void> _setHaptics(bool on) async {
+    await Haptics.setEnabled(on);
+    Haptics.light();
+    if (mounted) setState(() {});
+  }
 
   String _storeUrl(PackageInfo p) => 'https://play.google.com/store/apps/details?id=${p.packageName}';
 
@@ -271,6 +297,38 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ),
                 ]),
               ),
+              h(Speech.supported ? 'Ses ve titreşim' : 'Titreşim'),
+              if (Speech.supported) ...[
+                Panel(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text('Sesli okuma hızı', style: context.t.bodyLarge),
+                    const SizedBox(height: 10),
+                    SizedBox(
+                      width: double.infinity,
+                      child: SegmentedButton<double>(
+                        segments: [
+                          for (final e in Speech.rates.entries) ButtonSegment(value: e.key, label: Text(e.value)),
+                        ],
+                        selected: {Speech.rate},
+                        showSelectedIcon: false,
+                        onSelectionChanged: (v) => _setRate(v.first),
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    const SpeakButton(text: 'Kavşağa yaklaşırken yavaşla ve sağdan gelen araca yol ver.'),
+                  ]),
+                ),
+                const SizedBox(height: 10),
+              ],
+              Panel(
+                padding: EdgeInsets.zero,
+                child: SwitchListTile(
+                  title: const Text('Titreşim'),
+                  subtitle: const Text('Şık seçerken ve cevap verince kısa titreşim'),
+                  value: Haptics.enabled,
+                  onChanged: _setHaptics,
+                ),
+              ),
               if (Ads.supported) ...[
                 h('Reklamlar'),
                 Panel(
@@ -333,12 +391,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                             _share('Şerit ile ehliyet sınavına ücretsiz çalışabilirsin: ${_storeUrl(await info)}')),
                     const Divider(),
                   ],
-                  ListTile(
-                      title: const Text('Kaynak kodu'),
-                      subtitle: const Text('Soru eklemek ve hata bildirmek herkese açık'),
-                      trailing: const Icon(Icons.open_in_new, size: 19),
-                      onTap: () => _open(repoUrl)),
-                  const Divider(),
                   ListTile(
                       title: const Text('Gizlilik politikası'),
                       trailing: const Icon(Icons.open_in_new, size: 19),

@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/services.dart' show AssetBundle, rootBundle;
 
+import 'daily.dart';
 import 'models.dart';
 import 'parser.dart';
 import 'signs.dart';
@@ -9,7 +10,11 @@ import 'signs.dart';
 /// Sınavda derslerin geliş sırası.
 const examTopicOrder = [Topic.ilkyardim, Topic.trafik, Topic.motor, Topic.adab];
 
-const fixedExamCount = 10;
+const fixedExamCount = 30;
+
+/// Trafik dersinin 23 sorusundan levha ve animasyonlu kavşak payı.
+const _signsPerExam = 6;
+const _scenesPerExam = 3;
 
 /// Verilen soru sayısında geçmek için gereken doğru sayısı (%70, yukarı yuvarlanır).
 int passCorrectFor(int total) => (total * 7 + 9) ~/ 10;
@@ -20,7 +25,9 @@ enum ExamKind {
   sabit('Deneme', examDuration,
       {Topic.ilkyardim: 12, Topic.trafik: 23, Topic.motor: 9, Topic.adab: 6}),
   mini('Mini sınav', Duration(minutes: 18),
-      {Topic.ilkyardim: 5, Topic.trafik: 9, Topic.motor: 4, Topic.adab: 2});
+      {Topic.ilkyardim: 5, Topic.trafik: 9, Topic.motor: 4, Topic.adab: 2}),
+  gunun('Günün sınavı', examDuration,
+      {Topic.ilkyardim: 12, Topic.trafik: 23, Topic.motor: 9, Topic.adab: 6});
 
   const ExamKind(this.title, this.duration, this.counts);
   final String title;
@@ -29,8 +36,12 @@ enum ExamKind {
 
   int get total => counts.values.fold(0, (a, b) => a + b);
 
-  /// Ekranda görünen ad: "Deneme 3", "Mini sınav" gibi.
-  String label(int? no) => this == sabit && no != null ? '$title $no' : title;
+  /// Ekranda görünen ad: "Deneme 3", "Mini sınav", "22 Aralık sınavı" gibi.
+  String label(int? no) => switch (this) {
+        sabit when no != null => '$title $no',
+        gunun when no != null => '${dayName(dayOfCode(no))} sınavı',
+        _ => title,
+      };
 
   static ExamKind parse(Object? name) => values.asNameMap()[name] ?? yeni;
 }
@@ -48,7 +59,7 @@ class QuestionBank {
         for (final f in t.files)
           b.loadString('assets/sorular/$f.txt').then((s) => parseQuestions(s, t)),
     ]);
-    return QuestionBank([...parts.expand((e) => e), ...signQuestions()]);
+    return QuestionBank([...parts.expand((e) => e), ...signQuestions(), ...signMeaningQuestions()]);
   }
 
   List<Question> of(Topic t) => all.where((q) => q.topic == t).toList();
@@ -58,7 +69,7 @@ class QuestionBank {
 
   /// Resmî dağılıma uygun 50 soruluk deneme. Az görülmüş sorular öne alınır.
   List<Question> buildExam(Random r, {int Function(String id)? seenCount}) =>
-      _build(ExamKind.yeni, r, seenCount, signs: 6, scenes: 3);
+      _build(ExamKind.yeni, r, seenCount, signs: _signsPerExam, scenes: _scenesPerExam);
 
   /// 20 soruluk kısa sınav; ders oranları gerçek sınava yakındır.
   List<Question> buildMiniExam(Random r, {int Function(String id)? seenCount}) =>
@@ -74,7 +85,7 @@ class QuestionBank {
         final qs = of(t);
         final sign = pick(qs.where((q) => q.sign != null), signs, r, seenCount);
         final scene = pick(qs.where((q) => q.sign == null && q.scene != null), scenes, r, seenCount);
-        final rest = pick(qs.where((q) => q.sign == null && q.scene == null),
+        final rest = pick(qs.where(_isPlain),
             n - sign.length - scene.length, r, seenCount);
         out.addAll([...sign, ...scene, ...rest]..shuffle(r));
       } else {
@@ -84,11 +95,46 @@ class QuestionBank {
     return out;
   }
 
+  /// [day] gününün 50 soruluk sınavı; aynı bankayla her cihazda aynıdır.
+  ///
+  /// Her havuz değişmeyen karışık bir sırada halka gibi dolaşılır. Böylece bir soru, havuzdaki
+  /// bütün sorular gelmeden yeniden çıkmaz; ardışık günlerdeki tekrar olabilecek en az düzeydedir.
+  List<Question> buildDailyExam(DateTime day) {
+    final index = dayIndex(day);
+    List<Question> take(Iterable<Question> from, int n) {
+      final pool = stableShuffle(from, 900);
+      final m = min(n, pool.length);
+      return [for (var i = 0; i < m; i++) pool[(index * m + i) % pool.length]];
+    }
+
+    final out = <Question>[];
+    for (final t in examTopicOrder) {
+      final n = ExamKind.gunun.counts[t]!;
+      final qs = of(t);
+      final picked = <Question>[];
+      if (t == Topic.trafik) {
+        picked
+          ..addAll(take(qs.where(_isSign), _signsPerExam))
+          ..addAll(take(qs.where(_isScene), _scenesPerExam));
+      }
+      picked.addAll(take(t == Topic.trafik ? qs.where(_isPlain) : qs, n - picked.length));
+      out.addAll(stableShuffle(picked, 1000 + index));
+    }
+    return out;
+  }
+
+  static bool _isSign(Question q) => q.sign != null;
+  static bool _isScene(Question q) => q.sign == null && q.scene != null;
+
+  /// Açıklamadan levha bulma soruları yalnızca konu testlerinde ve çalışmada çıkar.
+  static bool _isPlain(Question q) => q.sign == null && q.scene == null && q.sub != 'levha';
+
+  /// İlk numaralı deneme başlatılırken hesaplanır, uygulama açılışını etkilemez.
   late final List<List<Question>> _fixed = _buildFixed();
 
   /// Numaralı sabit deneme; [no] 1 ile [fixedExamCount] arasındadır.
   ///
-  /// Aynı banka her cihazda aynı denemeleri verir. Bir dersin havuzu on denemeye yetecek
+  /// Aynı banka her cihazda aynı denemeleri verir. Bir dersin havuzu bütün denemelere yetecek
   /// büyüklüğe ulaştıktan sonra, daha büyük numarayla eklenen sorular denemeleri değiştirmez.
   List<Question> buildFixedExam(int no) => _fixed[no - 1];
 
@@ -98,18 +144,18 @@ class QuestionBank {
       final qs = of(t);
       final n = ExamKind.sabit.counts[t]!;
       if (t == Topic.trafik) {
-        final signs = qs.where((q) => q.sign != null).toList()..sort(_byKey(0));
-        final scenes = qs.where((q) => q.sign == null && q.scene != null).toList()..sort(_byId);
-        final rest = qs.where((q) => q.sign == null && q.scene == null).toList()..sort(_byId);
-        final signCount = min(6, signs.length), sceneCount = min(2, scenes.length);
+        final signs = stableShuffle(qs.where(_isSign), 0);
+        final scenes = qs.where(_isScene).toList()..sort(compareIds);
+        final rest = qs.where(_isPlain).toList()..sort(compareIds);
+        final signCount = min(_signsPerExam, signs.length), sceneCount = min(_scenesPerExam, scenes.length);
         final a = _deal(signs, signCount);
         final b = _deal(scenes, sceneCount);
         final c = _deal(rest, n - signCount - sceneCount);
         for (var i = 0; i < fixedExamCount; i++) {
-          exams[i].addAll([...a[i], ...b[i], ...c[i]]..sort(_byKey(100 + i)));
+          exams[i].addAll(stableShuffle([...a[i], ...b[i], ...c[i]], 100 + i));
         }
       } else {
-        final d = _deal(qs..sort(_byId), n);
+        final d = _deal(qs..sort(compareIds), n);
         for (var i = 0; i < fixedExamCount; i++) {
           exams[i].addAll(d[i]);
         }
@@ -121,30 +167,41 @@ class QuestionBank {
   /// Havuzu denemelere dağıtır. Her soru, diğerleri de aynı sayıda kullanılmadan tekrar edilmez.
   static List<List<Question>> _deal(List<Question> ordered, int n) {
     final pool = ordered.take(n * fixedExamCount).toList();
-    final used = {for (final q in pool) q.id: 0};
+    final m = min(n, pool.length);
+    var round = 0;
+    var queue = stableShuffle(pool, round);
     return List.generate(fixedExamCount, (_) {
-      pool.sort((a, b) {
-        final u = used[a.id]!;
-        final c = u.compareTo(used[b.id]!);
-        return c != 0 ? c : _byKey(u)(a, b);
-      });
-      final picked = pool.take(n).toList();
-      for (final q in picked) {
-        used[q.id] = used[q.id]! + 1;
+      final picked = queue.take(m).toList();
+      queue = queue.sublist(picked.length);
+      if (picked.length < m) {
+        // Tur bitti: havuz yeniden karılır, bu denemede olanlar yeni turun sonuna kalır.
+        final had = {for (final q in picked) q.id};
+        final next = stableShuffle(pool, ++round);
+        final fresh = next.where((q) => !had.contains(q.id)).toList();
+        final extra = m - picked.length;
+        picked.addAll(fresh.take(extra));
+        queue = [...fresh.skip(extra), ...next.where((q) => had.contains(q.id))];
       }
       return picked;
     });
   }
 
-  static int _byId(Question a, Question b) {
+  /// Kimlik sırası: önce kısa olan, sonra alfabetik. Büyük numaralı soru sona gelir.
+  static int compareIds(Question a, Question b) {
     final c = a.id.length.compareTo(b.id.length);
     return c != 0 ? c : a.id.compareTo(b.id);
   }
 
-  static int Function(Question, Question) _byKey(int salt) => (a, b) {
-        final c = _key(a.id, salt).compareTo(_key(b.id, salt));
-        return c != 0 ? c : _byId(a, b);
-      };
+  /// Bankadaki sıradan ve cihazdan bağımsız, [salt] değerine göre hep aynı karışım.
+  static List<Question> stableShuffle(Iterable<Question> from, int salt) {
+    final l = from.toList();
+    final keys = {for (final q in l) q.id: _key(q.id, salt)};
+    return l
+      ..sort((a, b) {
+        final c = keys[a.id]!.compareTo(keys[b.id]!);
+        return c != 0 ? c : compareIds(a, b);
+      });
+  }
 
   /// Sürümden sürüme değişmeyen karıştırma anahtarı (Random'ın dizisi SDK ile değişebilir).
   static int _key(String id, int salt) {
