@@ -17,7 +17,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 final bank = QuestionBank([
   for (final t in Topic.values)
-    ...parseQuestions(File('assets/sorular/${t.file}.txt').readAsStringSync(), t),
+    for (final f in t.files) ...parseQuestions(File('assets/sorular/$f.txt').readAsStringSync(), t),
   ...signQuestions(),
 ]);
 

@@ -1,14 +1,16 @@
 /// Sınavdaki dört ders. [examCount], MEB MTSK e-Sınav Kılavuzu 2026 Tablo-1'e göredir.
 enum Topic {
-  trafik('Trafik ve Çevre', 23, 'trafik'),
-  ilkyardim('İlk Yardım', 12, 'ilkyardim'),
-  motor('Araç Tekniği', 9, 'motor'),
-  adab('Trafik Adabı', 6, 'adab');
+  trafik('Trafik ve Çevre', 23, ['trafik', 'trafik2', 'trafik3', 'animasyon']),
+  ilkyardim('İlk Yardım', 12, ['ilkyardim', 'ilkyardim2']),
+  motor('Araç Tekniği', 9, ['motor', 'motor2']),
+  adab('Trafik Adabı', 6, ['adab', 'adab2']);
 
-  const Topic(this.title, this.examCount, this.file);
+  const Topic(this.title, this.examCount, this.files);
   final String title;
   final int examCount;
-  final String file;
+
+  /// `assets/sorular` içindeki soru dosyaları (uzantısız).
+  final List<String> files;
 }
 
 const examQuestionCount = 50;

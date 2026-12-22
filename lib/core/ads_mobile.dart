@@ -156,11 +156,12 @@ Future<bool> privacyOptionsRequired() async =>
 
 Future<void> showPrivacyOptions() => ConsentForm.showPrivacyOptionsForm((_) {});
 
-Widget banner() => ValueListenableBuilder(
-    valueListenable: ready, builder: (_, ok, _) => ok ? const _Banner() : const SizedBox.shrink());
+Widget banner({bool large = false}) => ValueListenableBuilder(
+    valueListenable: ready, builder: (_, ok, _) => ok ? _Banner(large) : const SizedBox.shrink());
 
 class _Banner extends StatefulWidget {
-  const _Banner();
+  const _Banner(this.large);
+  final bool large;
   @override
   State<_Banner> createState() => _BannerState();
 }
@@ -179,7 +180,7 @@ class _BannerState extends State<_Banner> {
   void _load() {
     ad = BannerAd(
       adUnitId: _bannerId,
-      size: AdSize.banner,
+      size: widget.large ? AdSize.mediumRectangle : AdSize.banner,
       request: const AdRequest(),
       listener: BannerAdListener(
         onAdLoaded: (_) {

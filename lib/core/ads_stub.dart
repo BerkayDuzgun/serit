@@ -6,4 +6,4 @@ Future<bool> showInterstitial() async => false;
 Future<bool> showRewarded(bool Function() canShow) async => false;
 Future<bool> privacyOptionsRequired() async => false;
 Future<void> showPrivacyOptions() async {}
-Widget banner() => const SizedBox.shrink();
+Widget banner({bool large = false}) => const SizedBox.shrink();

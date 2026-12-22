@@ -42,18 +42,28 @@ abstract class Ads {
   static Future<void> showPrivacyOptions() => impl.showPrivacyOptions();
 }
 
+/// Liste ve sonuç ekranlarının içine, kaydırılan içeriğin sonuna konan büyük reklam alanı.
+/// Soru, sınav ve ders okuma ekranlarında KULLANILMAZ. Yüklenmezse hiç yer kaplamaz.
+class InlineAd extends StatelessWidget {
+  const InlineAd({super.key});
+
+  @override
+  Widget build(BuildContext context) => _whenAllowed(() => impl.banner(large: true));
+}
+
+Widget _whenAllowed(Widget Function() ad) {
+  if (!Ads.supported) return const SizedBox.shrink();
+  return ListenableBuilder(
+    listenable: AppStore.I,
+    builder: (_, _) =>
+        AppStore.I.adFree || AppStore.I.finishedSessions == 0 ? const SizedBox.shrink() : ad(),
+  );
+}
+
 /// Liste ekranlarının altındaki küçük banner. Yüklenmezse hiç yer kaplamaz.
 class BannerSlot extends StatelessWidget {
   const BannerSlot({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    if (!Ads.supported) return const SizedBox.shrink();
-    return ListenableBuilder(
-      listenable: AppStore.I,
-      builder: (_, _) => AppStore.I.adFree || AppStore.I.finishedSessions == 0
-          ? const SizedBox.shrink()
-          : impl.banner(),
-    );
-  }
+  Widget build(BuildContext context) => _whenAllowed(impl.banner);
 }

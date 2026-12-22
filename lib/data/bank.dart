@@ -43,8 +43,11 @@ class QuestionBank {
 
   static Future<QuestionBank> load([AssetBundle? bundle]) async {
     final b = bundle ?? rootBundle;
-    final parts = await Future.wait(Topic.values.map((t) async =>
-        parseQuestions(await b.loadString('assets/sorular/${t.file}.txt'), t)));
+    final parts = await Future.wait([
+      for (final t in Topic.values)
+        for (final f in t.files)
+          b.loadString('assets/sorular/$f.txt').then((s) => parseQuestions(s, t)),
+    ]);
     return QuestionBank([...parts.expand((e) => e), ...signQuestions()]);
   }
 
