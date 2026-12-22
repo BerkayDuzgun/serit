@@ -42,6 +42,8 @@ flutter pub get
 flutter run
 ```
 
+Windows'ta projeyi yolunda Türkçe karakter olmayan bir klasöre koy; Android'in C++ araçları yoksa derleyemez.
+
 Depoda gerçek reklam kimliği yoktur, Google'ın test reklamları kullanılır. Kendi sürümünü yayınlayacaksan `lib/config.dart` içindeki adresleri ve Android paket adını değiştir, sonra [yayın rehberini](docs/play/yayin-rehberi.md) izle.
 
 ## Katkı
