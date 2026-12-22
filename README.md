@@ -33,7 +33,7 @@ Sınırlar [`lib/core/ad_policy.dart`](lib/core/ad_policy.dart) içindedir ve te
 
 ## Kurulum
 
-Flutter 3.50 ve Android SDK gerekir.
+Flutter 3.50, Android SDK ve Java 21 gerekir.
 
 ```
 git clone https://github.com/BerkayDuzgun/serit.git
