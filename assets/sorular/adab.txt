@@ -1,0 +1,401 @@
+# TRAFİK ADABI
+
+@ ta001 kavram
+? Trafik kurallarında açıkça yazmasa da karşılıklı saygı ve anlayışa dayanan davranışların bütününe ne denir?
++ Trafik adabı
+- Trafik cezası
+- Trafik tescili
+- Trafik denetimi
+! Kural uymayı zorunlu kılar, adap ise insanın iç denetimiyle doğru davranmasını sağlar.
+
+@ ta002 kavram
+? Kişinin kendisini başkasının yerine koyarak onun duygu ve düşüncelerini anlamasına ne ad verilir?
++ Empati
+- Öfke
+- Bencillik
+- İnat
+! "Ben o yaya olsaydım..." diye düşünmek trafikte empati kurmaktır.
+
+@ ta003 kavram
+? Aşağıdakilerden hangisi trafik adabına sahip bir sürücünün özelliğidir?
++ Hoşgörülü ve sabırlı olması
+- Rekabetçi olması
+- Her hatayı kornayla cezalandırması
+- Hakkını her durumda zorla alması
+! Trafik yarış değil, ortak bir yaşam alanıdır.
+
+@ ta004 kavram
+? Yakınında trafik polisi yokken de kurallara uyan sürücü hangi davranışı göstermektedir?
++ Sorumluluk bilinciyle öz denetim
+- Ceza korkusu
+- Gösteriş
+- Çekingenlik
+! Öz denetim, dış denetim olmadan da doğru olanı yapmaktır.
+
+@ ta005 kavram
+? Aşağıdakilerden hangisi trafikte "diğerkâmlık" örneğidir?
++ Arızalanan bir araca yardım etmek için güvenli biçimde durmak
+- Yayadan önce geçmek için hızlanmak
+- Başkasının park yerini kapmak
+- Sıkışık trafikte emniyet şeridini kullanmak
+! Diğerkâmlık, başkalarının yararını da kendi yararı kadar gözetmektir.
+
+@ ta006 kavram
+? "Trafik ortamında yalnız ben yokum." diyen sürücü neyi vurgulamaktadır?
++ Yolun ortak kullanım alanı olduğunu
+- Trafikten hoşlanmadığını
+- Daha hızlı gitmek istediğini
+- Kuralların gereksiz olduğunu
+! Yol; yaya, bisikletli, yolcu ve sürücülerin ortak alanıdır.
+
+@ ta007 kavram
+? Aşağıdakilerden hangisi trafikte "nezaket" örneğidir?
++ Yol veren sürücüye selamla teşekkür etmek
+- Öndeki araca selektör yapmak
+- Kırmızı ışıkta kornaya basmak
+- Geçiş hakkı isteyene bağırmak
+! Küçük bir teşekkür, trafikteki gerginliği azaltır.
+
+@ ta008 kavram
+? Trafik adabının temelinde hangisi yer alır?
++ Kendine ve başkalarına saygı
+- Araç markası
+- Sürücünün yaşı
+- Motorun gücü
+! Saygı; sabır, hoşgörü, nezaket ve sorumluluğun da kaynağıdır.
+
+@ ta009 kavram
+? Hatasını fark edip diğer sürücüden el işaretiyle özür dileyen kişinin davranışı neye katkı sağlar?
++ Trafikteki gerginliğin azalmasına
+- Trafiğin tıkanmasına
+- Kuralların bozulmasına
+- Kazaların artmasına
+! Özür dilemek zayıflık değil, sorumluluk göstergesidir.
+
+@ ta010 kavram
+? Aşağıdakilerden hangisi trafikte sorumluluk bilincine uygundur?
++ Aracının bakımını zamanında yaptırmak
+- Bakımsız araçla yola çıkmak
+- Yorgunken "bir şey olmaz" demek
+- Hız sınırını kendine göre belirlemek
+! Sürücü; kendisinden, yolculardan ve diğer yol kullanıcılarından sorumludur.
+
+@ ta011 davranis
+? Yeşil ışık yandığında öndeki araç hemen hareket etmezse sürücü ne yapmalıdır?
++ Kısa süre sabırla beklemelidir
+- Sürekli korna çalmalıdır
+- Araçtan inip bağırmalıdır
+- Emniyet şeridinden geçmelidir
+! Öndeki araç arızalanmış veya bir yayaya yol veriyor olabilir.
+
+@ ta012 davranis
+? Kendisini sıkıştıran agresif bir sürücüyle karşılaşan kişi ne yapmalıdır?
++ Karşılık vermeyip güvenli mesafeyle uzaklaşmalıdır
+- Aynı şekilde sıkıştırmalıdır
+- Önüne geçip ani fren yapmalıdır
+- Araçtan inip tartışmalıdır
+! Öfkeye öfkeyle karşılık vermek olayı büyütür. Tehlike sürerse 112 aranır.
+
+@ ta013 davranis
+? Trafikte öfkelendiğini fark eden bir sürücü için en doğru davranış hangisidir?
++ Derin nefes alıp sakinleşmeye çalışmak, gerekirse mola vermek
+- Hızını artırarak rahatlamak
+- Kornaya sürekli basmak
+- Diğer sürücüyü takip etmek
+! Öfke dikkati daraltır ve riskli karar vermeye yol açar.
+
+@ ta014 davranis
+? Karşıdan karşıya geçmekte zorlanan yaşlı bir yayayı gören sürücü nasıl davranmalıdır?
++ Durup geçişini tamamlamasını sabırla beklemelidir
+- Korna çalıp hızlanmasını istemelidir
+- Farlarını yakıp söndürmelidir
+- Önünden dolaşıp geçmelidir
+! Yaşlı, engelli ve çocuklara daha fazla anlayış gösterilmelidir.
+
+@ ta015 davranis
+? Yağmurlu havada kaldırım kenarındaki su birikintisinden geçecek sürücü ne yapmalıdır?
++ Yayaları ıslatmamak için yavaşlamalıdır
+- Aynı hızla geçmelidir
+- Hızını artırmalıdır
+- Kornayla yayaları uyarıp geçmelidir
+! Bu davranış hem kural hem de saygı gereğidir.
+
+@ ta016 davranis
+? Aşağıdakilerden hangisi trafik adabına aykırıdır?
++ Engelli park yerine "iki dakika" diye park etmek
+- Fermuar yöntemiyle sırayla yol vermek
+- Dönüşünü sinyalle bildirmek
+- Okul önünde yavaşlamak
+! Engelli park yerleri, yalnızca hak sahibi kişilerin kullanımına ayrılmıştır.
+
+@ ta017 davranis
+? Şerit sayısının azaldığı sıkışık trafikte en uygun davranış hangisidir?
++ Fermuar yöntemiyle birer birer geçmek
+- Kimseye yol vermemek
+- Banketten ilerlemek
+- Öndeki aracın dibine girmek
+! Sırayla geçmek trafiğin akışını hızlandırır ve gerginliği önler.
+
+@ ta018 davranis
+? Gece bir yerleşim yerinden geçen sürücünün hangisi doğru bir davranışıdır?
++ Gereksiz gürültüden kaçınmak
+- Müziği yüksek sesle açmak
+- Kornayla selam vermek
+- Motoru bağırtmak
+! Çevrede hasta, bebek ve uyuyan insanlar olabilir.
+
+@ ta019 davranis
+? Düğün konvoyunda yolu kapatmak ve kornaya basmak nasıl değerlendirilir?
++ Başkalarının hakkını ihlal eden yanlış bir davranıştır
+- Geleneğe uygun olduğu için serbesttir
+- Trafiği rahatlatır
+- Yalnızca akşamları doğrudur
+! Kapatılan yolda bir ambulans bekliyor olabilir.
+
+@ ta020 davranis
+? Kaza yerinden geçen bir sürücünün hangi davranışı doğrudur?
++ Yardım gerekmiyorsa durmadan, dikkatle ve trafiği aksatmadan geçmesi
+- Yavaşlayıp video çekmesi
+- Yolun ortasında durup izlemesi
+- Yaralıların fotoğrafını paylaşması
+! Merak için yavaşlamak yeni kazalara ve ekiplerin gecikmesine yol açar.
+
+@ ta021 davranis
+? Trafikte "ben" merkezli davranış neye yol açar?
++ Çatışma ve kazaların artmasına
+- Trafiğin akıcı olmasına
+- Hoşgörünün gelişmesine
+- Güvenin artmasına
+! Bencil davranış; hak ihlali, stres ve kaza riskini artırır.
+
+@ ta022 davranis
+? Aracını park ederken aşağıdakilerden hangisini yapan sürücü başkalarına saygılıdır?
++ Tek park alanına, çizgilerin arasına park eden
+- İki araçlık yere tek araçla park eden
+- Garaj çıkışını kapatan
+- Yaya yolunu tamamen işgal eden
+! Yaya yolundaki araç; tekerlekli sandalye ve bebek arabası kullananları yola inmeye zorlar.
+
+@ ta023 davranis
+? Yolcunun sürücüye karşı doğru davranışı hangisidir?
++ Dikkatini dağıtacak davranışlardan kaçınmak
+- Hızlı gitmesi için ısrar etmek
+- Sürekli video izletmek
+- Kemerini çözüp ayağa kalkmak
+! Yolcular da güvenli sürüşten sorumludur ve kemer takmalıdır.
+
+@ ta024 davranis
+? Aşağıdakilerden hangisi güvenli ve saygılı korna kullanımıdır?
++ Bir tehlikeyi önlemek için kısa süreli çalmak
+- Arkadaşını selamlamak için çalmak
+- Kırmızı ışıkta çalmak
+- Birini evden çağırmak için çalmak
+! Korna uyarı aracıdır; öfke ve selam aracı değildir.
+
+@ ta025 davranis
+? Acemi (yeni) bir sürücünün aracının durması üzerine arkadaki sürücü ne yapmalıdır?
++ Mesafesini koruyup sabırla beklemelidir
+- Kornaya basarak acele ettirmelidir
+- Yanına gidip azarlamalıdır
+- Tamponuna yaklaşmalıdır
+! Baskı, acemi sürücünün daha çok hata yapmasına neden olur.
+
+@ ta026 iletisim
+? Sürücülerin trafikte birbirleriyle doğru iletişim kurma yollarından biri hangisidir?
++ Niyetini sinyalle önceden bildirmek
+- Selektörle tehdit etmek
+- El kol hareketiyle hakaret etmek
+- Uzun süre korna çalmak
+! Sinyal, fren lambası ve göz teması güvenli iletişim araçlarıdır.
+
+@ ta027 iletisim
+? Aşağıdaki sözlerden hangisi trafikte yapıcı iletişime örnektir?
++ "Kusura bakmayın, sizi fark edemedim."
+- "Sana mı soracağım?"
+- "Ehliyeti nereden aldın?"
+- "Yol benim, ben geçerim."
+! Yapıcı dil, sorunun büyümesini önler.
+
+@ ta028 iletisim
+? Küçük bir kaza sonrası tarafların nasıl davranması uygundur?
++ Sakin kalıp önce yaralı olup olmadığını sormaları
+- Bağırarak suçlu aramaları
+- Birbirlerini tehdit etmeleri
+- Hemen olay yerinden kaçmaları
+! Önce insan, sonra araç düşünülür.
+
+@ ta029 iletisim
+? Beden dilinin trafikteki etkisiyle ilgili hangisi doğrudur?
++ Gülümsemek ve başla selam vermek gerginliği azaltır
+- Trafikte beden dilinin hiçbir etkisi yoktur
+- Sert bakış trafiği hızlandırır
+- El hareketleri her zaman yanlıştır
+! Sözsüz iletişim, araçlar arasındaki en hızlı iletişim yoludur.
+
+@ ta030 psikoloji
+? Hangi duygu durumundaki kişinin araç kullanmaması daha uygundur?
++ Aşırı üzgün veya öfkeli
+- Sakin
+- Dinlenmiş
+- Dikkatli
+! Yoğun duygular dikkati yoldan uzaklaştırır.
+
+@ ta031 psikoloji
+? "Bana bir şey olmaz." düşüncesi aşağıdakilerden hangisine örnektir?
++ Aşırı güven ve riski küçümseme
+- Öz denetim
+- Empati
+- Sorumluluk bilinci
+! Kaza yapanların çoğu kaza yapmayı beklemiyordur.
+
+@ ta032 psikoloji
+? Zaman baskısı altındaki sürücüler için en iyi önlem hangisidir?
++ Yola daha erken çıkmak
+- Hız sınırını aşmak
+- Kırmızı ışıkta geçmek
+- Emniyet şeridini kullanmak
+! Birkaç dakika kazanmak için alınan risk, bir hayata mal olabilir.
+
+@ ta033 psikoloji
+? Sosyal medyada paylaşmak için tehlikeli sürüş yapan kişi hakkında hangisi söylenebilir?
++ Kendisinin ve başkalarının hayatını tehlikeye atmaktadır
+- Trafik kültürünü geliştirmektedir
+- Sürüş becerisini doğru göstermektedir
+- Sorumluluk bilincine sahiptir
+! Tehlikeli sürüşü özendirmek de yanlış ve yaptırıma tabi bir davranıştır.
+
+@ ta034 psikoloji
+? Arkadaşlarının "daha hızlı sür" baskısına karşı sürücü ne yapmalıdır?
++ Baskıya uymayıp kurallara uygun sürmelidir
+- Onları mutlu etmek için hızlanmalıdır
+- Yarış yapmalıdır
+- Gözünü yoldan ayırıp tartışmalıdır
+! Araçtaki herkesin güvenliğinden sürücü sorumludur.
+
+@ ta035 deger
+? Alkol almış arkadaşının araç kullanmasını engelleyen kişi hangi değeri göstermiştir?
++ Sorumluluk
+- Bencillik
+- Kayıtsızlık
+- Kabalık
+! Gerçek dostluk, anahtarı alıp taksi çağırabilmektir.
+
+@ ta036 deger
+? Ambulansa yol açmak için şeritlerin arasını boşaltan sürücüler hangi değeri sergiler?
++ Yardımlaşma ve duyarlılık
+- Rekabet
+- Acelecilik
+- İlgisizlik
+! Yaşam koridoru, ambulansın dakikalar kazanmasını sağlar.
+
+@ ta037 deger
+? Aşağıdakilerden hangisi kul hakkı ve toplum hakkı bilinciyle bağdaşmaz?
++ Sıradaki araçları emniyet şeridinden geçip öne kaynamak
+- Sırasını beklemek
+- Yayaya yol vermek
+- Hasar verdiği aracın sahibine not bırakmak
+! Bekleyen herkesin hakkı ihlal edilir.
+
+@ ta038 deger
+? Çocukların trafik kültürü kazanmasında en etkili yöntem hangisidir?
++ Yetişkinlerin doğru davranışlarıyla örnek olması
+- Yalnızca ceza verilmesi
+- Kuralların anlatılmaması
+- Çocukların tek başına bırakılması
+! Çocuklar duyduklarından çok gördüklerini taklit eder.
+
+@ ta039 deger
+? Yola çıkan bir hayvanı gören sürücünün doğru davranışı hangisidir?
++ Güvenli şekilde yavaşlayıp geçmesini beklemek
+- Hızlanarak korkutmak
+- Kornayla üzerine sürmek
+- Farlarını kapatmak
+! Hayvanların yaşam hakkına saygı gösterilir; ani manevradan da kaçınılır.
+
+@ ta040 deger
+? Aşağıdakilerden hangisi toplumun trafik güvenliğine katkısını artırır?
++ Kurallara uymanın ortak değer olarak benimsenmesi
+- Kural ihlallerinin hoş görülmesi
+- Hız yapanların övülmesi
+- Denetimlerin gereksiz görülmesi
+! Trafik kültürü, bireylerin tutumlarıyla oluşur.
+
+@ ta041 davranis
+? Dar bir sokakta karşılaşan iki sürücüden biri uygun yere çekilip diğerine yol veriyor. Bu davranış neyi gösterir?
++ Nezaket ve iş birliğini
+- Korkaklığı
+- Kural bilmediğini
+- Dikkatsizliği
+! İş birliği iki sürücünün de daha kısa sürede ilerlemesini sağlar.
+
+@ ta042 davranis
+? Yaya geçidinde durup yayaya yol veren sürücünün arkasındaki araç korna çalıyorsa, öndeki sürücü ne yapmalıdır?
++ Yayanın geçişi tamamlanana kadar beklemelidir
+- Hemen hareket etmelidir
+- Yayaya acele et demelidir
+- Araçtan inip kavga etmelidir
+! Başkasının baskısı yanlış davranmanın gerekçesi olamaz.
+
+@ ta043 davranis
+? Toplu taşıma aracında trafik adabına uygun davranış hangisidir?
++ İnenlere öncelik vermek
+- Kapı önünde durup geçişi engellemek
+- Sürücüyle seyir hâlinde uzun sohbet etmek
+- Yüksek sesle telefonda konuşmak
+! Bu davranış hem güvenliği hem düzeni sağlar.
+
+@ ta044 davranis
+? Yaya olarak trafik adabına uygun davranış hangisidir?
++ Yaya geçidini kullanıp yol veren sürücüye teşekkür etmek
+- Telefona bakarak yola inmek
+- Araçların arasından koşarak geçmek
+- Kırmızı ışıkta geçmek
+! Trafik adabı yalnızca sürücülerin değil, tüm yol kullanıcılarının sorumluluğudur.
+
+@ ta045 kavram
+? Trafik kuralı ile trafik adabı arasındaki fark hangisidir?
++ Kural yaptırıma bağlıdır, adap gönüllü ve ahlaki bir tutumdur
+- Adap yalnızca yayalar içindir
+- Kural yalnızca geceleri geçerlidir
+- Aralarında hiçbir ilişki yoktur
+! İkisi birbirini tamamlar: Adap, kuralın içten benimsenmesini sağlar.
+
+@ ta046 davranis
+? Arkasındaki aracın kendisini geçmek istediğini gören sürücünün saygılı davranışı hangisidir?
++ Uygun olduğunda sağa geçip geçişi kolaylaştırmak
+- Hızını artırıp engellemek
+- Sol şeritte kalıp yavaşlamak
+- Ani fren yapmak
+! Sol şeridi gereksiz işgal etmek hem kural ihlali hem saygısızlıktır.
+
+@ ta047 davranis
+? Benzin istasyonunda yakıtını alan sürücü, sırada bekleyenler varken ne yapmalıdır?
++ Aracını pompanın önünden çekip diğer işlerini sonra yapmalıdır
+- Aracını bırakıp uzun süre alışveriş yapmalıdır
+- Aracını pompada yıkamalıdır
+- Pompanın önünde dinlenmelidir
+! Başkalarının zamanına saygı da trafik adabının parçasıdır.
+
+@ ta048 davranis
+? Bir sürücünün yanlışlıkla önünüze geçmesi karşısında en olumlu düşünce hangisidir?
++ "Beni fark etmemiş olabilir."
+- "Bunu bilerek yaptı, karşılığını vermeliyim."
+- "Ona dersini vermeliyim."
+- "Yolda herkes düşmanım."
+! Olumlu yorumlamak öfkeyi azaltır ve güvenli kalmayı sağlar.
+
+@ ta049 deger
+? Kaza yapan birinin yardımına koşan fakat ilk yardım bilmeyen kişi için en doğru davranış hangisidir?
++ Güvenliği sağlayıp 112'yi aramak
+- Yaralıyı hemen kucaklayıp taşımak
+- Yaralıya su içirmek
+- Hiçbir şey yapmadan ayrılmak
+! Doğru haber vermek de hayat kurtaran bir yardımdır.
+
+@ ta050 kavram
+? Trafikte hakkı olduğu hâlde, kazayı önlemek için bu hakkından vazgeçen sürücü hangisine sahiptir?
++ Hoşgörü ve sağduyuya
+- Bilgisizliğe
+- Kararsızlığa
+- Dikkatsizliğe
+! Haklı olmak, güvende olmaktan daha önemli değildir.

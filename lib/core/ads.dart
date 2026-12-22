@@ -1,0 +1,58 @@
+import 'package:material_ui/material_ui.dart';
+
+import 'ad_policy.dart';
+import 'ads_stub.dart' if (dart.library.io) 'ads_mobile.dart' as impl;
+import 'store.dart';
+
+/// Reklam katmanının dışa açık yüzü. Web'de ve reklamsız haktayken sessizce devre dışıdır.
+abstract class Ads {
+  static bool get supported => impl.supported;
+
+  static Future<void> init() async {
+    if (supported) await impl.init();
+  }
+
+  /// Sonuç ekranından çıkarken çağrılır; kurallar uygunsa geçiş reklamı gösterir.
+  static Future<void> afterSession(int questionCount) async {
+    final s = AppStore.I;
+    if (!supported) return;
+    final ok = AdPolicy.canShowInterstitial(
+      now: s.now(),
+      finishedSessions: s.finishedSessions,
+      lastSessionQuestions: questionCount,
+      shownToday: s.interstitialsToday,
+      lastShown: s.lastInterstitial,
+      adFreeUntil: s.adFreeUntil,
+    );
+    if (ok && await impl.showInterstitial()) s.interstitialShown();
+  }
+
+  /// Ödüllü reklam; sonuna kadar izlenirse 24 saat reklamsız kullanım verir.
+  static Future<bool> watchForAdFree() async {
+    if (!supported) return false;
+    final ok = await impl.showRewarded();
+    if (ok) AppStore.I.grantAdFree(AdPolicy.rewardAdFree);
+    return ok;
+  }
+
+  static Future<bool> privacyOptionsRequired() async =>
+      supported && await impl.privacyOptionsRequired();
+
+  static Future<void> showPrivacyOptions() => impl.showPrivacyOptions();
+}
+
+/// Liste ekranlarının altındaki küçük banner. Yüklenmezse hiç yer kaplamaz.
+class BannerSlot extends StatelessWidget {
+  const BannerSlot({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    if (!Ads.supported) return const SizedBox.shrink();
+    return ListenableBuilder(
+      listenable: AppStore.I,
+      builder: (_, _) => AppStore.I.adFree || AppStore.I.finishedSessions == 0
+          ? const SizedBox.shrink()
+          : impl.banner(),
+    );
+  }
+}

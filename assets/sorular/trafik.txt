@@ -1,0 +1,1088 @@
+# TRAFİK VE ÇEVRE BİLGİSİ
+# Ceza tutarları her yıl değiştiği için bilerek soru yapılmamıştır.
+
+@ tr001 tanim
+? Yayaların, hayvanların ve araçların kara yolları üzerindeki hâl ve hareketlerine ne ad verilir?
++ Trafik
+- Ulaşım ağı
+- Kara yolu
+- Seyrüsefer
+! Bu tanım 2918 sayılı Karayolları Trafik Kanunu'nda yer alır.
+
+@ tr002 tanim
+? Taşıt yolunun, taşıtların bir dizi hâlinde güvenle seyredebilmesi için ayrılmış bölümüne ne denir?
++ Şerit
+- Banket
+- Refüj
+- Platform
+! Şeritler yol çizgileriyle ayrılır. Banket ise taşıt yolunun kenarında, normalde araçların kullanmadığı bölümdür.
+
+@ tr003 tanim
+? Yerleşim yeri dışındaki kara yolunda, taşıt yolu kenarı ile şev başı arasında kalan bölüm hangisidir?
++ Banket
+- Şerit
+- Kavşak
+- Ada
+! Banket; yayaların yürümesi ve zorunlu hâllerde araçların durması için kullanılır.
+
+@ tr004 tanim
+? Taşıt yollarını veya yol bölümlerini birbirinden ayıran, taşıtların geçmesine izin verilmeyen yapıya ne denir?
++ Ayırıcı (refüj)
+- Banket
+- Yaya yolu
+- Bağlantı yolu
+! Ayırıcı ile iki yönü birbirinden ayrılmış yola bölünmüş kara yolu denir.
+
+@ tr005 tanim
+? Trafik yoğunluğu bakımından diğerlerinden daha az öneme sahip olan ve ana yola bağlanan yola ne ad verilir?
++ Tali yol
+- Otoyol
+- Bölünmüş yol
+- Ekspres yol
+! Tali yoldan gelen sürücü, ana yoldaki araçlara geçiş hakkını verir.
+
+@ tr006 tanim
+? İki veya daha fazla kara yolunun kesişmesi ya da birleşmesiyle oluşan ortak alana ne denir?
++ Kavşak
+- Geçit
+- Refüj
+- Banket
+! Kavşaklara yaklaşırken hız azaltılmalı ve geçiş hakkı kurallarına uyulmalıdır.
+
+@ tr007 tanim
+? Sürücülerin trafik zorunlulukları (kırmızı ışık, görevli uyarısı gibi) nedeniyle araçlarını geçici olarak bekletmesine ne denir?
++ Durma
+- Duraklama
+- Park etme
+- Terk etme
+! Durma trafik zorunluluğundan doğar. Duraklama ise yolcu indirip bindirme, yükleme gibi nedenlerle kısa süreli bekletmedir.
+
+@ tr008 tanim
+? Yolcu indirip bindirmek, eşya yüklemek ya da beklemek amacıyla aracın en fazla kaç dakika bekletilmesi duraklama sayılır?
++ 5
+- 15
+- 20
+- 30
+! Durma ve duraklama dışında aracın bırakılması ya da 5 dakikadan uzun bekletilmesi park etmedir.
+
+@ tr009 tanim
+? "Geçiş üstünlüğü" ne demektir?
++ Görev hâlindeki bazı araçların, can ve mal güvenliğini tehlikeye atmamak şartıyla trafik kısıtlamalarına bağlı olmaması
+- Hızlı giden aracın her zaman önce geçmesi
+- Büyük araçların küçük araçlardan önce geçmesi
+- Ana yoldaki aracın önce geçmesi
+! Ambulans, itfaiye, polis gibi araçlar görev hâlinde, sesli ve ışıklı uyarı kullanarak bu haktan yararlanır.
+
+@ tr010 tanim
+? "Geçiş hakkı" ne demektir?
++ Yayaların ve araç kullananların, diğerlerine göre yolu kullanmadaki öncelik hakkı
+- Yalnızca ambulansların sahip olduğu hak
+- Yolun sol şeridini kullanma izni
+- Hız sınırını aşma izni
+! Geçiş hakkı her yol kullanıcısı için kurallarla belirlenir; geçiş üstünlüğü ise yalnızca belirli araçlara tanınır.
+
+@ tr011 isaret
+? Bir kavşakta trafik polisi, ışıklı işaret cihazı ve levha birlikte bulunuyorsa öncelikle hangisine uyulur?
++ Trafik polisine
+- Işıklı işaret cihazına
+- Trafik levhasına
+- Yer işaretlemelerine
+! Uyma sırası: trafik görevlisi, ışıklı işaretler, levhalar, yer işaretlemeleri.
+
+@ tr012 isaret
+? Işıklı trafik işaret cihazında kırmızı ışıkla birlikte sarı ışık yandığında sürücü ne yapmalıdır?
++ Harekete hazırlanmalı, yeşil yanmadan geçmemelidir
+- Hemen geçmelidir
+- Aracı stop etmelidir
+- Geri gitmelidir
+! Kırmızı-sarı, yolun açılmak üzere olduğunu bildirir; henüz geçiş izni yoktur.
+
+@ tr013 isaret
+? Yeşil ışıktan sonra yanan sarı ışık ne anlama gelir?
++ Yol kapanmak üzeredir; güvenle durulabiliyorsa durulmalıdır
+- Hızlanıp geçilmelidir
+- Yol açılmak üzeredir
+- Yalnızca sağa dönülebilir
+! Kavşağa çok yaklaşmış ve güvenle duramayacak sürücü geçişini tamamlar; diğerleri durur.
+
+@ tr014 isaret
+? Aralıklı yanıp sönen kırmızı ışık hangi levhanın anlamını taşır?
++ Dur
+- Yol ver
+- Girişi olmayan yol
+- Ana yol
+! Sürücü durmalı, yolu kontrol etmeli ve geçiş uygunsa hareket etmelidir.
+
+@ tr015 isaret
+? Aralıklı yanıp sönen sarı ışıkta sürücü nasıl davranmalıdır?
++ Yavaşlamalı, yolu kontrol ederek dikkatli geçmelidir
+- Mutlaka durup yeşili beklemelidir
+- Hızını artırmalıdır
+- Geri dönmelidir
+! Yanıp sönen sarı ışık "yol ver" anlamındadır; dikkatli geçilir.
+
+@ tr016 isaret
+? Trafik polisinin kollarını iki yana açması durumunda hangi yönün trafiği kapalıdır?
++ Ön ve arka cephesindeki trafik
+- Yalnızca sol tarafındaki trafik
+- Yalnızca sağ tarafındaki trafik
+- Tüm yönler açıktır
+! Kollar yana açıkken polisin önü ve arkası kapalı, sağı ve solu (kolları doğrultusu) açıktır.
+
+@ tr017 isaret
+? Trafik polisinin bir kolunu dik olarak yukarı kaldırması ne anlama gelir?
++ Bütün yönlere trafik kapalıdır
+- Bütün yönlere trafik açıktır
+- Yalnızca sağa dönüş serbesttir
+- Trafik hızlandırılmalıdır
+! Bu işaret sarı ışık gibidir; kavşak içindekiler geçişini tamamlar, yeni araç girmez.
+
+@ tr018 isaret
+? Yol ortasındaki kesintisiz (devamlı) çizgi ne anlama gelir?
++ Çizgiyi geçmek ve şerit değiştirmek yasaktır
+- Öndeki araç geçilebilir
+- Yalnızca geceleri geçilebilir
+- Park edilebilir
+! Devamlı çizgi, görüşün ya da yol durumunun sollama için uygun olmadığını gösterir.
+
+@ tr019 isaret
+? Yan yana biri kesik, biri devamlı iki çizgi varsa sürücü neye göre davranır?
++ Kendi tarafındaki çizgiye göre
+- Her zaman devamlı çizgiye göre
+- Her zaman kesik çizgiye göre
+- Karşı taraftaki çizgiye göre
+! Kendi tarafında kesik çizgi olan sürücü, yol uygunsa sollama yapabilir.
+
+@ tr020 isaret
+? Yan yana iki devamlı yol çizgisi ne anlama gelir?
++ İki yönden de karşı şeride geçmek yasaktır
+- İki yönde de sollama serbesttir
+- Yol tek yönlüdür
+- Yol yayalara ayrılmıştır
+! Çift devamlı çizgi bölünmüş yoldaki ayırıcı gibi değerlendirilir.
+
+@ tr021 isaret
+? Kırmızı kenarlı, üçgen şeklindeki trafik levhaları hangi gruptandır?
++ Tehlike uyarı işaretleri
+- Trafik tanzim işaretleri
+- Bilgi işaretleri
+- Park işaretleri
+! Üçgen levhalar ileride tehlike olduğunu bildirir. "Yol ver" levhası ise ters üçgendir ve tanzim işaretidir.
+
+@ tr022 isaret
+? Mavi zeminli, yuvarlak trafik levhaları genel olarak neyi bildirir?
++ Zorunluluğu (mecburiyeti)
+- Yasağı
+- Tehlikeyi
+- Şehir adını
+! Yuvarlak kırmızı kenarlı levhalar yasaklama, yuvarlak mavi levhalar mecburiyet bildirir.
+
+@ tr023 isaret
+? Aşağıdaki levhalardan hangisi, arkadan bakıldığında bile tanınabilmesi için sekizgen yapılmıştır?
++ Dur
+- Yol ver
+- Park yeri
+- Azami hız sınırlaması
+! Sekizgen biçim yalnızca "Dur" levhasında kullanılır; kar kaplasa bile tanınır.
+
+@ tr024 hiz
+? Aksine bir işaret yoksa otomobiller için yerleşim yeri içindeki azami hız saatte kaç km'dir?
++ 50
+- 30
+- 70
+- 90
+! Levha ile farklı bir sınır belirtilmişse o sınıra uyulur.
+
+@ tr025 hiz
+? Aksine bir işaret yoksa otomobillerin yerleşim yeri dışındaki iki yönlü kara yolunda azami hızı kaç km/saattir?
++ 90
+- 50
+- 110
+- 130
+! Otomobil için: yerleşim içi 50, iki yönlü yol 90, bölünmüş yol 110 km/saattir.
+
+@ tr026 hiz
+? Aksine bir işaret yoksa otomobillerin yerleşim yeri dışındaki bölünmüş yolda azami hızı kaç km/saattir?
++ 110
+- 80
+- 90
+- 140
+! Bölünmüş yolda iki yön ayırıcıyla ayrıldığından sınır, iki yönlü yoldan yüksektir.
+
+@ tr027 hiz
+? Hız, aşağıdakilerden hangisine göre ayarlanmalıdır?
++ Hız sınırını aşmadan yol, hava, görüş ve trafik durumuna göre
+- Yalnızca sürücünün isteğine göre
+- Yalnızca aracın gücüne göre
+- Arkadaki aracın hızına göre
+! Azami hız, her koşulda ulaşılması gereken hız değildir. Şartlar kötüyse daha düşük hızla gidilir.
+
+@ tr028 hiz
+? Saatte 90 km hızla giden bir araç, öndeki aracı en az kaç metreden takip etmelidir?
++ 45
+- 15
+- 20
+- 30
+! Takip mesafesi, kilometre cinsinden hızın en az yarısı kadar metredir: 90 / 2 = 45 m.
+
+@ tr029 hiz
+? Takip mesafesi, uygun koşullarda aracın kaç saniyede alacağı yol uzunluğudur?
++ 2
+- 5
+- 10
+- 15
+! "Seksen sekiz, seksen dokuz" diye sayılarak kontrol edilebilir. Kötü havada süre artırılmalıdır.
+
+@ tr030 hiz
+? Aşağıdakilerden hangisi durma mesafesini uzatır?
++ Yolun ıslak olması
+- Hızın düşük olması
+- Lastiklerin yeni olması
+- Yolun kuru olması
+! Islak, karlı ve buzlu zeminde sürtünme azalır; hız düşürülüp takip mesafesi artırılmalıdır.
+
+@ tr031 hiz
+? Aracın hızı iki katına çıktığında fren mesafesi yaklaşık nasıl değişir?
++ Dört katına çıkar
+- Değişmez
+- Yarıya iner
+- Bir buçuk katına çıkar
+! Fren mesafesi hızın karesiyle artar. Bu nedenle küçük hız artışları bile tehlikelidir.
+
+@ tr032 hiz
+? Tehlikeyi görme ile frene basma arasında geçen sürede alınan yola ne ad verilir?
++ İntikal (reaksiyon) mesafesi
+- Fren mesafesi
+- Takip mesafesi
+- Görüş mesafesi
+! Durma mesafesi = intikal mesafesi + fren mesafesidir. Yorgunluk, alkol ve telefon intikal süresini uzatır.
+
+@ tr033 hiz
+? Aşağıdaki durumların hangisinde hız azaltılmalıdır?
++ Yaya ve okul geçitlerine yaklaşırken
+- Yol boş, düz ve kuruyken
+- Otoyolun hızlanma şeridinde
+- Sollama yapılırken karşıdan araç gelmiyorken
+! Kavşak, dönemeç, tepe üstü, dar yol, köprü ve geçitlere yaklaşırken de hız azaltılır.
+
+@ tr034 hiz
+? Otoyolda, zorunlu bir neden yokken trafiği engelleyecek kadar yavaş gitmek hakkında hangisi doğrudur?
++ Yasaktır, asgari hız kuralına uyulmalıdır
+- Her zaman serbesttir
+- Sol şeritte serbesttir
+- Yalnızca geceleri yasaktır
+! Otoyollarda asgari hız 40 km/saattir. Çok yavaş araçlar da kaza riski oluşturur.
+
+@ tr035 gecis
+? Işıklı cihazı ve levhası bulunmayan bir kavşakta, eşit yollardan gelen iki motorlu araçtan hangisi önce geçer?
++ Sağdan gelen
+- Soldan gelen
+- Hızlı olan
+- Büyük olan
+! Motorlu araçlardan soldaki, sağdan gelen araca geçiş hakkını vermek zorundadır.
+
+@ tr036 gecis
+? Dönel kavşağa giren sürücü geçiş hakkını kime vermelidir?
++ Dönel kavşak içindeki araçlara
+- Arkasından gelen araçlara
+- Kavşaktan çıkmış araçlara
+- Hiç kimseye
+! Aksine işaret yoksa, dönel kavşağa gelenler kavşak içindekilere yol verir.
+
+@ tr037 gecis
+? Kontrolsüz kavşakta dönüş yapan sürücü ile doğru giden sürücü karşılaşırsa hangisi önce geçer?
++ Doğru giden sürücü
+- Dönüş yapan sürücü
+- Korna çalan sürücü
+- Aracı yeni olan sürücü
+! Dönüş yapan sürücüler doğru geçmekte olan araçlara yol verir.
+
+@ tr038 gecis
+? Eğimli ve dar bir yolda karşılaşan iki araçtan hangisi yol vermelidir?
++ İnen araç, çıkan araca
+- Çıkan araç, inen araca
+- Yüklü olan, boş olana
+- Yaşlı sürücü, genç sürücüye
+! Çıkan aracın tekrar hareket etmesi daha zordur. İnen araç uygun yerde bekler.
+
+@ tr039 gecis
+? Tramvay hattı bulunan kontrolsüz bir kavşakta, doğru geçmekte olan tramvay ile otomobil karşılaşırsa ne yapılmalıdır?
++ Otomobil tramvaya yol vermelidir
+- Tramvay otomobile yol vermelidir
+- Önce hızlı olan geçmelidir
+- İkisi aynı anda geçmelidir
+! Geçiş üstünlüğü olan araçlar dışında tüm sürücüler, doğru geçen tramvaya geçiş hakkı verir.
+
+@ tr040 gecis
+? Aşağıdaki geçiş üstünlüğüne sahip araçlardan hangisi önce geçer?
++ Hasta taşıyan ambulans
+- Göreve giden itfaiye aracı
+- Göreve giden polis aracı
+- Sivil savunma aracı
+! Karşılaşma sırası: ambulans ve organ nakil aracı, itfaiye, güvenlik araçları, sivil savunma araçları.
+
+@ tr041 gecis
+? Arkasından sesli ve ışıklı uyarı vererek gelen bir ambulansı fark eden sürücü ne yapmalıdır?
++ Güvenli şekilde yer açmalı, gerekirse durmalıdır
+- Ambulansın önünde hızlanmalıdır
+- Ambulansın hemen arkasına takılmalıdır
+- Şeridini koruyup yavaşlamalıdır
+! Kavşakta ise kavşağı boşaltır. Sıkışık trafikte iki şeridin arası açılarak "yaşam koridoru" oluşturulur.
+
+@ tr042 gecis
+? Işıkla kontrol edilmeyen bir yaya geçidine yaklaşan sürücü, geçitte yaya varsa ne yapmalıdır?
++ Durup yayanın geçmesini beklemelidir
+- Korna çalarak geçmelidir
+- Hızlanıp yayadan önce geçmelidir
+- Farlarını yakıp geçmelidir
+! Yaya geçitlerinde ilk geçiş hakkı yayanındır. Yaya geçmek üzereyken de yavaşlanıp durulur.
+
+@ tr043 gecis
+? Okul geçidinde görevli "DUR" işareti gösteriyorsa sürücü ne yapmalıdır?
++ Mutlaka durmalı, çocukların geçmesini beklemelidir
+- Yavaşça aralarından geçmelidir
+- Korna ile uyarıp geçmelidir
+- Diğer şeritten geçmelidir
+! Okul geçidi görevlisinin işareti sürücüler için bağlayıcıdır.
+
+@ tr044 gecis
+? "DUR" ışıklı işareti yanan okul taşıtının arkasındaki sürücü ne yapmalıdır?
++ Durmalı ve ışık sönünceye kadar beklemelidir
+- Soldan hızlıca geçmelidir
+- Sağdan geçmelidir
+- Korna çalıp geçmelidir
+! Bu ışık öğrencilerin inip bindiğini gösterir.
+
+@ tr045 gecis
+? Kontrolsüz demir yolu geçidine yaklaşan sürücü ne yapmalıdır?
++ Durup iki yönü kontrol etmeli, tren gelmiyorsa geçmelidir
+- Durmadan hızla geçmelidir
+- Korna çalıp geçmelidir
+- Ray üzerinde durup bakmalıdır
+! Raylı araçların durma mesafesi çok uzundur ve her zaman ilk geçiş hakkına sahiptirler.
+
+@ tr046 gecis
+? Demir yolu geçidinde bariyer kapanmaya başlamışsa sürücü ne yapmalıdır?
++ Bariyerin önünde durmalıdır
+- Bariyerin altından geçmelidir
+- Bariyerin yanından dolaşmalıdır
+- Hızlanarak geçmelidir
+! Işıklı ve sesli uyarı verirken veya bariyer inerken geçmek yasaktır.
+
+@ tr047 gecis
+? Mülkünden çıkıp kara yoluna katılan sürücü geçiş hakkını kime vermelidir?
++ Kara yolundan geçmekte olanlara
+- Hiç kimseye
+- Yalnızca kamyonlara
+- Yalnızca bisikletlilere
+! Bir iz veya mülkten çıkan sürücü, yoldan gelen araçlara ve yaya yolundaki yayalara yol verir.
+
+@ tr048 sollama
+? Kural olarak öndeki araç hangi taraftan geçilir?
++ Solundan
+- Sağından
+- Banketten
+- Boş olan taraftan
+! Sola dönmek için şerit ayırmış ve sinyal veren araç sağından geçilebilir.
+
+@ tr049 sollama
+? Öndeki aracı geçmeden önce ilk olarak ne yapılmalıdır?
++ Arkadan ve karşıdan gelen trafik kontrol edilmelidir
+- Hemen sol şeride geçilmelidir
+- Uzun farlar sürekli yakılmalıdır
+- Öndeki araca iyice yaklaşılmalıdır
+! Kontrol, sinyal, şerit değiştirme, geçme, geçilen aracı aynada görüp sağa dönme sırası izlenir.
+
+@ tr050 sollama
+? Geçiş yapan sürücü tekrar sağ şeride ne zaman dönmelidir?
++ Geçtiği aracı iç dikiz aynasında gördüğünde
+- Geçtiği araçla yan yana geldiğinde
+- Karşıdan araç gelene kadar beklediğinde
+- Geçtiği araç korna çaldığında
+! Aynada görülmesi yeterli mesafe olduğunu gösterir. Dönüş de sinyalle bildirilir.
+
+@ tr051 sollama
+? Aşağıdaki yerlerden hangisinde öndeki aracı geçmek yasaktır?
++ Yaya ve okul geçitlerinde
+- Görüşü açık, düz yolda
+- Kesik çizgili boş yolda
+- Bölünmüş yolun sol şeridinde
+! Tepe üstü, dönemeç, kavşak, demir yolu geçidi, iki yönlü köprü ve tünellerde de geçmek yasaktır.
+
+@ tr052 sollama
+? Geçilmekte olan aracın sürücüsü ne yapmalıdır?
++ Hızını artırmamalı, sağa yakın seyretmelidir
+- Hızını artırmalıdır
+- Sola yaklaşmalıdır
+- Fren yapıp durmalıdır
+! Geçilen sürücü geçişi zorlaştıracak davranışlardan kaçınmalıdır.
+
+@ tr053 sollama
+? Öndeki araç başka bir aracı geçiyorsa ne yapılmalıdır?
++ Geçişini tamamlaması beklenmelidir
+- Aynı anda üçüncü sıradan geçilmelidir
+- Sağdan geçilmelidir
+- Banketten geçilmelidir
+! Geçiş yapan aracı aynı anda geçmeye çalışmak yasak ve çok tehlikelidir.
+
+@ tr054 serit
+? Yolda trafik yokken araçlar hangi şeritten sürülmelidir?
++ En sağ şeritten
+- En sol şeritten
+- Orta çizginin üzerinden
+- Banketten
+! Sol şerit geçiş içindir. Sürekli işgal etmek yasaktır.
+
+@ tr055 serit
+? Şerit değiştirecek sürücü aşağıdakilerden hangisini yapmalıdır?
++ Sinyal verip gireceği şeritteki araçların geçmesini beklemelidir
+- Sinyal vermeden ani geçmelidir
+- Korna çalarak yol istemelidir
+- Aynalara bakmadan direksiyonu çevirmelidir
+! Girilecek şeritteki araçların geçişi engellenmemeli, kör nokta omuz üstünden kontrol edilmelidir.
+
+@ tr056 serit
+? Aynalarda görünmeyen, sürücünün başını çevirerek kontrol etmesi gereken alana ne ad verilir?
++ Kör nokta
+- Takip alanı
+- Fren alanı
+- Emniyet şeridi
+! Özellikle motosikletliler kör noktada kalabilir.
+
+@ tr057 donus
+? Sağa dönüş yapacak sürücü nasıl dönmelidir?
++ Sağ şeritten, dar kavisle
+- Sol şeritten, geniş kavisle
+- Orta şeritten, geniş kavisle
+- Karşı şeride taşarak
+! Sağa dönüşler dar, sola dönüşler geniş kavisle yapılır.
+
+@ tr058 donus
+? İki yönlü yolda sola dönecek sürücü nasıl davranmalıdır?
++ Sinyal verip yolun ortasına yaklaşmalı, karşıdan gelenlere yol verip geniş kavisle dönmelidir
+- Sağa yanaşıp aniden dönmelidir
+- Sinyal vermeden dar kavisle dönmelidir
+- Karşı şeride erken geçerek dönmelidir
+! Dönüş sırasında girilen yoldaki yaya ve bisikletlilere de ilk geçiş hakkı verilir.
+
+@ tr059 donus
+? Aşağıdakilerin hangisinde geriye (U) dönüş yapmak yasaktır?
++ Otoyolda
+- Dönüş izni veren kavşakta
+- Görüşü açık, kesik çizgili ve trafiği uygun yolda
+- U dönüşü cebinde
+! Otoyolda geri gitmek, geriye dönmek, durmak ve park etmek yasaktır. Çıkış kaçırılırsa sonraki çıkışa kadar gidilir.
+
+@ tr060 donus
+? Geri manevra hakkında aşağıdakilerden hangisi doğrudur?
++ Bağlantı yollarında ve tek yönlü yollarda, park manevrası dışında geri gidilemez
+- Her yolda serbestçe geri gidilebilir
+- Otoyolda çıkış kaçırılınca geri gidilir
+- Yalnızca aynaya bakmak her zaman yeterlidir
+! Geri manevrada çevre kontrol edilmeli, gerekirse bir gözcü yardımcı olmalıdır.
+
+@ tr061 park
+? Yerleşim yeri içindeki kavşaklara kaç metre mesafede duraklamak yasaktır?
++ 5
+- 1
+- 2
+- 3
+! Yerleşim yeri içinde kavşaklara 5 metre, yerleşim yeri dışında 100 metre mesafe içinde duraklanamaz.
+
+@ tr062 park
+? Yerleşim yeri dışında kavşak, tünel, köprü ve bağlantı yollarına kaç metre mesafe içinde duraklamak yasaktır?
++ 100
+- 10
+- 25
+- 50
+! Yüksek hız nedeniyle yerleşim yeri dışında bu mesafe daha uzundur.
+
+@ tr063 park
+? Taşıt duraklarını belirten levhaya her iki yönde kaç metre mesafe içinde park etmek yasaktır?
++ 15
+- 3
+- 5
+- 8
+! Böylece otobüslerin durağa güvenle yanaşması sağlanır.
+
+@ tr064 park
+? Yangın musluklarına her iki yönde kaç metre mesafe içinde park edilemez?
++ 5
+- 1
+- 2
+- 3
+! İtfaiyenin musluğa hemen ulaşabilmesi için bu alan boş bırakılmalıdır.
+
+@ tr065 park
+? Aşağıdaki yerlerden hangisine park etmek yasaktır?
++ Geçiş yolları önüne ve engelliler için ayrılmış yerlere
+- Park yeri levhası bulunan alana
+- Otoparka
+- Cadde kenarında çizgiyle ayrılmış park alanına
+! Kavşak, yaya geçidi, tünel, köprü, dönemeç ve ikinci sıra da duraklama/park için yasaktır.
+
+@ tr066 park
+? Yokuş yukarı park eden bir araçta alınması gereken önlem hangisidir?
++ El freni çekilir, araç birinci vitese takılır
+- Vites boşa alınır, el freni indirilir
+- Geri vitese takılır, motor çalışır bırakılır
+- Yalnızca dörtlü ikaz yakılır
+! Yokuş aşağı park edilirken geri vites kullanılır. Ön tekerlekler kaldırıma doğru çevrilir, ağır taşıtlarda takoz konur.
+
+@ tr067 park
+? Yokuş aşağı park eden düz vitesli bir araç hangi vitese takılmalıdır?
++ Geri vitese
+- Boşa
+- Üçüncü vitese
+- Dördüncü vitese
+! İnişte geri, çıkışta birinci vites aracın kaymasını engellemeye yardım eder.
+
+@ tr068 isik
+? Karşıdan gelen araçla karşılaşan sürücü gece hangi ışığı kullanmalıdır?
++ Kısa farları
+- Uzun farları
+- Yalnızca park ışıklarını
+- Yalnızca tepe lambasını
+! Uzun far karşıdaki sürücünün gözünü kamaştırır. Öndeki araç yakından izlenirken de kısa far yakılır.
+
+@ tr069 isik
+? Uzun farlar yolu yaklaşık en az kaç metre ileriye kadar aydınlatmalıdır?
++ 100
+- 10
+- 25
+- 40
+! Kısa farlar ise en az 25 metreyi aydınlatır.
+
+@ tr070 isik
+? Gündüz, sis nedeniyle görüş yetersizse hangi ışıklar yakılmalıdır?
++ Kısa farlar (varsa sis ışıklarıyla birlikte)
+- Uzun farlar
+- Yalnızca iç aydınlatma
+- Hiçbir ışık yakılmaz
+! Sis damlacıkları uzun farın ışığını geri yansıtıp görüşü daha da azaltır.
+
+@ tr071 isik
+? Tünele giren sürücü hangi ışıkları yakmalıdır?
++ Kısa farları
+- Yalnızca park ışıklarını
+- Dörtlü ikazı
+- Uzun farları
+! Tünelde kısa far zorunludur; ayrıca takip mesafesi artırılmalı, şerit değiştirilmemelidir.
+
+@ tr072 isik
+? Aşağıdakilerden hangisi yanlış bir ışık kullanımıdır?
++ Yaya geçidinde yayayı uzun farla uyarıp geçmek
+- Gece kısa far yakmak
+- Tünelde kısa far yakmak
+- Arızalanan araçta dörtlü ikaz yakmak
+! Işıklar geçiş önceliği almak için baskı aracı olarak kullanılamaz.
+
+@ tr073 kural
+? Şehirler arası kara yolunda arızalanan aracın ön ve arkasına, reflektör en az kaç metre mesafeye konmalıdır?
++ 30
+- 3
+- 5
+- 10
+! Üçgen reflektör, diğer sürücülerin en az 150 metreden görebileceği şekilde, aracın önüne ve arkasına 30'ar metreye konur.
+
+@ tr074 kural
+? Emniyet kemeri kullanımı ile ilgili hangisi doğrudur?
++ Ön ve arka koltuktaki herkes takmalıdır
+- Yalnızca sürücü takmalıdır
+- Yalnızca şehirler arası yolda takılmalıdır
+- Hava yastığı varsa takılmayabilir
+! Hava yastığı kemerin yerini tutmaz, onunla birlikte korur.
+
+@ tr075 kural
+? Otomobillerde kaç yaşından küçük çocukların ön koltukta taşınması yasaktır?
++ 10
+- 5
+- 6
+- 15
+! 150 cm'den kısa ve 36 kg'dan hafif çocuklar, uygun çocuk bağlama sistemi (oto koltuğu) ile taşınmalıdır.
+
+@ tr076 kural
+? Hususi otomobil sürücüleri için yasal kan alkol sınırı kaç promildir?
++ 0,50
+- 0,80
+- 1,00
+- 1,50
+! Diğer araç (ticari, kamyon, otobüs vb.) sürücülerinde sınır 0,20 promildir. En güvenlisi hiç alkol almadan araç kullanmaktır.
+
+@ tr077 kural
+? Ticari araç, otobüs ve kamyon gibi araçları kullananlar için alkol sınırı kaç promildir?
++ 0,20
+- 0,50
+- 0,70
+- 1,00
+! 0,20 promilin üzerinde alkollü olarak bu araçlar kullanılamaz.
+
+@ tr078 kural
+? Alkolün sürücü üzerindeki etkisi aşağıdakilerden hangisidir?
++ Tepki süresini uzatır, mesafe algısını bozar
+- Dikkati artırır
+- Görüş alanını genişletir
+- Fren mesafesini kısaltır
+! Alkol, sürücüde sahte bir güven duygusu oluştururken karar vermeyi yavaşlatır.
+
+@ tr079 kural
+? Seyir hâlinde cep telefonunu elde kullanmak hakkında hangisi doğrudur?
++ Dikkati dağıttığı için yasaktır
+- Şehir içinde serbesttir
+- Kısa mesajlarda serbesttir
+- Kırmızı ışıkta beklerken zorunludur
+! Mesaj yazarken gözler yoldan ayrılır; 90 km/saat hızda 5 saniyede yaklaşık 125 metre yol alınır.
+
+@ tr080 kural
+? Yorgun ve uykulu olduğunu hisseden sürücü ne yapmalıdır?
++ Güvenli bir yerde durup dinlenmelidir
+- Camı açıp hızlanmalıdır
+- Müziğin sesini açıp devam etmelidir
+- Sol şeride geçmelidir
+! Uykusuzluğun tek çaresi uyumaktır. Uzun yolda düzenli aralıklarla mola verilmelidir.
+
+@ tr081 kural
+? Tek yönlü bir yolda sürücü ters yönde ilerleyen bir araç fark ederse ne yapmalıdır?
++ Yavaşlamalı, sağa yaklaşmalı ve ışıkla uyarmalıdır
+- Hızını artırmalıdır
+- Sol şeride geçmelidir
+- Üzerine doğru sürmelidir
+! Güvenli yerde durulup 112'ye haber verilmelidir.
+
+@ tr082 kural
+? Otoyola giren sürücü trafiğe nasıl katılmalıdır?
++ Hızlanma şeridinde hızını trafiğe uydurup uygun boşlukta sinyalle
+- Doğrudan sol şeride geçerek
+- Hızlanma şeridinin başında durarak
+- Banketten ilerleyerek
+! Otoyoldaki araçların geçiş hakkı vardır; hızlanma şeridi hız uyumu içindir.
+
+@ tr083 kural
+? Emniyet (acil durum) şeridi hangi durumda kullanılabilir?
++ Zorunlu hâllerde ve geçiş üstünlüğü olan araçlarca
+- Trafik sıkıştığında herkesçe
+- Sollama yapmak için
+- Telefonla konuşmak için
+! Emniyet şeridinin işgali ambulans ve itfaiyenin gecikmesine yol açar.
+
+@ tr084 kural
+? Aşağıdakilerden hangisi otoyola giremez?
++ Yayalar ve bisikletler
+- Otomobiller
+- Otobüsler
+- Kamyonetler
+! Motorsuz araçlar, lastik tekerlekli traktörler ve iş makineleri de otoyola giremez.
+
+@ tr085 kural
+? Yağmurda, su birikintisi olan yoldan geçerken nasıl davranılmalıdır?
++ Hız azaltılmalı, yayalara su sıçratılmamalıdır
+- Hız artırılmalıdır
+- Ani fren yapılmalıdır
+- Direksiyon sert çevrilmelidir
+! Suyun içinden geçtikten sonra frenlerin çalıştığı hafif basılarak kontrol edilmelidir.
+
+@ tr086 kural
+? Karlı ve buzlu yolda aşağıdakilerden hangisi doğrudur?
++ Ani fren ve ani direksiyon hareketinden kaçınılmalıdır
+- Takip mesafesi kısaltılmalıdır
+- Yüksek devirde ani kalkış yapılmalıdır
+- Kontak kapatılıp yokuş inilmelidir
+! Köprü üstleri ve gölgeli yerler daha önce buzlanır.
+
+@ tr087 kural
+? Aracın arkası kaymaya (savrulmaya) başladığında ne yapılmalıdır?
++ Ayak gazdan çekilip direksiyon arkanın kaydığı yöne yumuşakça çevrilmelidir
+- Sert fren yapılmalıdır
+- Direksiyon kaymanın ters yönüne sertçe kırılmalıdır
+- Gaza sonuna kadar basılmalıdır
+! Amaç, tekerleklerin yeniden yol tutmasını sağlamaktır. Ani fren kaymayı artırır.
+
+@ tr088 kural
+? Seyir hâlinde lastiği patlayan sürücü ne yapmalıdır?
++ Direksiyonu sıkıca tutup ani fren yapmadan yavaşlamalıdır
+- Hemen sert fren yapmalıdır
+- Direksiyonu bırakmalıdır
+- El frenini sonuna kadar çekmelidir
+! Araç düz tutulur, gazdan ayak çekilir ve güvenli bir yerde durulur.
+
+@ tr089 kural
+? Kuvvetli yan rüzgârda aşağıdakilerden hangisi yapılmalıdır?
++ Hız azaltılıp direksiyon iki elle tutulmalıdır
+- Hız artırılmalıdır
+- Büyük araçlara yakın gidilmelidir
+- Tek elle sürülmelidir
+! Tünel ve köprü çıkışlarında, kamyon geçişlerinde ani rüzgâr etkisi beklenmelidir.
+
+@ tr090 belge
+? Otomobil kullanmak için gerekli sürücü belgesi sınıfı aşağıdakilerden hangisidir?
++ B
+- A
+- F
+- D
+! B sınıfı; otomobil ve kamyoneti kapsar. A motosiklet, F traktör, D otobüs sınıfıdır.
+
+@ tr091 belge
+? B sınıfı sürücü belgesi alabilmek için en az kaç yaşını bitirmiş olmak gerekir?
++ 18
+- 16
+- 21
+- 24
+! A1 ve M sınıfında yaş sınırı 16'dır.
+
+@ tr092 belge
+? Sürücü seyir hâlindeyken aşağıdaki belgelerden hangilerini yanında bulundurmakla ilgili sorumludur?
++ Sürücü belgesi ve araç tescil belgesi
+- Diploma ve ikametgâh
+- Kasko teklifi ve fatura
+- Sabıka kaydı ve pasaport
+! Araçta ayrıca geçerli zorunlu mali sorumluluk (trafik) sigortası bulunmalıdır.
+
+@ tr093 belge
+? Trafiğe çıkan her motorlu araç için yaptırılması zorunlu olan sigorta hangisidir?
++ Zorunlu mali sorumluluk sigortası
+- Kasko
+- Konut sigortası
+- Seyahat sigortası
+! Trafik sigortası, karşı tarafa verilen zararı karşılar. Kasko isteğe bağlıdır.
+
+@ tr094 belge
+? İlk defa trafiğe çıkan hususi otomobilin ilk muayenesi kaçıncı yaşın sonunda yapılır?
++ 3
+- 1
+- 5
+- 7
+! Sonraki muayeneler iki yılda bir yapılır. Ticari araçlarda süre daha kısadır.
+
+@ tr095 belge
+? Bir yıl içinde toplam kaç ceza puanına ulaşan sürücünün belgesi geçici olarak geri alınır?
++ 100
+- 25
+- 50
+- 75
+! Kural ihlallerinde para cezasıyla birlikte ceza puanı da verilir; 100 puanı dolduran sürücü eğitime alınır.
+
+@ tr096 belge
+? Sürücü belgesini yeni alan kişi kaç yıl süreyle "aday sürücü" sayılır?
++ 2
+- 1
+- 4
+- 5
+! Aday sürücüler kural ihlallerinde daha sıkı yaptırımlara tabidir.
+
+@ tr097 kaza
+? Trafik kazasına karışan sürücünün ilk yapması gereken nedir?
++ Durup trafik için güvenlik önlemi almak
+- Olay yerinden uzaklaşmak
+- Diğer sürücüyle tartışmak
+- Aracını hemen tamirciye götürmek
+! Ardından yaralı varsa 112 aranır, izler bozulmaz ve görevliler beklenir.
+
+@ tr098 kaza
+? Yalnızca maddi hasarlı bir kazada taraflar anlaşırsa ne yapabilir?
++ Kaza tespit tutanağını kendileri düzenleyebilir
+- Hiçbir işlem yapmadan ayrılmak zorundadır
+- Mutlaka mahkemeye gitmelidir
+- Araçları günlerce yolda bırakmalıdır
+! Yaralanma, alkol şüphesi, belgesiz sürücü veya kamu malına zarar varsa polis/jandarma çağrılır.
+
+@ tr099 kaza
+? Aşağıdaki durumların hangisinde kaza tespit tutanağını taraflar kendileri düzenleyemez?
++ Kazada yaralanan varsa
+- İki araçta da boya çizilmişse
+- Bir aracın tamponu ezilmişse
+- Taraflar anlaşmışsa
+! Yaralanmalı ve ölümlü kazalarda trafik zabıtası çağrılmalıdır.
+
+@ tr100 kaza
+? Sürücünün park hâlindeki bir araca zarar verip sahibini bulamaması durumunda ne yapması gerekir?
++ İletişim ve kaza bilgilerini yazılı bırakmalı, zabıtaya haber vermelidir
+- Sessizce uzaklaşmalıdır
+- Aracı itip yerini değiştirmelidir
+- Yalnızca fotoğraf çekip gitmelidir
+! Hasar bildirilmeden olay yerinden ayrılmak yasaktır.
+
+@ tr101 kaza
+? Trafik kazalarının oluşmasında en büyük pay aşağıdakilerden hangisine aittir?
++ Sürücü kusurlarına
+- Yol kusurlarına
+- Araç kusurlarına
+- Hava koşullarına
+! İstatistiklerde kazaların büyük çoğunluğunda insan, özellikle sürücü kusuru öne çıkar.
+
+@ tr102 kaza
+? Aşağıdakilerden hangisi trafik kazasında asli kusur sayılan hâllerdendir?
++ Kırmızı ışıkta geçmek
+- Kısa farla seyretmek
+- Takip mesafesini uzun tutmak
+- Emniyet kemeri takmak
+! Arkadan çarpmak, geçme yasağı olan yerde geçmek ve geçiş önceliğine uymamak da asli kusurdur.
+
+@ tr103 yuk
+? Araca yük yüklenirken aşağıdakilerden hangisine uyulmalıdır?
++ Yük düşmeyecek, savrulmayacak ve görüşü engellemeyecek şekilde bağlanmalıdır
+- Plakayı kapatacak şekilde konulmalıdır
+- Tamamı aracın bir yanına yerleştirilmelidir
+- Tavana sabitlenmeden bırakılmalıdır
+! Dengesiz yük virajda devrilmeye, düşen yük kazalara yol açar.
+
+@ tr104 yuk
+? Arızalı aracın halatla çekilmesinde iki araç arasındaki mesafe en fazla kaç metre olmalıdır?
++ 5
+- 10
+- 15
+- 20
+! Bağlantı uzunluğu 2,5 metreden fazlaysa üzerine kırmızı bez veya yansıtıcı bağlanır.
+
+@ tr105 yuk
+? Taşıma sınırının üzerinde yolcu veya yük almak hangisine yol açar?
++ Fren mesafesinin uzamasına ve direksiyon hâkimiyetinin azalmasına
+- Yakıt tüketiminin azalmasına
+- Lastik ömrünün uzamasına
+- Yol tutuşun artmasına
+! Fazla yük lastik, fren ve süspansiyonu zorlar.
+
+@ tr106 cevre
+? Motorlu araçların çevreye en önemli zararı aşağıdakilerden hangisidir?
++ Egzoz gazıyla hava kirliliği oluşturması
+- Toprağı verimli hâle getirmesi
+- Su kaynaklarını artırması
+- Bitki örtüsünü geliştirmesi
+! Egzoz gazı muayenesi, uygun yakıt ve düzenli bakım kirliliği azaltır.
+
+@ tr107 cevre
+? Aşağıdakilerden hangisi araçların neden olduğu gürültü kirliliğini azaltır?
++ Gereksiz korna çalmamak ve susturucuyu bakımlı tutmak
+- Susturucuyu çıkarmak
+- Müziği yüksek sesle açmak
+- Motoru yüksek devirde çalıştırmak
+! Korna yalnızca tehlikeyi önlemek için ve gereği kadar kullanılır.
+
+@ tr108 cevre
+? Atık motor yağı ne yapılmalıdır?
++ Yetkili toplama noktasına verilmelidir
+- Toprağa dökülmelidir
+- Kanalizasyona dökülmelidir
+- Çöpe atılmalıdır
+! 1 litre atık yağ çok büyük miktarda içme suyunu kirletebilir.
+
+@ tr109 cevre
+? Seyir hâlinde araçtan çöp veya izmarit atmak hakkında hangisi doğrudur?
++ Yasaktır; çevre kirliliği ve yangın tehlikesi oluşturur
+- Yerleşim yeri dışında serbesttir
+- Geceleri serbesttir
+- Küçük çöpler için serbesttir
+! Araçta çöp poşeti bulundurmak iyi bir alışkanlıktır.
+
+@ tr110 cevre
+? Uzun süreli beklemelerde çevre açısından doğru davranış hangisidir?
++ Motoru durdurmak
+- Motoru yüksek devirde tutmak
+- Klimayı sonuna kadar açmak
+- Sık sık gaza basmak
+! Rölantide çalışan motor boşuna yakıt tüketir ve hava kirliliğine yol açar.
+
+@ tr111 yaya
+? Yaya yolu bulunmayan iki yönlü yolda yayalar nereden yürümelidir?
++ Gidiş yönüne göre yolun sol kenarından
+- Yolun ortasından
+- Yolun sağından, trafiğe arkası dönük
+- Şeridin içinden
+! Soldan yürüyen yaya karşıdan gelen araçları görür. Gece açık renkli veya reflektif giysi giyilmelidir.
+
+@ tr112 yaya
+? Motosiklet sürücüsü ve yolcusu için zorunlu koruyucu donanım hangisidir?
++ Koruma başlığı (kask)
+- Eldiven ve atkı
+- Emniyet kemeri
+- Boyunluk
+! Sürücü kaskla birlikte koruma gözlüğü de kullanmalıdır.
+
+@ tr113 yaya
+? Bisikletliyi geçecek sürücü ne yapmalıdır?
++ Yeterli yan mesafe bırakıp hızını azaltmalıdır
+- Mümkün olduğunca yakınından geçmelidir
+- Korna çalarak sıkıştırmalıdır
+- Aynı şeritte yan yana gitmelidir
+! Yerleşim yeri içinde yeterli yan mesafe bırakılmalıdır; bisikletli rüzgârdan ve yol bozukluğundan etkilenebilir.
+
+@ tr114 yaya
+? Gözleri görmeyen ve beyaz baston taşıyan bir yaya yola girdiğinde sürücü ne yapmalıdır?
++ Yavaşlamalı, gerekirse durup yardımcı olmalıdır
+- Korna ile acele ettirmelidir
+- Önünden hızla geçmelidir
+- Uzun farla uyarmalıdır
+! Görme engelli yayalara bütün sürücüler yavaşlamak ve gerekiyorsa durmak zorundadır.
+
+@ tr115 yaya
+? Durakta duran otobüsün yanından geçen sürücü neye dikkat etmelidir?
++ Otobüsün önünden aniden yaya çıkabileceğine
+- Otobüsün rengine
+- Otobüsün hızına
+- Otobüsün yolcu sayısına
+! Hız azaltılıp fren yapmaya hazır olunmalıdır.
+
+@ tr116 kural
+? Takip mesafesi hangi durumda daha uzun tutulmalıdır?
++ Görüşün azaldığı ve yolun kaygan olduğu zaman
+- Trafik ışığında beklerken
+- Park yerinde
+- Yol kuru ve hız düşükken
+! Hava ve yol koşulları kötüleştikçe durma mesafesi uzar.
+
+@ tr117 kural
+? Sürücü direksiyon başına geçtiğinde harekete başlamadan önce hangi sırayı izlemelidir?
++ Koltuk ayarı - ayna ayarı - emniyet kemeri - motoru çalıştırma
+- Motoru çalıştırma - hareket - ayna ayarı - kemer
+- Hareket - kemer - koltuk ayarı - ayna ayarı
+- Ayna ayarı - hareket - koltuk ayarı - kemer
+! Önce koltuk ayarlanır; aynalar oturma konumuna göre ayarlandığı için ondan sonra gelir.
+
+@ tr118 kural
+? Park yerinden çıkıp yola katılacak sürücü ne yapmalıdır?
++ Aynaları ve kör noktayı kontrol edip sinyal vermeli, yoldakilere yol vermelidir
+- Doğrudan yola çıkmalıdır
+- Korna çalarak yolu kesmelidir
+- Geri geri yola çıkmalıdır
+! Yoldan geçen araçların önceliği vardır.
+
+@ tr119 kural
+? Kara yolu üzerinde "makas atmak" (sık ve tehlikeli şerit değiştirmek) hakkında hangisi doğrudur?
++ Trafiği tehlikeye düşürdüğü için yasaktır
+- Trafik yoğunken serbesttir
+- Sinyal verilirse serbesttir
+- Güçlü araçlarda serbesttir
+! Ardı ardına şerit değiştirmek diğer sürücülerin tahmin edemeyeceği tehlikeler doğurur.
+
+@ tr120 kural
+? Bir geçiş yolunu kullanırken sürücü, yaya yolundan geçen yayaya nasıl davranmalıdır?
++ Durup yayanın geçmesini beklemelidir
+- Yayayı kornayla durdurmalıdır
+- Yayadan önce geçmelidir
+- Yayayı yok saymalıdır
+! Yaya yolunu kesen araç, yayanın geçişine engel olmamalıdır.
+
+@ tr201 kavsak
+? Levha ve ışık bulunmayan bu eşit kavşakta hangi araç önce geçmelidir?
+scene: sagdan
++ Kırmızı araç
+- Mavi araç
+- İkisi aynı anda
+- Hangisi daha hızlıysa o
+! Eşit öncelikli kavşakta sağdan gelen aracın geçiş hakkı vardır. Kırmızı araç, mavi aracın sağındadır.
+
+@ tr202 kavsak
+? Kavşaktaki levhalara göre ilk geçiş hakkı hangi araçtadır?
+scene: anayol
++ Mavi araçta
+- Kırmızı araçta
+- Sağdan gelen her zaman öncelikli olduğu için kırmızıda
+- Hiçbirinde
+! Kırmızı aracın önünde "Yol ver" levhası vardır; levha, sağdan gelen kuralından önce gelir.
+
+@ tr203 kavsak
+? Mavi araç sola dönmek, kırmızı araç düz gitmek istiyor. Doğru geçiş sırası hangisidir?
+scene: soladonus
++ Önce kırmızı, sonra mavi
+- Önce mavi, sonra kırmızı
+- İkisi aynı anda
+- Önce sinyal veren
+! Dönüş yapan sürücü, karşıdan gelip düz giden araca yol vermek zorundadır.
+
+@ tr204 kavsak
+? Sireni ve tepe lambası çalışan ambulansla karşılaşan mavi aracın sürücüsü ne yapmalıdır?
+scene: ambulans
++ Durup ambulansa yol vermelidir
+- Sağda olduğu için önce geçmelidir
+- Kavşağın ortasında durmalıdır
+- Hızlanarak önünden geçmelidir
+! Görev hâlindeki ambulansın geçiş üstünlüğü vardır; sağdan gelen kuralı uygulanmaz.
+
+@ tr205 kavsak
+? Kontrolsüz kavşakta ilk geçiş hakkı hangisinindir?
+scene: tramvay
++ Tramvayın
+- Mavi aracın
+- Önce gelen aracın
+- Hızlı olanın
+! Kontrolsüz kavşaklarda sürücüler, doğru geçmekte olan tramvaya geçiş hakkını verir.
+
+@ tr206 kavsak
+? Dönel kavşakta hangi araç önce geçmelidir?
+scene: donel
++ Kavşak içindeki kırmızı araç
+- Kavşağa girmek isteyen mavi araç
+- İkisi aynı anda
+- Büyük olan araç
+! Aksine işaret yoksa dönel kavşağa giren, kavşak içindekine yol verir.
+
+@ tr207 kavsak
+? Levhasız eşit kavşakta üç araç da düz gidecektir. Doğru geçiş sırası hangisidir?
+scene: ucarac
++ Kırmızı - Mavi - Yeşil
+- Mavi - Yeşil - Kırmızı
+- Yeşil - Mavi - Kırmızı
+- Mavi - Kırmızı - Yeşil
+! Kırmızının sağı boştur, önce o geçer. Mavinin sağında kırmızı, yeşilin sağında mavi vardır.
+
+@ tr208 kavsak
+? Mavi araç sürücüsü bu levhayı gördüğünde ne yapmalıdır?
+scene: dur
++ Tam durmalı, ana yoldaki kırmızı araç geçtikten sonra geçmelidir
+- Yavaşlayıp durmadan geçmelidir
+- Sağa bakmadan hızla geçmelidir
+- Korna çalıp geçmelidir
+! "Dur" levhasında yol boş görünse bile mutlaka durulur.
+
+@ tr209 kavsak
+? Levhasız kavşakta bisikletli ile motorlu araç karşılaşıyor. Geçiş hakkı kimindir?
+scene: bisiklet
++ Mavi aracın
+- Bisikletlinin
+- Sağdan gelen bisikletlinin
+- Önce el işareti yapanın
+! Kontrolsüz kavşakta motorsuz araç sürücüleri motorlu araçlara geçiş hakkını verir. Yine de sürücü dikkatli olmalıdır.
+
+@ tr210 kavsak
+? Mavi araç yaya geçidine yaklaşıyor. Sürücü ne yapmalıdır?
+scene: yaya
++ Durmalı ve yayanın geçişini tamamlamasını beklemelidir
+- Yayadan önce geçmek için hızlanmalıdır
+- Korna ile yayayı durdurmalıdır
+- Yayanın arkasından hızla geçmelidir
+! Işıksız yaya geçidinde ilk geçiş hakkı yayanındır.
+
+@ tr211 kavsak
+? Görev hâlindeki ambulans ile itfaiye aracı kavşakta karşılaşıyor. Önce hangisi geçer?
+scene: itfaiye
++ Hasta taşıyan ambulans
+- İtfaiye aracı
+- Sağdan gelen
+- Büyük olan
+! Geçiş üstünlüğü olan araçlar karşılaşırsa ilk sırada hasta/yaralı taşıyan ambulans yer alır.
+
+@ tr212 kavsak
+? Işıklı kavşakta hangi aracın geçme hakkı vardır?
+scene: isik
++ Yeşil ışık yanan mavi aracın
+- Kırmızı ışıkta bekleyen kırmızı aracın
+- Sağda olduğu için kırmızı aracın
+- İkisinin de
+! Işıklı işaret cihazı varken sağdan gelen kuralı uygulanmaz.
+
+@ tr213 kavsak
+? Mavi ve kırmızı ana yolda, yeşil tali yoldadır. Kırmızı sola dönecektir. Doğru sıra hangisidir?
+scene: anayoldonus
++ Mavi - Kırmızı - Yeşil
+- Yeşil - Mavi - Kırmızı
+- Kırmızı - Mavi - Yeşil
+- Yeşil - Kırmızı - Mavi
+! Önce ana yoldaki araçlar geçer; aralarında düz giden mavi, sola dönen kırmızıdan önceliklidir. Tali yoldaki yeşil bekler.
+
+@ tr214 kavsak
+? Ambulans, tramvay ve otomobil kontrolsüz kavşaktadır. İlk hangisi geçer?
+scene: karma
++ Ambulans
+- Tramvay
+- Mavi otomobil
+- Sağda bulunan
+! Sıra: önce geçiş üstünlüğü olan ambulans, sonra tramvay, en son otomobil.

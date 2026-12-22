@@ -1,0 +1,195 @@
+# Konu anlatımları. "@ kimlik ders dakika Başlık", "## ara başlık", "- madde", "! dikkat notu"
+
+@ d_gecis trafik 4 Geçiş hakkı ve kavşaklar
+## Kime uyulur?
+Birden çok işaret varsa sıra şöyledir:
+- 1. Trafik görevlisi
+- 2. Işıklı işaretler
+- 3. Trafik levhaları
+- 4. Yer işaretlemeleri
+## Kontrolsüz kavşak
+Işık, levha ve görevli yoksa bu sırayla düşün:
+- Geçiş üstünlüğü olan araç (görevdeki ambulans, itfaiye, polis) ilk geçer.
+- Doğru geçen tramvaya yol verilir.
+- Bölünmüş yola çıkan, bölünmüş yoldakine; tali yoldan gelen, ana yoldakine yol verir.
+- Dönel kavşağa giren, kavşak içindekine yol verir.
+- Motorsuz araç, motorlu araca yol verir.
+- Dönen araç, düz gidene yol verir.
+- Yukarıdakiler eşitse sağdan gelen önce geçer.
+! Yaya geçidinde öncelik yayanındır. Yaya geçmek üzereyse de dur.
+## Geçiş üstünlüğü sırası
+Bu araçlar birbiriyle karşılaşırsa:
+- 1. Hasta/yaralı taşıyan ambulans ve organ nakil aracı
+- 2. İtfaiye
+- 3. Güvenlik araçları (polis, jandarma)
+- 4. Sivil savunma araçları
+## Dar ve eğimli yol
+- İnen araç, çıkana yol verir.
+
+@ d_hiz trafik 4 Hız ve mesafeler
+## Otomobil için azami hızlar
+Levha farklı bir sınır göstermiyorsa:
+- Yerleşim yeri içi: 50 km/saat
+- Yerleşim yeri dışı, iki yönlü yol: 90 km/saat
+- Yerleşim yeri dışı, bölünmüş yol: 110 km/saat
+- Otoyol: 130 km/saat (bazı otoyollarda levhayla 140)
+! Levhadaki sınır her zaman genel sınırdan önce gelir.
+## Takip mesafesi
+- En az, hızın yarısı kadar metre: 90 km/saatte 45 metre.
+- Ya da 2 saniye kuralı: öndeki araç bir noktayı geçince "seksen sekiz, seksen dokuz" diye say.
+- Yağmur, sis ve buzda mesafeyi artır.
+## Durma mesafesi
+- Durma mesafesi = intikal (reaksiyon) mesafesi + fren mesafesi.
+- Hız iki katına çıkarsa fren mesafesi yaklaşık dört katına çıkar.
+
+@ d_sollama trafik 3 Sollama, şerit ve dönüş
+## Öndeki aracı geçme sırası
+- Arkayı, karşıyı ve kör noktayı kontrol et.
+- Sola sinyal ver, sol şeride geç.
+- Güvenli yan mesafeyle geç.
+- Geçtiğin aracı iç aynada görünce sağa sinyal verip dön.
+## Geçmenin yasak olduğu yerler
+- Yaya ve okul geçitleri, demir yolu geçidi
+- Kavşaklar, tepe üstleri, dönemeçler
+- İki yönlü köprü ve tüneller
+- Devamlı çizgi veya geçme yasağı levhası olan yerler
+## Dönüşler
+- Sağa dönüş: sağ şeritten, dar kavisle.
+- Sola dönüş: karşıdan gelene yol vererek, geniş kavisle.
+! Otoyolda geri gitmek, geriye dönmek, durmak ve park etmek yasaktır.
+
+@ d_park trafik 3 Durma, duraklama, park
+## Farkları
+- Durma: kırmızı ışık gibi trafik zorunluluğuyla bekleme.
+- Duraklama: yolcu veya yük için en fazla 5 dakika bekletme.
+- Park: bunların dışında aracı bırakma.
+## Aklında kalsın: mesafeler
+- Kavşağa: yerleşim içi 5 m, yerleşim dışı 100 m
+- Taşıt durağı levhasına: 15 m
+- Yangın musluğuna: 5 m
+- Arızada reflektör: aracın önüne ve arkasına 30 m, 150 m'den görülecek şekilde
+## Eğimde park
+- Yokuş yukarı: birinci vites
+- Yokuş aşağı: geri vites
+- Her ikisinde de el freni çekilir.
+
+@ d_isik trafik 2 Işıkların kullanımı
+## Hangi ışık ne zaman?
+- Uzun far: aydınlatması yetersiz yolda, karşıdan ve önünden araç yokken. En az 100 m aydınlatır.
+- Kısa far: karşılaşmada, öndeki aracı izlerken, tünelde, siste. En az 25 m aydınlatır.
+- Sis lambası: yalnızca görüş ciddi biçimde azaldığında.
+- Dörtlü ikaz: arıza ve tehlike durumunda.
+! Siste uzun far yakma: ışık geri yansır, görüş daha da azalır.
+
+@ d_belge trafik 2 Belgeler, alkol ve güvenlik
+## Yanında olması gerekenler
+- Sürücü belgesi ve araç tescil belgesi
+- Geçerli zorunlu mali sorumluluk (trafik) sigortası
+## Alkol sınırı
+- Hususi otomobil: 0,50 promil
+- Diğer araçlar (ticari, otobüs, kamyon): 0,20 promil
+## Koruyucu sistemler
+- Emniyet kemeri önde ve arkada zorunludur.
+- 150 cm'den kısa ve 36 kg'dan hafif çocuk, oto koltuğunda taşınır.
+- 10 yaşından küçük çocuk ön koltuğa oturtulmaz.
+- Motosiklette kask zorunludur.
+! Ceza tutarları her yıl değişir. Güncel tutarlar için trafik.gov.tr adresine bakın.
+
+@ d_temel ilkyardim 3 İlk yardımın temeli
+## KBK kuralı
+- Koruma: olay yerini güvenli hâle getir, kontağı kapat, reflektör koy.
+- Bildirme: 112'yi ara. Yer, olay, yaralı sayısı ve adını söyle; operatör demeden kapatma.
+- Kurtarma: bildiğin ilk yardımı uygula.
+## ABC
+- A: Hava yolunu aç (baş geri, çene yukarı).
+- B: Solunuma bak, dinle, hisset. En fazla 10 saniye.
+- C: Dolaşımı değerlendir.
+## Bilinç düzeyleri
+- 1. düzey: sesli uyarana yanıt verir.
+- 2. düzey: yalnızca ağrılı uyarana yanıt verir.
+- 3. düzey: hiçbir uyarana yanıt vermez.
+! İlk yardımda ilaç verilmez, kırık yerine oturtulmaz, batan cisim çıkarılmaz.
+
+@ d_tyd ilkyardim 3 Temel yaşam desteği
+## Yetişkin
+- Göğsün ortasına, 5 cm çökecek şekilde bas.
+- Dakikada 100-120 bası.
+- 30 bası, 2 solunum.
+## Bebek
+- İki parmakla, yaklaşık 4 cm çökecek şekilde bas.
+- Solunum, ağız ve burun birlikte kaplanarak verilir.
+- Nabız kol atardamarından kontrol edilir.
+## Tıkanma
+- Öksürebiliyorsa: dokunma, öksürmeye teşvik et.
+- Konuşamıyor, morarıyorsa: 5 kez sırta vur, sonra Heimlich (5 karın basısı).
+- Bebekte: 5 sırt vuruşu, 5 göğüs basısı.
+
+@ d_kanama ilkyardim 3 Kanama, şok ve yaralar
+## Kanama türleri
+- Atardamar: açık renkli, kalp atımına uyumlu, fışkırır.
+- Toplardamar: koyu renkli, sızıntı gibi.
+- Kılcal damar: küçük kabarcıklar hâlinde.
+## Dış kanamada
+- Bezle bastır. Bez ıslanırsa kaldırma, üstüne ikincisini koy.
+- Turnike son çaredir: 8-10 cm genişlik, saatini yaz, üzerini örtme.
+## Şok
+- Belirti: hızlı ve zayıf nabız, soğuk-nemli-soluk cilt.
+- Sırtüstü yatır, ayakları 30 cm kaldır, üzerini ört.
+## Pozisyonlar
+- Bilinç kapalı, solunum var: koma (yan) pozisyonu
+- Kalp krizi şüphesi: yarı oturur
+- Burun kanaması: oturur, baş hafif öne
+
+@ d_yanik ilkyardim 3 Yanık, kırık ve zehirlenme
+## Yanık dereceleri
+- 1.: kızarıklık ve ağrı
+- 2.: içi su dolu kabarcık (patlatılmaz)
+- 3.: derinin tamamı zarar görür
+Yanığı en az 20 dakika akan çeşme suyunda soğut. Diş macunu, yoğurt sürme.
+## Kırık, çıkık, burkulma
+- Kırık: kemik bütünlüğü bozulur. Alt ve üst eklemle birlikte tespit et.
+- Çıkık: eklem kalıcı ayrılır. Olduğu gibi tespit et.
+- Burkulma: eklem anlık ayrılır. Soğuk uygula, yukarı kaldır.
+## Zehirlenme
+- Yakıcı madde içen kişi kusturulmaz.
+- Gazdan zehirlenen temiz havaya çıkarılır.
+- Zehir danışma: 114, acil: 112
+
+@ d_motor motor 3 Motor nasıl çalışır?
+## Dört zaman
+- Emme, sıkıştırma, ateşleme (iş), egzoz
+- Güç yalnızca ateşleme zamanında üretilir.
+## Benzinli ve dizel farkı
+- Benzinli: yakıt-hava karışımını buji ateşler.
+- Dizel: sıkışıp ısınan havaya yakıt püskürtülür, buji ateşlemesi yoktur.
+## Hareketin yolu
+- Arkadan itişte: Kavrama, vites kutusu, şaft, diferansiyel, aks, tekerlek
+- Önden çekişte şaft yoktur.
+
+@ d_bakim motor 3 Bakım ve arızalar
+## Egzoz dumanı ne anlatır?
+- Mavi: motor yağ yakıyor.
+- Siyah: karışım zengin, hava filtresi tıkalı olabilir.
+- Sıcak motorda yoğun beyaz: su yakıyor.
+## Yağ ve su
+- Yağ: düz zeminde, motor durduktan bir süre sonra, çubukta iki çizgi arasında.
+- Hararette: dur, motoru soğut, kapağı sıcakken açma.
+## Akü
+- Sökerken önce eksi (-), takarken önce artı (+).
+- Takviyede artı artıya, eksi eksiye.
+## Lastik
+- Basınç soğukken ölçülür. Düşük basınç kenarları, yüksek basınç ortayı aşındırır.
+- En az diş derinliği 1,6 mm.
+- Direksiyon titriyorsa balans, araç bir yana çekiyorsa rot ayarı.
+
+@ d_adab adab 2 Trafik adabı
+## Kural ve adap
+Kurala uymak yaptırıma bağlıdır; adap ise gönüllü, ahlaki bir tutumdur.
+## Anahtar kavramlar
+- Empati: kendini başkasının yerine koymak
+- Öz denetim: denetleyen yokken de doğruyu yapmak
+- Diğerkâmlık: başkasının iyiliğini gözetmek
+- Sorumluluk: davranışının sonucunu üstlenmek
+- Hoşgörü ve sabır: hatayı büyütmemek
+## Soru çözerken
+! Seçenekler arasında sakin, sabırlı ve saygılı davranış neredeyse her zaman doğru cevaptır. Korna, selektör ve hız içeren seçeneklere şüpheyle yaklaş.
