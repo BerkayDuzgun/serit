@@ -489,13 +489,23 @@ void main() {
     final now = DateTime(2026, 12, 22, 12);
     bool can({int fin = 5, int q = 50, int today = 0, DateTime? last, DateTime? free}) =>
         AdPolicy.canShowInterstitial(
-            now: now, finishedSessions: fin, lastSessionQuestions: q, shownToday: today, lastShown: last, adFreeUntil: free);
+            now: now, finishedSessions: fin, questionsSinceAd: q, shownToday: today, lastShown: last, adFreeUntil: free);
     test('uygun durumda gösterilir', () => expect(can(), isTrue));
     test('ilk 3 testte yok', () => expect(can(fin: 3), isFalse));
-    test('kısa testten sonra yok', () => expect(can(q: 15), isFalse));
-    test('günde en fazla 4', () => expect(can(today: 4), isFalse));
-    test('12 dakikadan sık değil',
-        () => expect(can(last: now.subtract(const Duration(minutes: 11))), isFalse));
+    test('son reklamdan beri 20 soru çözülmediyse yok', () => expect(can(q: 15), isFalse));
+    test('günde en fazla 6', () => expect(can(today: 6), isFalse));
+    test('8 dakikadan sık değil',
+        () => expect(can(last: now.subtract(const Duration(minutes: 7))), isFalse));
+    test('kısa testler toplanır, reklamdan sonra sayaç sıfırlanır', () async {
+      SharedPreferences.setMockInitialValues({});
+      final s = AppStore(await SharedPreferences.getInstance(), bank);
+      s.sessionFinished(10);
+      expect(can(q: s.questionsSinceAd), isFalse);
+      s.sessionFinished(10);
+      expect(can(q: s.questionsSinceAd), isTrue);
+      s.interstitialShown();
+      expect(s.questionsSinceAd, 0);
+    });
     test('reklamsız haktayken yok',
         () => expect(can(free: now.add(const Duration(hours: 1))), isFalse));
   });

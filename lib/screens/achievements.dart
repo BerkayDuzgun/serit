@@ -14,6 +14,7 @@ class AchievementsScreen extends StatelessWidget {
     final s = AppStore.I;
     return Scaffold(
       appBar: AppBar(title: const Text('Başarılar')),
+      bottomNavigationBar: const AdBar(),
       body: SafeArea(
         child: PageWidth(
           child: ListenableBuilder(
@@ -43,8 +44,6 @@ class AchievementsScreen extends StatelessWidget {
                   const SectionTitle('Sıradakiler'),
                   EqualGrid(count: open.length, itemBuilder: (_, i, wide) => _BadgeTile(open[i], wide)),
                 ],
-                const SizedBox(height: 16),
-                const InlineAd(),
               ]);
             },
           ),

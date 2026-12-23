@@ -560,7 +560,7 @@ class _ResultScreenState extends State<ResultScreen> {
   Future<void> _leave() async {
     if (leaving) return;
     leaving = true;
-    await Ads.afterSession(widget.exam.total);
+    await Ads.afterSession();
     if (mounted) Navigator.of(context).pop();
   }
 
@@ -713,7 +713,7 @@ class _ResultScreenState extends State<ResultScreen> {
                   onPressed: () => push(context, ReviewScreen(title: 'Bütün sorular', exam: exam, questions: qs)),
                   child: const Text('Bütün soruları incele'),
                 ),
-                const SizedBox(height: 20),
+                const SizedBox(height: 36),
                 const InlineAd(),
               ],
             ),

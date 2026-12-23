@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../core/ads.dart';
 import '../core/store.dart';
 import '../data/guide_text.dart';
 import '../theme.dart';
@@ -14,6 +15,7 @@ class DrivingScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
         appBar: AppBar(title: const Text('Direksiyon sınavı')),
+        bottomNavigationBar: const AdBar(),
         body: SafeArea(
           child: PageWidth(
             child: FutureBuilder(

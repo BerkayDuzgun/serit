@@ -18,7 +18,7 @@ class BackupData {
 /// Çalışma verisini metin olarak dışa aktarır ve geri yükler.
 abstract class Backup {
   /// Cihaza ait kalan alanlar: reklam durumu ve tanıtım ekranı yedeğe girmez.
-  static const _local = {'fin', 'lastAd', 'adFree', 'adDays', 'onb'};
+  static const _local = {'fin', 'lastAd', 'adFree', 'adDays', 'adQ', 'onb'};
 
   /// Her geri yüklemede artar; uygulama kökü bunu dinleyip yeniden kurulur.
   static final restored = ValueNotifier(0);

@@ -205,6 +205,7 @@ class AppStore extends ChangeNotifier {
 
   int finishedSessions = 0;
   DateTime? lastInterstitial;
+  int questionsSinceAd = 0;
   DateTime? adFreeUntil;
   Map<String, int> interstitialDays = {};
 
@@ -242,6 +243,7 @@ class AppStore extends ChangeNotifier {
         read(() => finishedSessions = j['fin']);
         read(() => lastInterstitial = date('lastAd'));
         read(() => adFreeUntil = date('adFree'));
+        read(() => questionsSinceAd = j['adQ'] ?? 0);
         read(() => interstitialDays = Map<String, int>.from(j['adDays']));
       }
       // Bozuk kayıt uygulamayı açılamaz hâle getirmesin; kopyası saklanır.
@@ -292,6 +294,7 @@ class AppStore extends ChangeNotifier {
           'lastAd': lastInterstitial?.millisecondsSinceEpoch,
           'adFree': adFreeUntil?.millisecondsSinceEpoch,
           'adDays': interstitialDays,
+          'adQ': questionsSinceAd,
         }));
   }
 
@@ -450,7 +453,7 @@ class AppStore extends ChangeNotifier {
         kind: e.kind, no: e.no, total: correct + wrong + blank, duration: e.duration);
     exams.add(rec);
     saveActiveExam(null);
-    sessionFinished();
+    sessionFinished(rec.total);
     flush();
     return rec;
   }
@@ -490,8 +493,9 @@ class AppStore extends ChangeNotifier {
     return null;
   }
 
-  void sessionFinished() {
+  void sessionFinished(int questions) {
     finishedSessions++;
+    questionsSinceAd += questions;
     _changed();
   }
 
@@ -502,6 +506,7 @@ class AppStore extends ChangeNotifier {
 
   void interstitialShown() {
     lastInterstitial = now();
+    questionsSinceAd = 0;
     interstitialDays = {dayKey(now()): interstitialsToday + 1};
     _changed();
   }

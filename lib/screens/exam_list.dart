@@ -22,6 +22,7 @@ class ExamIntro extends StatelessWidget {
     final s = AppStore.I;
     return Scaffold(
       appBar: AppBar(title: const Text('Sınavlar')),
+      bottomNavigationBar: const AdBar(),
       body: SafeArea(
         child: PageWidth(
           child: ListenableBuilder(
@@ -81,8 +82,6 @@ class ExamIntro extends StatelessWidget {
                       _FixedTile(no, best[no], () => startExam(context, ExamKind.sabit, no)),
                   ]),
                 ),
-                const SizedBox(height: 24),
-                const InlineAd(),
               ]);
             },
           ),

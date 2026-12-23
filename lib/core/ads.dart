@@ -14,13 +14,13 @@ abstract class Ads {
   }
 
   /// Sonuç ekranından çıkarken çağrılır; kurallar uygunsa geçiş reklamı gösterir.
-  static Future<void> afterSession(int questionCount) async {
+  static Future<void> afterSession() async {
     final s = AppStore.I;
     if (!supported) return;
     final ok = AdPolicy.canShowInterstitial(
       now: s.now(),
       finishedSessions: s.finishedSessions,
-      lastSessionQuestions: questionCount,
+      questionsSinceAd: s.questionsSinceAd,
       shownToday: s.interstitialsToday,
       lastShown: s.lastInterstitial,
       adFreeUntil: s.adFreeUntil,
@@ -42,7 +42,7 @@ abstract class Ads {
   static Future<void> showPrivacyOptions() => impl.showPrivacyOptions();
 }
 
-/// Liste ve sonuç ekranlarının içine, kaydırılan içeriğin sonuna konan büyük reklam alanı.
+/// Sonuç ekranlarının içine, düğmelerden uzağa konan büyük reklam alanı.
 /// Soru, sınav ve ders okuma ekranlarında KULLANILMAZ. Yüklenmezse hiç yer kaplamaz.
 class InlineAd extends StatelessWidget {
   const InlineAd({super.key});
@@ -63,7 +63,15 @@ Widget _whenAllowed(Widget Function() ad) {
   );
 }
 
-/// Liste ekranlarının altındaki küçük banner. Yüklenmezse hiç yer kaplamaz.
+/// Liste sayfalarının altına sabitlenen banner; `bottomNavigationBar` olarak verilir.
+class AdBar extends StatelessWidget {
+  const AdBar({super.key});
+
+  @override
+  Widget build(BuildContext context) => const SafeArea(top: false, child: BannerSlot());
+}
+
+/// Ekran genişliğine uyan küçük banner. Yüklenmezse hiç yer kaplamaz.
 class BannerSlot extends StatelessWidget {
   const BannerSlot({super.key});
 

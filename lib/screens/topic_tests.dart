@@ -21,6 +21,7 @@ class TopicTestsScreen extends StatelessWidget {
     final all = topicTests(s.bank);
     return Scaffold(
       appBar: AppBar(title: Text(t == null ? 'Konu testleri' : '${t.title} testleri')),
+      bottomNavigationBar: const AdBar(),
       body: SafeArea(
         child: PageWidth(
           child: ListenableBuilder(
@@ -40,16 +41,13 @@ class TopicTestsScreen extends StatelessWidget {
           _TopicPanel(t, all[t]!),
           const SizedBox(height: 12),
         ],
-        const SizedBox(height: 12),
-        const InlineAd(),
       ]);
 
   Widget _tests(BuildContext context, List<TestGroup> groups) => ListView.builder(
         padding: const EdgeInsets.all(16),
-        itemCount: groups.length + 2,
+        itemCount: groups.length + 1,
         itemBuilder: (context, i) {
           if (i == 0) return _Header(groups);
-          if (i == groups.length + 1) return const InlineAd();
           return Padding(padding: const EdgeInsets.only(bottom: 20), child: _Group(groups[i - 1]));
         },
       );

@@ -72,6 +72,7 @@ class DailyScreen extends StatelessWidget {
     final s = AppStore.I;
     return Scaffold(
       appBar: AppBar(title: const Text('Günün sınavı')),
+      bottomNavigationBar: const AdBar(),
       body: SafeArea(
         child: PageWidth(
           child: ListenableBuilder(
@@ -96,8 +97,6 @@ class DailyScreen extends StatelessWidget {
                   'Kaçırdığın günlere dokunup son $dailyWindow günün sınavlarını çözebilirsin.',
                   style: context.t.bodyMedium!.copyWith(color: context.c.onSurfaceVariant),
                 )),
-                const SizedBox(height: 24),
-                side(const InlineAd()),
               ]);
             },
           ),

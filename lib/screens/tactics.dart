@@ -20,6 +20,7 @@ class TacticsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
         appBar: AppBar(title: const Text('Sınav taktikleri')),
+        bottomNavigationBar: const AdBar(),
         body: SafeArea(
           child: PageWidth(
             child: FutureBuilder(
@@ -48,8 +49,6 @@ class TacticsScreen extends StatelessWidget {
                       ],
                     ]),
                   ),
-                  const SizedBox(height: 16),
-                  const InlineAd(),
                 ]);
               },
             ),

@@ -27,13 +27,16 @@ bool get supported =>
 /// Onay alınıp reklam SDK'sı hazır olunca true olur.
 final ready = ValueNotifier(false);
 InterstitialAd? _loaded;
+DateTime? _loadedAt;
+bool _loading = false;
 
 bool _starting = false;
 
 /// Onay bilgisini günceller, gerekirse formu gösterir ve SDK'yı açar. İnternet yoksa sessizce
 /// çıkar; hazır olana kadar yeniden çağrılabilir. Form yalnızca [canShow] izin verirken açılır.
 Future<void> init(bool Function() canShow) async {
-  if (ready.value || _starting) return;
+  if (ready.value) return _loadInterstitial();
+  if (_starting) return;
   _starting = true;
   try {
     final info = ConsentInformation.instance;
@@ -69,29 +72,34 @@ Future<void> _askConsent(bool Function() canShow) {
 
 bool get _foreground => WidgetsBinding.instance.lifecycleState == AppLifecycleState.resumed;
 
+/// Elde taze reklam yoksa yenisini hazırlar. Yüklenen reklam bir saat sonra geçersizleşir.
 void _loadInterstitial() {
+  if (_loadedAt != null && DateTime.now().difference(_loadedAt!) > const Duration(minutes: 50)) {
+    _loaded?.dispose();
+    _loaded = null;
+  }
+  if (_loading || _loaded != null) return;
+  _loading = true;
   InterstitialAd.load(
     adUnitId: _interstitialId,
     request: const AdRequest(),
     adLoadCallback: InterstitialAdLoadCallback(
-      onAdLoaded: (ad) => _loaded = ad,
-      onAdFailedToLoad: (_) => _loaded = null,
+      onAdLoaded: (ad) {
+        _loading = false;
+        _loaded = ad;
+        _loadedAt = DateTime.now();
+      },
+      onAdFailedToLoad: (_) => _loading = false,
     ),
   );
 }
 
 Future<bool> showInterstitial() async {
   if (!ready.value) return false;
+  _loadInterstitial();
   final ad = _loaded;
+  if (ad == null || !_foreground) return false;
   _loaded = null;
-  if (ad == null) {
-    _loadInterstitial();
-    return false;
-  }
-  if (!_foreground) {
-    _loaded = ad;
-    return false;
-  }
   return _show(ad, (c) => ad.fullScreenContentCallback = c, ad.show).whenComplete(_loadInterstitial);
 }
 
@@ -157,11 +165,21 @@ Future<bool> privacyOptionsRequired() async =>
 Future<void> showPrivacyOptions() => ConsentForm.showPrivacyOptionsForm((_) {});
 
 Widget banner({bool large = false}) => ValueListenableBuilder(
-    valueListenable: ready, builder: (_, ok, _) => ok ? _Banner(large) : const SizedBox.shrink());
+    valueListenable: ready, builder: (_, ok, _) => !ok
+        ? const SizedBox.shrink()
+        : large
+            ? const _Banner(null)
+            // Ekran dönünce genişlik değişir; anahtar sayesinde yeni ölçüde reklam yüklenir.
+            : LayoutBuilder(builder: (_, box) {
+                final w = box.maxWidth.truncate();
+                return _Banner(w, key: ValueKey(w));
+              }));
 
 class _Banner extends StatefulWidget {
-  const _Banner(this.large);
-  final bool large;
+  const _Banner(this.width, {super.key});
+
+  /// Boşsa 300x250 kutu, doluysa bu genişliğe uyan şerit.
+  final int? width;
   @override
   State<_Banner> createState() => _BannerState();
 }
@@ -171,16 +189,27 @@ class _BannerState extends State<_Banner> {
   bool loaded = false;
   Timer? retry;
 
+  /// Şeridin yeri baştan ayrılır; reklam gelince liste kayıp parmağın altına reklam girmez.
+  double reserved = 0;
+
   @override
   void initState() {
     super.initState();
     _load();
   }
 
-  void _load() {
+  Future<void> _load({bool reserve = true}) async {
+    var size = AdSize.mediumRectangle;
+    if (widget.width case final w?) {
+      // Yerine önerilen "large" ölçü ekranı fazla kapladığı için bilerek kullanılmıyor.
+      // ignore: deprecated_member_use
+      size = await AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(w) ?? AdSize.banner;
+      if (!mounted) return;
+      if (reserve) setState(() => reserved = size.height.toDouble());
+    }
     ad = BannerAd(
       adUnitId: _bannerId,
-      size: widget.large ? AdSize.mediumRectangle : AdSize.banner,
+      size: size,
       request: const AdRequest(),
       listener: BannerAdListener(
         onAdLoaded: (_) {
@@ -192,8 +221,9 @@ class _BannerState extends State<_Banner> {
           setState(() {
             ad = null;
             loaded = false;
+            reserved = 0;
           });
-          retry = Timer(const Duration(minutes: 2), _load);
+          retry = Timer(const Duration(minutes: 2), () => _load(reserve: false));
         },
       ),
     )..load();
@@ -217,5 +247,5 @@ class _BannerState extends State<_Banner> {
                   width: ad!.size.width.toDouble(),
                   height: ad!.size.height.toDouble(),
                   child: AdWidget(ad: ad!))))
-      : const SizedBox.shrink();
+      : SizedBox(height: reserved == 0 ? 0 : reserved + 14);
 }

@@ -44,7 +44,7 @@ Levha, gösterge, ders ve sorularda tek yerden ara. Soruları ve dersleri telefo
 Günlük hedef koy, son yedi gününü ve deneme sonuçlarını izle, zorlandığın konuları gör, rozet kazan. Yeterince soru çözdüğünde uygulama bir geçme tahmini gösterir. Bu yalnızca bir tahmindir, sonuç garantisi vermez. İstersen günlük hatırlatma açabilir, telefon değiştirirken çalışma kaydını yedekleyip taşıyabilirsin.
 
 REKLAMLAR
-Şerit'in geliri reklamdan gelir. Soru çözerken, sınavda ve ders okurken reklam çıkmaz. Ana sekmelerin altında küçük bir reklam alanı, liste ve sonuç sayfalarının en sonunda bir reklam kutusu bulunur. En az 20 soruluk bir testi bitirip sonuç ekranından çıkarken bazen tam ekran reklam gösterilebilir. İstersen bir reklam izleyip bütün reklamları 24 saat kapatabilirsin.
+Şerit'in geliri reklamdan gelir. Soru çözerken, sınavda ve ders okurken reklam çıkmaz. Ana sekmelerin ve liste sayfalarının altında küçük bir reklam alanı, sonuç sayfalarında bir reklam kutusu bulunur. Test sonucundan çıkarken bazen tam ekran reklam gösterilebilir. İstersen bir reklam izleyip bütün reklamları 24 saat kapatabilirsin.
 
 GİZLİLİK
 Cevapların ve sonuçların cihazında tutulur, geliştiriciye gönderilmez. Reklamlar Google AdMob ile gösterilir; AdMob'un işlediği veriler gizlilik politikasında yazar:

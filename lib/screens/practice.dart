@@ -12,7 +12,7 @@ import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/question_card.dart';
 
-/// Anında geri bildirimli alıştırma. Soru çözülürken reklam gösterilmez; özetin sonunda tek alan vardır.
+/// Anında geri bildirimli alıştırma. Soru çözülürken reklam gösterilmez; özette düğmelerin altında tek alan vardır.
 class PracticeScreen extends StatefulWidget {
   const PracticeScreen({super.key, required this.title, required this.questions, this.onFinished});
   final String title;
@@ -70,7 +70,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
     if (i + 1 >= widget.questions.length) {
       setState(() => done = true);
       widget.onFinished?.call(correct, widget.questions.length);
-      AppStore.I.sessionFinished();
+      AppStore.I.sessionFinished(widget.questions.length);
       return;
     }
     if (scroll.hasClients) scroll.jumpTo(0);
@@ -207,6 +207,8 @@ class _PracticeScreenState extends State<PracticeScreen> {
                 ),
                 const SizedBox(height: 10),
                 OutlinedButton(onPressed: () => _close(context), child: const Text('Bitir')),
+                const SizedBox(height: 36),
+                const InlineAd(),
                 const SectionTitle('Yanlış yaptıkların'),
                 Panel(
                   padding: EdgeInsets.zero,
@@ -219,10 +221,11 @@ class _PracticeScreenState extends State<PracticeScreen> {
                     ],
                   ),
                 ),
-              ] else
+              ] else ...[
                 FilledButton(onPressed: () => _close(context), child: const Text('Bitir')),
-              const SizedBox(height: 36),
-              const InlineAd(),
+                const SizedBox(height: 36),
+                const InlineAd(),
+              ],
             ],
           ),
         ),
@@ -257,7 +260,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
   Future<void> _close(BuildContext context) async {
     if (leaving) return;
     leaving = true;
-    await Ads.afterSession(widget.questions.length);
+    await Ads.afterSession();
     if (context.mounted) Navigator.of(context).pop();
   }
 }

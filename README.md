@@ -26,9 +26,9 @@ Ehliyet teorik sınavına hazırlık uygulaması. Bütün sorular açık, üyeli
 
 Gelir yalnızca reklamdan gelir. Soru, sınav ve ders ekranlarında reklam yoktur.
 
-- Banner yalnızca ana sekmelerin altında, ilk test bittikten sonra görünür.
-- Reklam kutusu yalnızca liste ve sonuç sayfalarının en sonunda durur.
-- Geçiş reklamı yalnızca sonuç ekranından çıkarken gösterilebilir. İlk 3 testte ve 20 sorudan kısa testlerde çıkmaz. İki reklam arasında en az 12 dakika olur, günde en çok 4 kez gösterilir.
+- Banner ana sekmelerin ve liste sayfalarının altında, ilk test bittikten sonra görünür.
+- Reklam kutusu yalnızca sonuç sayfalarında, düğmelerin altında durur.
+- Geçiş reklamı yalnızca sonuç ekranından çıkarken gösterilebilir. İlk 3 testte çıkmaz. İki reklam arasında en az 20 soru ve 8 dakika olur, günde en çok 6 kez gösterilir.
 - İsteyen bir ödüllü reklam izleyip bütün reklamları 24 saat kapatabilir.
 
 Sınırlar [`lib/core/ad_policy.dart`](lib/core/ad_policy.dart) içindedir ve testlerle denetlenir. Web sürümünde reklam yoktur.
