@@ -6,7 +6,8 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
-// Yayın imzası: android/key.properties (depoya eklenmez). Yoksa debug anahtarı kullanılır.
+// Yayın imzası: android/key.properties (depoya eklenmez). Yoksa APK debug anahtarıyla
+// imzalanır (depoyu klonlayanlar deneyebilsin), mağaza paketi (AAB) ise hiç üretilmez.
 val keyProps = Properties().apply {
     val f = rootProject.file("key.properties")
     if (f.exists()) f.inputStream().use { load(it) }
@@ -57,6 +58,13 @@ android {
 kotlin {
     compilerOptions {
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+    }
+}
+
+// Play'e yanlış imzalı paket çıkmasın diye bundleRelease imza anahtarı olmadan durur.
+gradle.taskGraph.whenReady {
+    if (hasTask(":app:bundleRelease") && !keyProps.containsKey("storeFile")) {
+        throw GradleException("AAB için android/key.properties gerekli. Bkz. docs/play/yayin-rehberi.md")
     }
 }
 

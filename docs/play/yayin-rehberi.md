@@ -116,7 +116,7 @@ Dosya: `build/app/outputs/bundle/release/app-release.aab`
 
 Yüklemeden önce kontrol et:
 
-- `key.properties` içinde `storeFile` satırı var. Yoksa paket hata ayıklama anahtarıyla imzalanır ve Play reddeder.
+- `key.properties` içinde `storeFile` satırı var. Yoksa AAB derlemesi hata verip durur.
 - `admobAppId` ile üç reklam birimi aynı AdMob uygulamasına ait. Birini unutursan o alan uyarı vermeden test kimliğiyle derlenir.
 - Hedef API düzeyi 36 veya üstü. 31 Ağustos 2026'dan beri yeni uygulamalarda şart. Projedeki Flutter sürümünün varsayılanı 36.
 
