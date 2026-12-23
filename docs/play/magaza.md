@@ -17,7 +17,7 @@ Ehliyet teorik sınavına hazırlık: sorular, denemeler, levhalar ve kavşaklar
 ## Uzun açıklama
 
 ```uzun
-Şerit, ehliyet teorik sınavına telefonundan hazırlanman için yapılmış bağımsız bir çalışma uygulamasıdır. 2100'den fazla sorunun hepsinde açıklama var. Soruların, derslerin ve denemelerin tamamı herkese açıktır. Üyelik, abonelik ya da ücretli bölüm yoktur. Çalışmak için internet gerekmez.
+Şerit, ehliyet teorik sınavına telefonundan hazırlanman için yapılmış bağımsız bir çalışma uygulamasıdır. 4100'den fazla sorunun hepsinde açıklama var. Soruların, derslerin ve denemelerin tamamı herkese açıktır. Üyelik, abonelik ya da ücretli bölüm yoktur. Çalışmak için internet gerekmez.
 
 RESMÎ UYGULAMA DEĞİLDİR
 Şerit hiçbir devlet kurumunu temsil etmez. Millî Eğitim Bakanlığı veya başka bir resmî kurumla bağlantısı yoktur. Sorular özgündür, gerçek sınav soruları değildir. Uygulama üzerinden sınav başvurusu yapılamaz, randevu alınamaz ve resmî sonuç öğrenilemez.

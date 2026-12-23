@@ -10,7 +10,7 @@ Ehliyet teorik sınavına hazırlık uygulaması. Bütün sorular açık, üyeli
 
 ## Özellikler
 
-- 2107 açıklamalı soru: trafik 807 (102 hareketli sahne), ilk yardım 405, araç tekniği 367, trafik adabı 250, levha 278
+- 4163 açıklamalı soru: trafik 1622 (102 hareketli sahne), ilk yardım 924, araç tekniği 826, trafik adabı 513, levha 278
 - 54 kısa ders, "önce öğren sonra çöz" akışı ve 10 soruluk konu testleri
 - Sınavla aynı dağılımda denemeler: 50 soru, 45 dakika, geçme notu 70. 30 sabit deneme, her gün yeni bir sınav, her seferinde yeni deneme ve 20 soruluk mini sınav
 - Her soruda açıklama, yanlışları tekrar çözme ve favoriler

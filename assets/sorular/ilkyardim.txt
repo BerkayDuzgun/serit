@@ -378,12 +378,12 @@
 ! Turnike son çaredir. Doğrudan bası ve basınçlı bandaj yetmediğinde, uzuv kopmasında ya da tek ilk yardımcının çok sayıda yaralıyla ilgilenmesi gerektiğinde uygulanır.
 
 @ iy048 kanama
-? Turnike uygulamasında kullanılacak malzemenin genişliği en az kaç cm olmalıdır?
-+ 8 - 10
-- 1 - 2
-- 3 - 4
-- 20 - 25
-! İp ve tel gibi ince malzemeler dokuyu keser. Ders kitaplarındaki ölçü en az 8-10 cm'dir; güncel eğitim sunumlarında 5-10 cm olarak da geçer.
+? Turnike yapılacak kumaş şeridin genişliği aşağıdakilerden hangisi olabilir?
++ 10 cm
+- 1 cm
+- 2 cm
+- 3 cm
+! Dar malzeme basıncı ince bir çizgide toplayıp dokuyu keser. Güncel eğitimde en az 5-10 cm genişliğinde, esnemeyen bir kumaş istenir.
 
 @ iy049 kanama
 ? Turnike uygulanan yaralıda mutlaka ne yapılmalıdır?
@@ -434,12 +434,12 @@
 ! Şokta kan basıncı düşer, nabız hızlanıp zayıflar, cilt soluk, soğuk ve nemli olur.
 
 @ iy055 sok
-? Şok pozisyonunda kazazedenin ayakları yaklaşık kaç cm yukarı kaldırılır?
-+ 30
-- 5
-- 70
-- 100
-! Sırtüstü yatırılıp ayaklar yaklaşık 30 cm kaldırılarak kanın hayati organlara gitmesi sağlanır ve üzeri örtülür. Bacak, kalça veya omurga yaralanması varsa ayaklar kaldırılmaz.
+? Şok pozisyonu nasıl verilir?
++ Kişi sırtüstü yatırılıp ayakları yükseltilerek
+- Kişi yüzüstü yatırılıp başı yana çevrilerek
+- Kişi oturtulup başı dizlerine doğru eğilerek
+- Kişi sırtüstü yatırılıp başı yükseltilerek
+! Bacakların yükseltilmesi (güncel eğitimde 30-60 derece) kanın hayati organlara dönmesine yardım eder, kişinin üzeri de örtülür. Göğüs, bacak, kalça veya omurga yaralanmasında ve kalp krizi şüphesinde ayaklar kaldırılmaz.
 
 @ iy056 sok
 ? Kan kaybına bağlı gelişen şok hangisidir?
@@ -459,7 +459,7 @@
 
 @ iy058 bilinc
 ? Bayılacağını hisseden bir kişiye ne yapılmalıdır?
-+ Sırtüstü yatırılıp ayakları 30 cm kaldırılır, sıkan giysileri gevşetilir
++ Sırtüstü yatırılıp ayakları yükseltilir, sıkan giysileri gevşetilir
 - Ayakta tutulup yürütülür
 - Yüzüne tokat atılır
 - Soğan koklatılıp kahve içirilir
@@ -562,20 +562,20 @@
 ! Omurilik zarar görürse felç oluşabilir. Hayati tehlike yoksa sağlık ekibi beklenir.
 
 @ iy071 kirik
-? Trafik kazasında boyun omurlarını korumak için en uygun malzeme hangisidir?
-+ Boyunluk
-- Üçgen sargı
-- Elastik bandaj
-- Turnike
-! Boyunluk, boyun omurlarını sabitleyip baş hareketini sınırlar.
+? Boyun yaralanması düşünülen, bilinci açık kazazedenin gömlek yakası boynunu sıkıyor. İlk yardımcı ne yapmalıdır?
++ Başı ve boynu oynatmadan yakayı gevşetmelidir
+- Başı öne eğerek gömleği çıkarmalıdır
+- Kişiyi oturtup yakayı arkadan çekmelidir
+- Boynu desteklesin diye yakayı sıkmalıdır
+! Sıkan giysi gevşetilir, ancak boynun oynaması omuriliğe zarar verebilir. Güncel eğitimde ilk yardımcının boyunluk takmaması, başı ve boynu sabit tutması istenir.
 
 @ iy072 yara
-? Delici göğüs yaralanmasında yara üzeri nasıl kapatılır?
-+ Hava geçirmeyen bir malzeme üç kenarı yapıştırılıp bir kenarı açık bırakılarak
-- Dört kenarı tamamen yapıştırılarak
-- Yaranın içine pamuk doldurularak
-- Hiç kapatılmadan sıcak su dökülerek
-! Açık bırakılan kenar valf görevi görür: nefes verirken hava çıkar, alırken içeri girmez. Yara asla dört kenarından kapatılmaz; güncel eğitimde yaranın açık bırakılabileceği de belirtilir.
+? Delici göğüs yaralanmasında aşağıdakilerden hangisi yapılmamalıdır?
++ Yaranın dört kenarından hava çıkamayacak biçimde kapatılması
+- Yaralının yarı oturur duruma getirilmesi
+- Kanama varsa temiz bezle bası uygulanması
+- Yaralının solunumunun sürekli izlenmesi
+! Göğüste biriken hava dışarı çıkamazsa akciğer söner ve solunum daha da güçleşir. Güncel eğitimde yara açık bırakılır veya gerekiyorsa hava geçişini engellemeyen temiz bir bezle örtülür.
 
 @ iy073 yara
 ? Delici karın yaralanmasında dışarı çıkan organlar için ne yapılmalıdır?

@@ -674,18 +674,18 @@ subs: kanama
 ## Dış kanamada
 - Bezle bastır. Bez ıslanırsa kaldırma, üstüne ikincisini koy.
 - Turnike son çaredir: uzuv koptuysa veya kanama baskıyla durmuyorsa.
-- Turnike 8-10 cm genişlikte olur. Saatini yaz, üzerini örtme.
+- Turnike en az 5-10 cm genişlikte, esnemeyen kumaştan olur. Saatini yaz, üzerini örtme.
 - Kopan parça su geçirmez torbaya, torba da buzlu suya konur. Buz parçaya değmez.
 ## Şok
 - Belirti: hızlı ve zayıf nabız, soğuk-nemli-soluk cilt.
-- Sırtüstü yatır, ayakları 30 cm kaldır, üzerini ört.
+- Sırtüstü yatır, ayakları 30-60 derece kaldır, üzerini ört.
 - Bacak, kalça veya omurga yaralanması varsa ayakları kaldırma.
 ## Pozisyonlar
 - Bilinç kapalı, solunum var: koma (yan) pozisyonu
 - Kalp krizi şüphesi: yarı oturur
 - Burun kanaması: oturur, baş hafif öne, burun kanatları sıkılı
 ## Ağır yaralanmalar
-- Göğüs: açık yarayı hava geçirmez malzemeyle üç kenarından kapat, yarı oturt.
+- Göğüs: açık yarayı hava çıkamayacak biçimde kapatma, yarı oturt.
 - Karın: dışarı çıkan organı içeri itme, nemli temiz bezle ört, bacakları bük.
 - Baş ve omurga: baş, boyun ve gövdeyi aynı hizada tut, oynatma. Kulak veya burundan sıvı gelmesi kafa yaralanmasını düşündürür.
 ! Batan cismi çıkarma, sabitle. İç kanama şüphesinde ağızdan hiçbir şey verme.
@@ -704,7 +704,7 @@ Hayati organlara yeterince kan gitmemesidir. Tedavi edilmezse ölüme götürür
 - Anafilaktik: ağır alerji
 - Toksik: zehirlenme, mikrop
 ## Şok pozisyonu
-- Sırtüstü yatır, ayaklarını yaklaşık 30 cm kaldır, üzerini ört.
+- Sırtüstü yatır, ayaklarını 30-60 derece kaldır, üzerini ört.
 - Kanama varsa durdur, 112'yi ara, yanından ayrılma.
 - Ağızdan bir şey verme.
 ## Ayaklar ne zaman kaldırılmaz?
@@ -724,7 +724,7 @@ subs: yara
 - Durmayan kanama
 - Batmış cisim: çıkarılmaz, sabitlenir
 ## Delici göğüs yarası
-- Yara, hava geçirmeyen malzemeyle üç kenarından kapatılır, bir kenarı açık bırakılır.
+- Yara açık bırakılır veya gerekiyorsa hava geçişini engellemeyen temiz bezle örtülür. Eski kitaplarda bir kenarı açık bırakılan örtü anlatılır.
 - Yarı oturur pozisyon verilir, solunumu izlenir.
 ## Delici karın yarası
 - Dışarı çıkan organ içeri itilmez, nemli temiz bezle örtülür.
@@ -733,7 +733,7 @@ subs: yara
 - Kökünden tutulmaz, ovulmaz. Sütün içinde diş hekimine götürülür.
 ## Ezilme
 - Uzun süre ezilen uzuvda dışarıdan yara görünmese de kişi hastaneye ulaştırılır.
-! Göğüs yarasında üç kenar kapatılır, dört değil. Açık kenar havanın çıkmasını sağlar.
+! Göğüs yarası dört kenarından sıkıca kapatılmaz. İçeride biriken hava dışarı çıkabilmelidir.
 
 @ d_yanik ilkyardim 3 Yanık, kırık ve zehirlenme
 subs: yanik
@@ -774,7 +774,7 @@ subs: kirik
 - Köprücük kemiği: kol askıya alınır, gövdeye sabitlenir
 - Uyluk: koltuk altından ayak bileğine uzanan sert malzeme
 - Tek bacak, malzeme yoksa: araya yumuşak malzeme konup sağlam bacağa bağlanır
-- Boyun: boyunluk
+- Boyun: başı ve boynu elle sabit tut, boyunluk takma
 ## Burkulmada
 - Dinlendir, soğuk uygula, bandajla, yukarı kaldır.
 - Buzu beze sar ve 20 dakikadan uzun tutma. Masaj yapma.

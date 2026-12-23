@@ -1,0 +1,4154 @@
+# İLK YARDIM BİLGİSİ 3
+# Biçim: CONTRIBUTING.md
+
+@ iy601 temel
+? Acil tedaviyi ilk yardımdan ayıran temel özellik hangisidir?
++ Sağlık personelince tıbbi donanımla yapılması
+- Olay yerinde bulunan malzemelerle uygulanması
+- Yalnızca trafik kazası geçirenlere yapılması
+- Eğitim almış her vatandaşın uygulayabilmesi
+! Acil tedavi tıbbi yetki, ilaç ve donanım ister. İlk yardım ise eğitimli kişinin eldeki malzemelerle yaptığı ilaçsız uygulamadır.
+
+@ iy602 temel
+? Kazaya ilk ulaşan sürücü çevreyi gözden geçiriyor, olası tehlikeleri belirleyip önlem alıyor. Bu, ilk yardımın hangi temel uygulamasıdır?
++ Koruma
+- Bildirme
+- Kurtarma
+- Tedavi etme
+! Koruma, olay yerinin değerlendirilip güvenli hâle getirilmesidir ve kazanın büyümesini önler.
+
+@ iy603 temel
+? Aşağıdakilerden hangisi ilk yardımın "kurtarma" aşamasında yapılan bir uygulamadır?
++ Kanayan yaraya temiz bezle bastırmak
+- Kaza yerinin arkasına reflektör koymak
+- 112'ye yaralı sayısını ve yeri söylemek
+- Kazalı aracın kontağını kapatmak
+! Kurtarma, yaralıya doğrudan müdahale edilen aşamadır. Reflektör ve kontak koruma, 112'yi aramak ise bildirmedir.
+
+@ iy604 temel
+? Resmî tanıma göre "ilk yardımcı" kimdir?
++ İlk yardım eğitimi alıp yetki belgesi olan kişi
+- Olay yerine diğerlerinden önce ulaşan kişi
+- Ambulansta görev yapan sağlık personeli
+- Yaralıyı kendi aracıyla hastaneye götüren kişi
+! İlk yardımcı, belirlenen standartlara uygun eğitim almış ve ilk yardımcı yetki belgesine sahip kişidir.
+
+@ iy605 temel
+? Yaralının yakını bağırarak ilk yardımcının işine karışmaktadır. En uygun davranış hangisidir?
++ Sakince basit bir görev verip onu oyalamak
+- İlk yardımı bırakıp onunla tartışmaya girmek
+- Yaralıya müdahaleyi tamamen ona bırakmak
+- Onu sakinleştirmek için yaralının yanından ayrılmak
+! Ambulansı karşılamak gibi bir görev, kişinin paniğini azaltır ve ilk yardımın kesintisiz sürmesini sağlar.
+
+@ iy606 temel
+? Yolda bilinci kapalı bir yaralı bulunuyor ve yanında yakını yoktur. İlk yardım için izin konusunda hangisi doğrudur?
++ İzin verilmiş kabul edilip ilk yardıma başlanır
+- Yakınlarından biri gelene kadar müdahale edilmez
+- Olay yerine polis gelip izin verene kadar beklenir
+- Çevredeki iki kişiden yazılı onay alınarak başlanır
+! Yanıt veremeyen kişinin hayatını korumak için rızası olduğu varsayılır. İzin beklemek zaman kaybettirir.
+
+@ iy607 temel
+? Tehlike bulunmayan bir kaza yerinde ağır yaralının yerinden oynatılmamasının asıl nedeni nedir?
++ Var olan yaralanmaların ağırlaşabilmesi
+- Kaza tutanağının geçersiz sayılabilmesi
+- Ambulansın olay yerini bulmakta zorlanması
+- Yaralının vücut sıcaklığının hızla yükselmesi
+! Hareket, özellikle omurga yaralanması ve kırıklarda ek hasara yol açabilir. Zorunluluk yoksa yaralı bulunduğu yerde bekletilir.
+
+@ iy608 temel
+? İlk yardımcının sakin ve kararlı davranması olay yerinde hangi etkiyi yapar?
++ Yaralının ve çevredekilerin paniğini azaltır
+- Yaralının tıbbi tedavi ihtiyacını ortadan kaldırır
+- 112'yi arama zorunluluğunu ortadan kaldırır
+- Olay yerinde önlem alma gereğini azaltır
+! Sakin davranış güven verir ve uygulamaların doğru sırayla yapılmasını kolaylaştırır.
+
+@ iy609 temel
+? Üç aracın karıştığı bir kazada yaralı sayısını 112'ye bildirmek neden önemlidir?
++ Yeterli sayıda ekip gönderilebilmesi için
+- Kazada kusurlu sürücünün belirlenmesi için
+- Araçların sigorta işlemlerinin başlatılması için
+- Yaralıların kimlik bilgilerinin doğrulanması için
+! Merkez, yönlendireceği ambulans ve ekip sayısını yaralı sayısına göre planlar.
+
+@ iy610 temel
+? Kazada bir yolcu ezilen kapının arasında sıkışmıştır. 112'ye bu durumun ayrıca söylenmesi ne sağlar?
++ Kurtarma ekibinin de yönlendirilmesini
+- Ambulansın olay yerine çağrılmamasını
+- Yolcunun telefonla tedavi edilmesini
+- Diğer yaralıların önceliğinin düşmesini
+! Sıkışma özel donanım gerektirir. Merkez bu bilgiyle ambulansın yanında kurtarma ekibini de gönderir.
+
+@ iy611 temel
+? Kazada yaralılar vardır ve araçlardan biri yanmaya başlamıştır. Hem ambulans hem itfaiye için nasıl haber verilmelidir?
++ 112 aranıp iki durum da bildirilmelidir
+- Önce belediye, sonra en yakın hastane aranmalıdır
+- Yalnız sigorta şirketinin yardım hattı aranmalıdır
+- Ambulans için 112, itfaiye için 114 aranmalıdır
+! Sağlık, itfaiye, polis ve jandarma çağrıları tek numara olan 112'de toplanmıştır.
+
+@ iy612 temel
+? Şehir içinde sokağın adını bilmeyen kişi olay yerini 112'ye nasıl anlatmalıdır?
++ Yakındaki cadde ya da bilinen bir yeri söyleyerek
+- Aracının plakasını ve rengini tekrar tekrar söyleyerek
+- Evden kaçta çıktığını ve nereye gittiğini anlatarak
+- Yaralının evinin bulunduğu ilçe ve mahalleyi vererek
+! Bilinen bir cadde, okul veya cami gibi nokta ekibin yeri hızlı bulmasını sağlar.
+
+@ iy613 temel
+? Bir kişinin durumunun 112'yi aramayı gerektirecek kadar ciddi olup olmadığına karar verilemiyor. Ne yapılmalıdır?
++ Şüphe varsa beklemeden 112 aranmalıdır
+- Belirtiler bir saat sürerse 112 aranmalıdır
+- Önce aile hekiminden randevu alınmalıdır
+- Kişi kendisi isteyene kadar beklenmelidir
+! Durumun hayatı tehdit edip etmediği şüpheliyse 112 aranır. Değerlendirmeyi merkezdeki görevli yapar.
+
+@ iy614 temel
+? Aşağıdaki durumlardan hangisi tek başına 112'nin aranmasını gerektirmez?
++ Parmak ucundaki küçük ve kanaması durmuş sıyrık
+- Dinlenmekle geçmeyen belirgin nefes darlığı
+- Bir gözde aniden ortaya çıkan görme kaybı
+- Bastırmaya rağmen durmayan bacak kanaması
+! Küçük sıyrıkta temizlik ve örtme yeterlidir. Diğerleri yaşamı veya organı tehdit edebilen acil durumlardır.
+
+@ iy615 temel
+? Aşağıdaki düşmelerden hangisi ciddi yaralanma düşündürür ve 112'nin aranmasını gerektirir?
++ Boyunun üç katından yüksek bir yerden düşme
+- Kaldırımda takılıp elleri üzerine düşme
+- Yatakta dönerken yumuşak halıya düşme
+- Parkta otururken yan tarafa devrilme
+! Kişinin boyunun üç katından yüksek yerden düşmesi, dışarıdan iyi görünse bile ağır yaralanma belirtisi sayılır.
+
+@ iy616 temel
+? İlk yardımcı kanayan bir yaralıya dokunmadan önce neden eldiven giyer?
++ Kanla bulaşan hastalıklardan iki tarafı da korumak için
+- Yaralının derisini ısıtıp kanamayı hızla durdurmak için
+- Yaraya bastırırken daha az kuvvet harcamak için
+- Yaralının kan grubunun karışmasını önlemek için
+! Kan ve vücut sıvıları hastalık bulaştırabilir. Eldiven hem ilk yardımcıyı hem yaralıyı korur.
+
+@ iy617 temel
+? Kanayan bir yaralıya eldivenle yardım eden kişi ikinci yaralıya geçecektir. Çantada başka eldiven vardır. Ne yapmalıdır?
++ Yeni bir eldiven takmalıdır
+- Aynı eldivenle devam etmelidir
+- Eldivenin üzerini mendille silmelidir
+- Eldiveni çıkarıp çıplak elle dokunmalıdır
+! Kanlı eldiven, ilk yaralının kanındaki mikropları ikinci yaralıya taşıyabilir. Her yaralı için temiz eldiven kullanılır.
+
+@ iy618 temel
+? Kana bulaşmış tek kullanımlık eldiven nasıl çıkarılmalıdır?
++ Dış yüzüne çıplak elle dokunmadan, ters çevrilerek
+- Parmak uçlarından ağız yardımıyla çekilerek
+- Dış yüzü önce çıplak elle silinip düzeltilerek
+- İki eldiven birden parmak uçlarından silkelenerek
+! Kirli yüz içeride kalacak biçimde çıkarılan eldiven, kanın ele ve çevreye bulaşmasını önler.
+
+@ iy619 temel
+? Bir evin kapısından yoğun gaz kokusu geliyor. 112 nereden aranmalıdır?
++ Evden uzaklaşıp açık havadan
+- Kokunun en yoğun olduğu odadan
+- Gaz vanasının hemen yanından
+- Binanın asansöründen veya bodrumundan
+! Gazlı ortamda telefon dâhil kıvılcım çıkarabilecek araçlar kullanılmaz. Ayrıca arayan kişi gazdan etkilenmemelidir.
+
+@ iy620 temel
+? Yaralıların görüntüsünü çekip paylaşan birini gören ilk yardımcının uygun davranışı hangisidir?
++ Çekimi durdurmasını isteyip yaralının mahremiyetini korumak
+- Çekimi rahat yapabilmesi için yaralının üzerini açmak
+- Yaralıdan kameraya kazayı ayrıntılarıyla anlatmasını istemek
+- İlk yardıma ara verip görüntüleri kendi telefonuna istemek
+! Yaralının özel hayatına saygı ilk yardımcının sorumluluğudur. Çekim yapanlar yardımı da güçleştirir.
+
+@ iy621 temel
+? İlk yardımcı, yaralı ve olayla ilgili gözlemlerini neden kaydetmelidir?
++ Sağlık ekibine doğru bilgi aktarabilmek için
+- Yaralıya verilecek ilacı kendisi seçebilmek için
+- Kazadaki kusur oranını kendisi belirlemek için
+- Yaptığı yardımın karşılığını isteyebilmek için
+! Saat, belirti ve yapılan uygulamaların kaydı, ekibin durumu hızlı kavramasını ve doğru karar vermesini sağlar.
+
+@ iy622 temel
+? Bacağı ağır yaralanan bilinci açık kişi "Bana ne oldu?" diye soruyor. Nasıl yanıt verilmelidir?
++ Durumu kısa, sakin ve doğru biçimde açıklayarak
+- Hiçbir şeyi olmadığını söyleyip konuyu kapatarak
+- En kötü olasılıkları ayrıntılarıyla sıralayarak
+- Soruyu duymazdan gelip çevredekilerle konuşarak
+! Yaralıya ne olduğu ve ne yapılacağı sakin bir dille açıklanır. Yalan söylemek ya da korkutmak güveni bozar.
+
+@ iy623 temel
+? İlk yardımcının yaralıya adıyla hitap etmesinin yararı hangisidir?
++ Güven duygusunu artırıp iletişimi kolaylaştırması
+- Yaralının ağrı duymasını tamamen engellemesi
+- Yaralının kimlik kontrolünün yerine geçmesi
+- Yaralının uyuyakalmasını kolaylaştırması
+! Adla hitap yaralıyı rahatlatır, iş birliğini artırır. Verdiği yanıtlar bilincini izlemeye de yardımcı olur.
+
+@ iy624 temel
+? Çevredekiler, ilk yardımcıdan eğitiminde öğrenmediği bir uygulamayı yapmasını ısrarla istiyor. İlk yardımcı ne yapmalıdır?
++ Yalnız bildiği uygulamaları sürdürmelidir
+- İsteyenlerden birinin tarifiyle uygulamalıdır
+- Çoğunluk istiyorsa bir kez denemelidir
+- Yaralıya sormadan hızla uygulamalıdır
+! İlk yardımın temel ilkesi zarar vermemektir. İlk yardımcı eğitiminin sınırları dışına çıkmaz.
+
+@ iy625 temel
+? Depremde ağır hasar görmüş bir binadan ses geliyor. Eğitimli bir kurtarma ekibi henüz ulaşmamıştır. En uygun davranış hangisidir?
++ Binaya girmeden ses gelen yeri 112'ye bildirmek
+- Yıkıntının üzerine çıkıp ağır parçaları kaldırmak
+- Hasarlı merdivenden hızla sesin geldiği kata çıkmak
+- Binaya kalabalık bir grupla aynı anda girmek
+! Hasarlı bina artçı sarsıntıda çökebilir. İlk yardımcı kendi güvenliğini koruyup yeri tam olarak bildirmelidir.
+
+@ iy626 temel
+? Geniş alanı etkileyen afetlerde ilk yardım bilen kişilerin önemi neden artar?
++ Sağlık ekiplerinin her yere hemen yetişememesinden
+- Afetlerde hastanelerin yaralı kabul etmemesinden
+- Afetlerde 112'nin aranmasının yasak olmasından
+- Afet yaralanmalarının tedavi gerektirmemesinden
+! Afette aynı anda çok sayıda çağrı olur ve ekipler gecikebilir. Arada yapılan doğru ilk yardım hayat kurtarır.
+
+@ iy627 temel
+? Derede akıntıya kapılan birini gören, yüzme bilmeyen sürücü kıyıdadır. Doğru davranış hangisidir?
++ İp ya da uzun bir dal uzatıp 112'yi aramak
+- Ayakkabılarını çıkarıp hemen suya atlamak
+- Kıyıdakilerle el ele tutuşup akıntıya girmek
+- Kişi yorulup kıyıya sürüklenene dek beklemek
+! Suya giren kişi ikinci kazazede olabilir. Kıyıdan tutunacak bir şey uzatmak daha güvenlidir.
+
+@ iy628 temel
+? Gece yol kenarındaki yaralıya yardım edecek sürücünün reflektörlü yelek giymesinin amacı nedir?
++ Diğer sürücüler tarafından kolay fark edilmek
+- Yaralının kendisini görevli sanmasını sağlamak
+- Yaralıyı soğuktan ve rüzgârdan koruyabilmek
+- Kan bulaşmasına karşı tam koruma sağlamak
+! Reflektörlü yelek araç farlarını yansıtır ve yol kenarındaki kişinin çarpılma riskini azaltır.
+
+@ iy629 temel
+? Yaralılı kazaya yardım için duran sürücü kendi aracını nasıl bırakmalıdır?
++ Trafiği tehlikeye atmayan yerde, dörtlüleri yakarak
+- Karşı yönden gelenleri durduracak biçimde enine
+- Işıkları söndürülmüş olarak yaralının hemen önünde
+- Ambulansın geçeceği yolu kapatacak şekilde ortada
+! Yardım aracı yeni bir kazaya neden olmamalı ve ambulansın yaklaşmasını engellememelidir.
+
+@ iy630 temel
+? İlk yardım çantasındaki makas kaza yerinde en çok hangi amaçla kullanılır?
++ Yarayı görmek için giysiyi kesmek
+- Yaraya saplanan camı yerinden oynatmak
+- Yara kenarındaki deriyi düzeltmek
+- Yanıktaki su kabarcıklarını açmak
+! Giysiyi kesmek, yaralıyı fazla hareket ettirmeden yaraya ulaşmayı sağlar. Diğerleri yaraya zarar verir.
+
+@ iy631 temel
+? İlk yardım çantasındaki flasterin asıl kullanım amacı nedir?
++ Sargı ve gazlı bezi yerinde tutturmak
+- Açık yarayı doğrudan temizlemek
+- Kırık kemiği tek başına sabitlemek
+- Vücut sıcaklığını korumak
+! Flaster yapışkan bir tespit şerididir, yara üzerine konan malzemenin kaymasını önler.
+
+@ iy632 temel
+? Aşağıdakilerden hangisi ilk yardımcının görevi değildir?
++ Yaralıya tıbbi teşhis koymak
+- Yaralının endişesini azaltmak
+- Olay yerinde önlem almak
+- Yardım çağrılmasını sağlamak
+! Teşhis ve tedavi hekimin işidir. İlk yardımcı belirtileri gözler, gereken uygulamayı yapar ve ekibe bilgi verir.
+
+@ iy633 temel
+? 112'yi arayıp bilgi veren kişi, konuşma bittikten sonra telefonunu neden açık ve ulaşılabilir tutmalıdır?
++ Görevliler ek bilgi için geri arayabileceğinden
+- Kapanan telefon ambulansın iptaline yol açacağından
+- Yakınlarına kazayı canlı olarak anlatabilmek için
+- Konuşma ücreti ancak bu şekilde hesaplanacağından
+! Ekip yeri bulamazsa ya da yaralının durumunu sormak isterse arayan numaraya ulaşmaya çalışır.
+
+@ iy634 temel
+? Türkçe bilmeyen, bilinci açık bir turist kazada yaralanmıştır. İlk yardımcı nasıl iletişim kurmalıdır?
++ Sakin sesle ve el işaretleriyle ne yapacağını göstererek
+- Dilini bilen biri gelene kadar yanına hiç yaklaşmayarak
+- Türkçe sözleri giderek daha yüksek sesle tekrarlayarak
+- Anlamayacağı için hiçbir şey belirtmeden dokunarak
+! İşaret ve sakin ses tonu niyeti anlatır, izin almayı sağlar. Açıklama yapmadan dokunmak korkutur.
+
+@ iy635 temel
+? Otoyolda aracıyla kaza yapan, yaralanmamış yolcular yardım gelene kadar nerede beklemelidir?
++ Bariyerin dışında, trafikten uzakta
+- Kazalı aracın arka koltuğunda
+- Emniyet şeridinde, aracın önünde
+- Reflektörle aracın arasında ayakta
+! Kaza yerinde duran araca yeni çarpmalar olabilir. En güvenlisi yolun dışında beklemektir.
+
+@ iy636 temel
+? Yaralının yanındaki zemin cam kırıklarıyla kaplıdır. İlk yardımcı diz çökmeden önce ne yapmalıdır?
++ Camları uzaklaştırmalı veya üzerine kalın örtü sermelidir
+- Yaralıyı camların üzerinden kendine doğru çekmelidir
+- Camları çıplak eliyle hızla toplayıp cebine koymalıdır
+- Yaralıya ayakta, uzaktan müdahale etmeye çalışmalıdır
+! İlk yardımcı yaralanırsa yardım edemez. Basit bir önlem hem onu hem yaralıyı kesiklerden korur.
+
+@ iy637 temel
+? Kazadan sonra çevresine saldıran, elinde kesici alet bulunan yaralıya nasıl yaklaşılmalıdır?
++ Güvenli mesafede kalıp 112'ye durumu bildirerek
+- Arkasından sessizce yaklaşıp kollarını tutarak
+- Yüksek sesle bağırıp aleti bırakmaya zorlayarak
+- Kalabalıkla birlikte etrafını sarıp yere yatırarak
+! Şiddet tehlikesi de olay yeri güvenliğini bozar. Güvenlik sağlanmadan müdahale edilmez.
+
+@ iy638 temel
+? Yanan bir binadan yürüyebilen yaralıyla çıkılırken asansör neden kullanılmaz?
++ Durabilir ve içine duman dolabilir
+- Yaralının ağırlığını taşıyamaz
+- Yangını söndüren suyu engeller
+- Kanamayı hızlandıran sarsıntı yapar
+! Yangında elektrik kesilirse asansör katta kalır ve kabin dumanla dolar. Merdiven kullanılmalıdır.
+
+@ iy639 temel
+? Solunumu durmuş birine yaşam desteği uygulanması ilk yardımın öncelikle hangi amacına yöneliktir?
++ Hayatı korumaya
+- Ağrıyı azaltmaya
+- Hastalığı teşhise
+- Yara izini önlemeye
+! Solunum ve dolaşım durduğunda ölüm dakikalar içinde gelir. Bu nedenle hedef yaşamı sürdürmektir.
+
+@ iy640 temel
+? Kazaya uğrayan kamyonetten yere sızan sıvının ne olduğu bilinmiyor. İlk yardımcı nasıl davranmalıdır?
++ Sıvıya dokunmadan uzak durup 112'ye bildirmelidir
+- Sıvıyı koklayıp ne olduğunu anlamaya çalışmalıdır
+- Sıvının üzerine su döküp yola yayılmasını sağlamalıdır
+- Çıplak elle bez bastırıp sızıntıyı durdurmalıdır
+! Bilinmeyen sıvı yanıcı, zehirli ya da yakıcı olabilir. Koklamak ve dokunmak zehirlenmeye yol açabilir.
+
+@ iy641 temel
+? Kazada yaralananlar arasında sürücünün yakın arkadaşı da vardır. İlk yardımda öncelik neye göre belirlenir?
++ Yaralanmanın ciddiyetine
+- Yakınlık derecesine
+- Yaralının yaşça büyüklüğüne
+- Yardım isteme sırasına
+! Önce hayati tehlikesi olana yardım edilir. Tanıdık olmak ya da önce seslenmek öncelik nedeni değildir.
+
+@ iy642 temel
+? Aşağıdaki davranışlardan hangisi 112 ile yapılan görüşmede yanlıştır?
++ Soruların gereksiz olduğunu söyleyip yanıtlamamak
+- Arayan kişinin adını ve numarasını bildirmek
+- Yaralının soluk alıp almadığını söylemek
+- Olayın nasıl gerçekleştiğini kısaca anlatmak
+! Görevlinin soruları doğru ekibi göndermek ve yönlendirme yapmak içindir.
+
+@ iy643 temel
+? Yangın sürerken binadan çıkmayı başaran biri, içeride kalan telefonunu almak için geri dönmek istiyor. Ne yapılmalıdır?
++ Dönmesi engellenip güvenli yerde tutulmalıdır
+- Ağzını ıslak bezle kapatıp dönmesine izin verilmelidir
+- Yanına bir kişi daha verilip birlikte gönderilmelidir
+- Yalnız iki dakika içeride kalması söylenmelidir
+! Duman ve sıcaklık alevden önce öldürebilir. Hiçbir eşya için yanan binaya geri dönülmez.
+
+@ iy644 temel
+? Aşağıdakilerden hangisi doğrudan ilk yardımcının kendi güvenliğini korumasına örnektir?
++ Hızlı trafikte yola inmeden önce akışı kontrol etmesi
+- Yaralının yakınlarına telefonla haber verilmesini istemesi
+- Yaralının anlattıklarını sağlık ekibine aktarması
+- Yaralının üzerini battaniyeyle hafifçe örtmesi
+! Yola kontrolsüz inen ilk yardımcı kendisi de kazazede olabilir. Önce kendi can güvenliği gelir.
+
+@ iy645 degerlendirme
+? Yaralının değerlendirilmesinde doğru sıra hangisidir?
++ Birincil kontrol, tüm vücut kontrolü, öykü alma
+- Tüm vücut kontrolü, öykü alma, birincil kontrol
+- Öykü alma, birincil kontrol, tüm vücut kontrolü
+- Öykü alma, tüm vücut kontrolü, birincil kontrol
+! Önce hayati tehlike aranır, sonra vücut baştan sona gözden geçirilir, ardından olayın ayrıntıları öğrenilir.
+
+@ iy646 degerlendirme
+? Aşağıdakilerden hangisi ilk yardımcının birincil kontrolünde yer almaz?
++ Kan basıncının aletle ölçülmesi
+- Kişinin yanıt verip vermediğine bakılması
+- Yeterli soluk alıp almadığına bakılması
+- Belirgin kanama olup olmadığına bakılması
+! Birincil kontrol yanıt, solunum ve ağır kanama gibi hayati durumlara yöneliktir. Tansiyon ölçümü ilk yardımcının işi değildir.
+
+@ iy647 degerlendirme
+? Seslenmeye de ağrılı uyarana da hiç tepki vermeyen kişinin bilinç kaybı kaçıncı derecedir?
++ Üçüncü derece
+- Birinci derece
+- İkinci derece
+- Dördüncü derece
+! Birinci derecede sese, ikinci derecede yalnız ağrıya yanıt vardır. Üçüncü derecede hiçbir uyarana yanıt yoktur.
+
+@ iy648 degerlendirme
+? Bilinci tam olarak yerinde olan kişi uyaranlara nasıl yanıt verir?
++ Kendisine yöneltilen bütün uyarılara yanıt verir
+- Yalnız yüksek sesle bağırıldığında gözünü açar
+- Yalnız canı acıtıldığında elini çeker
+- Söylenenlere anlamsız seslerle karşılık verir
+! Normal bilinçte kişi konuşmaya, dokunmaya ve sorulara uygun yanıt verir. Diğerleri bilinç kaybı dereceleridir.
+
+@ iy649 degerlendirme
+? Yanıtını anlamak için yaralının yüzüne tokat atılması neden yanlıştır?
++ Boyun ve baş yaralanmasını ağırlaştırabilir
+- Solunum sayısını kalıcı olarak düşürebilir
+- Yanıt derecesini olduğundan yüksek gösterir
+- Yaralının vücut sıcaklığını hızla azaltır
+! Tokat başı aniden oynatır. Yanıt, omuza hafifçe dokunup yüksek sesle seslenerek kontrol edilir.
+
+@ iy650 degerlendirme
+? "Bak, Dinle, Hisset" yönteminde "Hisset" basamağında ne yapılır?
++ Yaralının soluğu yanakla algılanmaya çalışılır
+- Yaralının alın sıcaklığı elle ölçülür
+- Yaralının bileğindeki vuru sayılır
+- Yaralının karnına hafifçe bastırılır
+! İlk yardımcı yüzünü yaralının ağzına yaklaştırır ve çıkan havayı yanağında hisseder.
+
+@ iy651 degerlendirme
+? Solunumu "Bak, Dinle, Hisset" ile kontrol eden ilk yardımcının yüzü hangi yöne dönük olmalıdır?
++ Yaralının göğsüne
+- Yaralının alnına
+- Gelen ambulansa
+- Yaralının ellerine
+! Kulak yaralının ağzına yakınken gözler göğse bakar. Böylece ses ve göğüs hareketi aynı anda izlenir.
+
+@ iy652 degerlendirme
+? Solunumu kontrol eden ilk yardımcı yalnızca iki saniye baktıktan sonra "soluk almıyor" demiştir. Bu neden hatalı olabilir?
++ Yavaş soluk alan kişinin soluğu bu sürede görülmeyebilir
+- Solunum yalnız ayna kullanılarak kontrol edilebilir
+- Solunum kontrolü en az üç dakika sürmek zorundadır
+- Solunuma ancak yaralı oturtulduktan sonra bakılabilir
+! İki soluk arasında birkaç saniye geçebilir. Bu yüzden kontrol 10 saniyeyi aşmadan ama dikkatle yapılır.
+
+@ iy653 degerlendirme
+? Trafik gürültüsü nedeniyle yaralının soluk sesi duyulamıyor. Solunum nasıl değerlendirilmelidir?
++ Göğüs hareketi izlenip soluk yanakta hissedilerek
+- Gürültü tamamen bitene kadar kontrol ertelenerek
+- Yaralıya yüksek sesle nefes alması söylenerek
+- Yaralının ağzı ve burnu kısa süre kapatılarak
+! Yöntem üç duyuyu birlikte kullanır. Ses duyulmasa da göğsün hareketi ve soluğun sıcaklığı bilgi verir.
+
+@ iy654 degerlendirme
+? Kalın mont giymiş, yanıt vermeyen kişinin göğüs hareketi seçilemiyor. Ne yapılmalıdır?
++ Montun önü açılıp göğüs izlenmelidir
+- Montun üzerinden göğse yumrukla vurulmalıdır
+- Kişi oturtulup sırtı sıvazlanmalıdır
+- Solunumu var kabul edilip beklenmelidir
+! Kalın giysi göğsün inip kalkmasını gizler. Giysinin açılması solunum kararının doğru verilmesini sağlar.
+
+@ iy655 degerlendirme
+? Solunum sıklığı sayılırken "bir solunum" neyi ifade eder?
++ Bir kez soluk alıp vermeyi
+- Yalnızca soluk almayı
+- Yalnızca soluk vermeyi
+- Art arda iki kez soluk almayı
+! Göğsün bir kez yükselip alçalması bir solunumdur. Alış ve verişi ayrı saymak sonucu iki katına çıkarır.
+
+@ iy656 degerlendirme
+? Yaralının soluk alırken hırıltılı ses çıkarması öncelikle neyi düşündürür?
++ Hava yolunun daraldığını
+- Kan şekerinin yükseldiğini
+- Kolunda çıkık olduğunu
+- Solunumun normal olduğunu
+! Rahat solunum neredeyse sessizdir. Hırıltı; dil, kusmuk ya da şişlik gibi bir engeli gösterebilir.
+
+@ iy657 degerlendirme
+? Kaza geçiren kişi soluk soluğa kalıyor ve cümle kuramadan tek tek sözcüklerle konuşuyor. Bu neyi gösterir?
++ Ciddi solunum güçlüğü olduğunu
+- Hafızasını tamamen kaybettiğini
+- Solunumunun rahat ve yeterli olduğunu
+- Çene kemiğinin mutlaka kırıldığını
+! Konuşmak soluk gerektirir. Cümleyi tamamlayamamak solunumun yetersiz kaldığını gösterir ve 112 gerektirir.
+
+@ iy658 degerlendirme
+? Yaralı birkaç hızlı soluk alıyor, ardından uzun süre duraklıyor ve bu durum tekrarlanıyor. Nasıl yorumlanır?
++ Solunum düzeni bozulmuştur, durum acildir
+- Yaralı dinlenmektedir, kontrol bırakılabilir
+- Solunum normaldir, yalnız sayısı önemlidir
+- Yaralı uykudadır, uyandırılması yeterlidir
+! Solunumun yalnız sayısına değil, aralıklarının eşitliğine de bakılır. Düzensizlik ciddi bir sorunu gösterebilir.
+
+@ iy659 degerlendirme
+? Yaralının derisinin rengine, nemine ve sıcaklığına bakılması en çok hangi konuda fikir verir?
++ Kan dolaşımının durumu
+- Kemiklerin sağlamlığı
+- İşitme ve görme gücü
+- Kan grubunun türü
+! Dolaşım bozulduğunda deri soluk, soğuk ve nemli olur. Bu bulgular iç kanama ve şok için uyarıcıdır.
+
+@ iy660 degerlendirme
+? Yaralının göğsü izlenirken bir yarısının diğerinden belirgin olarak az yükseldiği görülüyor. Ne düşünülmelidir?
++ Göğüs kafesi veya akciğer yaralanması
+- Soğuğa bağlı kas titremesi
+- Karın kaslarının yorulması
+- Normal solunumun bir çeşidi
+! Göğsün iki yanı eşit genişlemelidir. Eşitsizlik kaburga kırığı veya akciğer hasarını düşündürür.
+
+@ iy661 degerlendirme
+? Gür saçlı bir yaralının saçlı derisindeki yara nasıl araştırılır?
++ Eldivenli elle yoklanıp ele kan gelip gelmediğine bakılarak
+- Baş iki yana hızla çevrilip ağrı olup olmadığı sorularak
+- Saçlar tamamen kesilip bütün deri suyla yıkanarak
+- Yaralı oturtulup başını öne ve arkaya eğmesi istenerek
+! Saçlar kanamayı gizleyebilir. Baş oynatılmadan yoklanır ve eldivendeki kan yaranın yerini gösterir.
+
+@ iy662 degerlendirme
+? Tüm vücut kontrolünde boyun değerlendirilirken hangisi araştırılır?
++ Ağrı, hassasiyet, şişlik ve şekil bozukluğu
+- Başın sağa ve sola ne kadar dönebildiği
+- Çenenin göğse değip değmediği
+- Başın taşıyabildiği ağırlık miktarı
+! Boyunda bulgu aranırken baş hareket ettirilmez. Hareket, olası omurga yaralanmasını ağırlaştırır.
+
+@ iy663 degerlendirme
+? Karın kontrolünden sonra kalça kemiklerinin de değerlendirilmesinin amacı nedir?
++ Kırık veya yara olup olmadığını anlamak
+- Yaralının yürüme hızını tahmin etmek
+- Karındaki ağrıyı bastırarak azaltmak
+- Yaralının ağırlığını yaklaşık olarak bulmak
+! Kalça kırığı çok kan kaybettirebilir ve dışarıdan görünmeyebilir. Bu nedenle baştan ayağa sırada atlanmaz.
+
+@ iy664 degerlendirme
+? Baştan ayağa yapılan kontrolde boyundan hemen sonra hangi bölgeye geçilir?
++ Göğüs
+- Ayak
+- Kalça
+- Diz
+! Sıra baş, boyun, göğüs, karın, kalça, kol ve bacaklardır. Belirli sıra, yaraların gözden kaçmasını önler.
+
+@ iy665 degerlendirme
+? İlk yardımcı baştan ayağa ayrıntılı kontrole ne zaman geçer?
++ Hayati durumların birincil kontrolü bitince
+- Olay yerine varır varmaz, her işten önce
+- Ambulans yaralıyı almaya geldiği anda
+- Yaralının yakınları olay yerine ulaşınca
+! Önce yanıt, solunum ve ağır kanama kontrol edilir. Yaşamı tehdit eden durum varken ayrıntıya geçilmez.
+
+@ iy666 degerlendirme
+? Birincil kontrol sırasında yaralının uyluğundan fışkırır tarzda kan geldiği görülüyor. Ne yapılmalıdır?
++ Ayrıntılı kontrol beklenmeden hemen bası uygulanmalıdır
+- Önce baştan ayağa kontrol tamamlanıp sonra bakılmalıdır
+- Önce yaralının geçirdiği hastalıklar öğrenilmelidir
+- Kanın kendiliğinden durması için on dakika beklenmelidir
+! Fışkıran kanama dakikalar içinde ölüme yol açabilir. Hayatı tehdit eden durum bulunduğu anda müdahale edilir.
+
+@ iy667 degerlendirme
+? Yaralıya olayın nasıl gerçekleştiğini sormak ilk yardımcıya ne sağlar?
++ Görünmeyen yaralanmaları tahmin etmesini
+- Kazanın kusurlusunu kesin belirlemesini
+- Yaralının ödeyeceği cezayı hesaplamasını
+- Vücut kontrolünü atlayabilmesini
+! Düşme yüksekliği, çarpan yer ve hız hangi bölgelerin zarar görebileceğini gösterir.
+
+@ iy668 degerlendirme
+? Bilinci kapalı yaralının öyküsü için ilk yardımcı nasıl bilgi toplamalıdır?
++ Yakınlarına ve olayı görenlere sorarak
+- Yaralıyı sarsıp uyandırmaya çalışarak
+- Yaralının kendine gelmesini bekleyerek
+- Tahminlerini gerçekmiş gibi kaydederek
+! Tanıklar olayın oluşunu, yakınlar hastalık ve ilaçları bilebilir. Bu bilgiler sağlık ekibine aktarılır.
+
+@ iy669 degerlendirme
+? Kazadan sonra yolcunun göğsünde ve karnında emniyet kemerinin geçtiği hat boyunca morluk vardır. Nasıl yorumlanmalıdır?
++ İç organ yaralanması olabileceği düşünülmelidir
+- Kemerin koruduğu, yaralanma olmadığı söylenmelidir
+- Eski bir çarpmaya ait önemsiz iz sayılmalıdır
+- Yalnız deride olduğundan krem sürülmesi yeterlidir
+! Kemer hayat kurtarır ancak iz bırakacak kadar güçlü çarpışmada iç organlar zarar görebilir. 112 aranmalıdır.
+
+@ iy670 degerlendirme
+? Takla atan araçtan dışarı fırlayan kişi ayaktadır ve hafif ağrı tarif etmektedir. Bu kişi nasıl değerlendirilir?
++ Ağır yaralı olabileceği kabul edilir
+- Ayakta olduğu için yaralı sayılmaz
+- Ağrısı artana kadar takip edilmez
+- Yalnız görünen sıyrıkları temizlenir
+! Araçtan fırlama yüksek enerjili bir travmadır. Belirti azken bile iç kanama ve omurga yaralanması olabilir.
+
+@ iy671 degerlendirme
+? Kazalı araçta çocuk koltuğu ve küçük bir ayakkabı görülüyor, ancak çocuk yoktur. İlk yardımcı ne yapmalıdır?
++ Araçtan fırlamış olabilir diye çevreyi aramalıdır
+- Çocuğun evde kaldığını varsayıp konuyu kapatmalıdır
+- Yalnızca görünen yaralılarla ilgilenmekle yetinmelidir
+- Ayakkabıyı alıp yol kenarında bir yere bırakmalıdır
+! Olay yerindeki yaralı sayısının doğru belirlenmesi değerlendirmenin parçasıdır. Fırlayan kişi gözden uzakta olabilir.
+
+@ iy672 degerlendirme
+? Yaralı adını doğru söylüyor, fakat nerede olduğunu ve hangi yılda bulunulduğunu bilemiyor. Bu neyi gösterir?
++ Bilincinde bulanıklık olduğunu
+- Bilincinin tamamen açık olduğunu
+- Bilincinin tamamen kapalı olduğunu
+- Yalnızca işitme kaybı olduğunu
+! Yer ve zamanı bilememek beynin etkilendiğini düşündürür. Kişi izlenir ve 112'ye bildirilir.
+
+@ iy673 degerlendirme
+? Kazadan sonra bacaklarını hissetmediğini söyleyen ve idrarını kaçıran yaralıda öncelikle ne düşünülür?
++ Omurilik yaralanması
+- Mide kanaması
+- Diz burkulması
+- Kan şekeri düşmesi
+! Belden aşağıda his kaybı ve idrar tutamama, omurilikte sinir iletiminin bozulduğunu gösterir. Yaralı oynatılmaz.
+
+@ iy674 degerlendirme
+? Kontrol için giysisi açılan yaralının bakılan bölgesi hemen yeniden örtülüyor. Bunun yararı hangisidir?
++ Isı kaybını önleyip mahremiyeti korumak
+- Yaranın tekrar kontrol edilmesini engellemek
+- Kırık olan kemiği sabit tutmak
+- Derinin hava almasını artırmak
+! Kontrol sırasında yalnız gereken yer açılır. Örtmek yaralının üşümesini ve rahatsız olmasını önler.
+
+@ iy675 degerlendirme
+? Kazada başını çarpan yolcu, bir süre sonra nesneleri çift gördüğünü söylüyor. Bu durum nasıl değerlendirilmelidir?
++ Beyin etkilenmiş olabilir, 112 aranmalıdır
+- Göz yorgunluğudur, gözleri ovulmalıdır
+- Uykusuzluk belirtisidir, uyuması sağlanmalıdır
+- Kazanın olağan sonucudur, izlemek gerekmez
+! Baş yaralanmasından sonra ortaya çıkan görme değişikliği, beyin hasarının belirtisi olabilir.
+
+@ iy676 degerlendirme
+? Yaralı "İyiyim" diyor, ancak yüzü soluk, derisi terli ve solunumu hızlıdır. İlk yardımcı nasıl davranmalıdır?
++ Bulguları ciddiye alıp 112'yi aramalıdır
+- Kişinin sözünü yeterli bulup ayrılmalıdır
+- Kişiye su içirip birkaç dakika yürütmelidir
+- Belirtileri heyecana bağlayıp önemsememelidir
+! Solukluk, terleme ve hızlı solunum iç kanama veya şok belirtisi olabilir. Kişinin hissettiği tek başına ölçü değildir.
+
+@ iy677 degerlendirme
+? Kaldırımda yığılmış bir kişinin çevresinde kaza izi ya da yara yoktur. İlk yardımcı öncelikle hangi olasılığı da düşünmelidir?
++ Ani gelişen bir hastalığı
+- Mutlaka araç çarptığını
+- Mutlaka alkol aldığını
+- Yalnızca uyuduğunu
+! Birincil kontrolde kişinin hasta mı yaralı mı olduğu sorgulanır. Kalp hastalığı, inme veya şeker düşmesi yığılmaya yol açabilir.
+
+@ iy678 degerlendirme
+? "İyi misiniz?" sorusuna sözle, sesle ya da hareketle hiçbir karşılık vermeyen kişi için bir sonraki adım hangisidir?
++ Yardım çağırıp 112'yi aratmak
+- Baştan ayağa yaraları aramak
+- Ağzına şekerli su damlatmak
+- Omuzlarından tutup oturtmak
+! Yanıtsızlık tek başına acil durumdur. Yardım çağrısının ardından hava yolu ve solunum kontrol edilir.
+
+@ iy679 degerlendirme
+? Bilinci açık ve rahat soluk alan yaralı, kendisine en az ağrı veren duruşu kendiliğinden bulmuştur. Çevrede tehlike yoktur. Ne yapılmalıdır?
++ O duruşta bırakılıp düzenli olarak izlenmelidir
+- Zorla sırtüstü yatırılıp bacakları kaldırılmalıdır
+- Ağrısının geçmesi için ayağa kaldırılmalıdır
+- Yüzüstü çevrilip başı yana döndürülmelidir
+! Bilinci açık kişi genellikle kendisini en az zorlayan duruşu seçer. Gereksiz hareket ağrıyı ve hasarı artırabilir.
+
+@ iy680 degerlendirme
+? Kol ve bacaklar kontrol edilirken yaralı uzvun sağlam olan diğeriyle karşılaştırılmasının amacı nedir?
++ Şekil bozukluğu ve şişliği daha kolay fark etmek
+- Yaralının hangi elini kullandığını öğrenmek
+- Sağlam uzva da sargı yapılacak yeri belirlemek
+- Uzuvların uzunluğunu sağlık ekibine bildirmek
+! Kişinin kendi sağlam uzvu en iyi ölçüdür. Fark, kırık ya da çıkık şüphesini güçlendirir.
+
+@ iy681 degerlendirme
+? Bilinci kapalı yaralının ağzına yabancı cisim için bakılırken ilk adım hangisidir?
++ Ağız içini gözle kontrol etmek
+- Parmağı boğaza kadar ilerletmek
+- Ağza su döküp çalkalamak
+- Dili kumaşla dışarı çekmek
+! Önce bakılır. Görülmeyen cismi parmakla aramak onu daha derine itebilir.
+
+@ iy682 degerlendirme
+? Sırtüstü yatan, bilinci kapalı ve soluk alan yaralı kusmaya başlamıştır. İlk olarak ne yapılmalıdır?
++ Yan çevrilip kusmuğun dışarı akması sağlanmalıdır
+- Kusması bitene kadar ağzı elle kapatılmalıdır
+- Başının altına yüksek yastık konulmalıdır
+- Midesine bastırılıp tamamen boşaltılmalıdır
+! Bilinci kapalı kişi yutkunup öksüremez. Kusmuk soluk yoluna kaçarsa boğulmaya yol açar.
+
+@ iy683 degerlendirme
+? Bilinci açık ve rahat konuşan bir yaralıya baş geri, çene yukarı pozisyonu neden verilmez?
++ Hava yolu zaten açık olduğu için
+- Bu pozisyon yalnız bebeklerde uygulandığı için
+- Bu pozisyon kan basıncını düşürdüğü için
+- Bu pozisyon yalnız kanamada kullanıldığı için
+! Pozisyon, bilinç kaybında dilin kapattığı yolu açmak içindir. Konuşabilen kişide gereksizdir ve boynu zorlar.
+
+@ iy684 degerlendirme
+? Birden fazla yaralının olduğu kazada ilk yardımcı bir kişiyi baştan ayağa ayrıntılı incelemeye başlamıştır. Diğerlerine hiç bakmamıştır. Bu neden hatalıdır?
++ Hayati tehlikesi olan biri fark edilmeyebilir
+- Ayrıntılı kontrol yalnız hastanede yapılabilir
+- Her yaralıya aynı süre ayrılması zorunludur
+- Yalnız sürücülerin değerlendirilmesi gerekir
+! Önce bütün yaralılara hızla göz atılır ve öncelik belirlenir. Sessiz bir yaralının solunumu durmuş olabilir.
+
+@ iy685 degerlendirme
+? Yaralı sorulara yanıt verirken sesi giderek kısılmış, soluması zorlaşmış ve yüzü şişmeye başlamıştır. Kısa süre önce kendisini arı sokmuştur. Bu durum nasıl değerlendirilir?
++ Hayatı tehdit eden alerjik tepki
+- Kendiliğinden geçecek yorgunluk
+- Sıcağa bağlı hafif kas krampı
+- Kan şekerinin normal dalgalanması
+! Sokma sonrası yüz ve boğaz şişmesi soluk yolunu kapatabilir. 112 hemen aranmalıdır.
+
+@ iy686 degerlendirme
+? Bilinci açık yaralının solunumu ilk kontrolde normaldi. Sonradan solunumun yeniden kontrol edilmesi neden gerekir?
++ Durumu zamanla kötüleşebileceği için
+- İlk kontrol her zaman hatalı olduğu için
+- Kontrol edilmeyen solunum duracağı için
+- Yaralının uyuması böylece sağlanacağı için
+! İç kanama veya göğüs yaralanması başlangıçta belirti vermeyebilir. Düzenli kontrol değişikliği erken yakalar.
+
+@ iy687 degerlendirme
+? Yaralının kafasında bir bölgenin içe çöktüğü görülüyor. Aşağıdakilerden hangisi yapılmamalıdır?
++ Çöken yere elle bastırılması
+- Durumun 112'ye bildirilmesi
+- Bilinç durumunun izlenmesi
+- Baş ve boynun sabit tutulması
+! Çökme kafatası kırığını düşündürür ve bastırmak kemiği beyne doğru itebilir. Diğer uygulamalar ise gereklidir.
+
+@ iy688 degerlendirme
+? "Sorun nedir?" ve "Herhangi bir yeriniz incindi mi?" soruları değerlendirmenin hangi bölümünde sorulur?
++ Yaralının öyküsü alınırken
+- Olay yeri güvene alınırken
+- Solunum sayısı ölçülürken
+- Ağız içi temizlenirken
+! Öykü, yaralının kendi anlatımıyla olayın nedenini ve şikâyetlerini öğrenme bölümüdür.
+
+@ iy689 tyd
+? Temel yaşam desteğinin asıl amacı nedir?
++ Beyne ve hayati organlara oksijenli kan ulaştırmak
+- Kalp durmasına neden olan hastalığı tedavi etmek
+- Kişinin ağrıyı ve korkuyu duymasını engellemek
+- Kırık kemikleri taşıma öncesinde sabitlemek
+! Göğüs basısı kanı dolaştırır, solunum desteği oksijen sağlar. Böylece organlar tedaviye kadar korunur.
+
+@ iy690 tyd
+? Yaşam desteğine başlamadan önceki adımların doğru sırası hangisidir?
++ Güvenlik, yanıt kontrolü, 112, hava yolu, solunum
+- Solunum, güvenlik, hava yolu, yanıt kontrolü, 112
+- 112, solunum, yanıt kontrolü, güvenlik, hava yolu
+- Hava yolu, 112, güvenlik, solunum, yanıt kontrolü
+! Önce ortam güvene alınır. Yanıt yoksa yardım istenir, ardından hava yolu açılıp solunuma bakılır.
+
+@ iy691 tyd
+? Aşağıdaki bulgulardan hangisi kalp durmasını düşündürür?
++ Yanıtsızlık ile normal solunumun olmaması
+- Bilinç açıkken göğüste batma hissedilmesi
+- Hızlı nabız ile birlikte yüzün kızarması
+- Baş dönmesi ile birlikte kulak çınlaması
+! Kalbi duran kişi yanıt vermez, hareket etmez ve normal soluk almaz. Bilinci açık kişinin kalbi atıyordur.
+
+@ iy692 tyd
+? Çocuklarda kalp durmasına en sık ne yol açar?
++ Oksijensiz kalmaya neden olan durumlar
+- Uzun yıllar süren damar sertliği
+- Yüksek tansiyona bağlı kalp büyümesi
+- Aşırı tuz ve yağ tüketimine bağlı kriz
+! Çocukta kalp çoğunlukla sağlamdır. Boğulma, tıkanma gibi oksijen azaltan nedenler kalbi durdurur.
+
+@ iy693 tyd
+? Yetişkinlerde aniden gelişen kalp durmasının ilk sırada yer alan nedeni hangisidir?
++ Kalbin kendisinden kaynaklanan sorunlar
+- Mide ve bağırsak hastalıkları
+- Kas ve eklem zorlanmaları
+- Göz ve kulak hastalıkları
+! Yetişkinlerde kalp krizi ve ritim bozukluğu gibi kalp kaynaklı nedenler öndedir.
+
+@ iy694 tyd
+? Bir yetişkine göğüs basısı yapan kişi göğsü her seferinde 8 cm çökertmektedir. Bu uygulama için hangisi doğrudur?
++ Fazla derindir, 6 cm aşılmamalıdır
+- Yetersizdir, 10 cm'ye çıkarılmalıdır
+- Uygundur, derinliğin üst sınırı yoktur
+- Uygundur, 8 cm hedeflenen derinliktir
+! Yetişkinde bası derinliği en az 5, en fazla 6 cm olmalıdır. Daha derin bası iç organlara zarar verebilir.
+
+@ iy695 tyd
+? Göğüs basısında bebeğin göğüs kemiği yaklaşık kaç cm çökertilir?
++ 4
+- 2
+- 6
+- 8
+! Bebekte hedef yaklaşık 4 cm'dir. Bu, göğsün ön arka çapının üçte birine karşılık gelir.
+
+@ iy696 tyd
+? Bası derinliği santimetre yerine göğüs ölçüsüne göre ayarlanırsa göğüs ne kadar çökertilmelidir?
++ Ön arka çapının üçte biri kadar
+- Ön arka çapının yarısı kadar
+- Ön arka çapının onda biri kadar
+- Ön arka çapının dörtte üçü kadar
+! Üçte birlik ölçü, farklı vücut yapılarında yeterli derinliği bulmayı sağlar.
+
+@ iy697 tyd
+? Tek ilk yardımcı bir yetişkine 30 bası ve 2 solunumdan oluşan uygulamayı 5 kez tekrarlamıştır. Toplam kaç göğüs basısı yapmıştır?
++ 150
+- 60
+- 100
+- 300
+! 30 x 5 = 150 bası eder. Bu tekrarların ardından kişinin durumu yeniden kontrol edilir.
+
+@ iy698 tyd
+? Yalnız göğüs basısı yapan ilk yardımcı doğru hızda 2 dakika çalışırsa toplam kaç bası yapmış olur?
++ 200 - 240
+- 60 - 80
+- 100 - 120
+- 400 - 480
+! Doğru hız dakikada 100 - 120 basıdır. İki dakikada bunun iki katına ulaşılır.
+
+@ iy699 tyd
+? İlk yardımcı 30 göğüs basısını 30 saniyede tamamlamıştır. Bası hızı için hangisi doğrudur?
++ Yavaştır, hızlandırılmalıdır
+- Hızlıdır, yavaşlatılmalıdır
+- Uygundur, aynen sürdürülmelidir
+- Hızın önemi yoktur, derinlik yeterlidir
+! 30 saniyede 30 bası dakikada 60 eder. Kan akımının yeterli olması için dakikada 100 - 120 bası gerekir.
+
+@ iy700 tyd
+? Göğüs basılarının dakikada 160'a çıkacak kadar hızlı yapılmasının sakıncası nedir?
++ Basılar arasında kalp yeterince dolmaz
+- Kişinin vücut sıcaklığı hızla düşer
+- Akciğerlere gereğinden çok hava girer
+- Beyne giden kan aşırı derecede artar
+! Çok hızlı basıda göğüs tam geri dönemez, derinlik azalır. Kalpten pompalanan kan bu yüzden düşer.
+
+@ iy701 tyd
+? Yetişkine göğüs basısında göğüs kemiğine elin hangi bölümü yerleştirilir?
++ Avucun bileğe yakın topuk kısmı
+- Birleştirilmiş dört parmağın ucu
+- Yumruk yapılmış elin eklemleri
+- Avucun tamamı ve açık parmaklar
+! Elin topuğu kuvveti dar ve sağlam bir alana aktarır. Böylece bası göğüs kemiği üzerinde kalır.
+
+@ iy702 tyd
+? Göğüs basısı sırasında avuç içi ve parmaklar neden göğse değdirilmez?
++ Kuvvetin kaburgalara yayılmaması için
+- Ellerin terleyip yorulmaması için
+- Göğsün sıcaklığının düşmemesi için
+- Kişinin soluğunun duyulabilmesi için
+! Parmaklar da bastırılırsa kuvvet kaburgalara dağılır, kırılma olasılığı artar ve bası etkisi azalır.
+
+@ iy703 tyd
+? Göğüs basısında göğüs kemiğinin alt ucundaki çıkıntıya neden basılmaz?
++ Kırılıp iç organları yaralayabilir
+- Basıldığında kişi hemen uyanır
+- Çok sert olduğundan el kayar
+- Basıldığında soluk yolu tıkanır
+! Bu küçük çıkıntı kolay kırılır ve karaciğer gibi organlara zarar verebilir. Eller bunun üst tarafında tutulur.
+
+@ iy704 tyd
+? Basılar arasında ellerin göğüsten tamamen kaldırılması neden doğru değildir?
++ Bası noktası kayabilir
+- Göğüs geri dönemez
+- Kişi üşümeye başlar
+- Solunum yolu kapanır
+! Göğsün yükselmesine izin verilir ancak el teması sürer. Eller ayrılırsa her basıda yer değişebilir.
+
+@ iy705 tyd
+? Göğüs basısı yapan kişinin omuzları ve kolları nasıl konumlanmalıdır?
++ Omuzlar ellerin tam üstünde, kollar göğse dik
+- Omuzlar kişinin karnı hizasında, kollar yana eğik
+- Omuzlar geride, kollar göğse yatay uzanmış
+- Omuzlar kişinin başı üstünde, kollar öne eğik
+! Kollar dik olduğunda gövde ağırlığı doğrudan göğüs kemiğine iletilir ve ilk yardımcı daha az yorulur.
+
+@ iy706 tyd
+? Çocuklarda göğüs basısının tek ya da iki elle yapılmasına neye göre karar verilir?
++ Çocuğun vücut yapısına göre
+- Çocuğun cinsiyetine göre
+- Kalbin durduğu saate göre
+- Çocuğun giysisinin kalınlığına göre
+! Küçük yapılı çocukta tek el yeterli derinliği sağlayabilir. İri çocukta iki el gerekebilir.
+
+@ iy707 tyd
+? Solunum desteği verilirken göğüs yükselmiyor ve hava gitmiyor. İlk olarak ne yapılmalıdır?
++ Baş geri, çene yukarı pozisyonu düzeltilmelidir
+- Daha güçlü ve daha uzun süre üflenmelidir
+- Kişinin karnına yumrukla bastırılmalıdır
+- Kişi oturtulup sırtına su dökülmelidir
+! Havanın gitmemesinin en sık nedeni başın yeterince geride olmamasıdır. Dil bu durumda yolu kapatır.
+
+@ iy708 tyd
+? Birinci soluk verildikten sonra ikincisine geçmeden önce ne yapılmalıdır?
++ Verilen havanın çıkması beklenmelidir
+- Göğse otuz kez daha bastırılmalıdır
+- Kişinin ağzı bir dakika kapatılmalıdır
+- Kişi yan çevrilip sırtına vurulmalıdır
+! Göğüs alçalmadan yeniden üflemek havanın mideye kaçmasına yol açar.
+
+@ iy709 tyd
+? Suni solunumda çok sert ve fazla miktarda üflemek hangi sonuca yol açabilir?
++ Hava mideye dolar ve kusma olabilir
+- Kalp kendiliğinden çalışmaya başlar
+- Akciğerler daha uzun süre açık kalır
+- Kan basıncı normal düzeye yükselir
+! Göğsü yükseltecek kadar normal bir soluk yeterlidir. Mideye giren hava kusturup soluk yolunu tıkayabilir.
+
+@ iy710 tyd
+? Bir ilk yardımcı on dakikadır yaşam desteği uygulamaktadır. Kişi soluk almıyor ve ambulans henüz gelmemiştir. Ne yapmalıdır?
++ Ekip gelene kadar uygulamayı sürdürmelidir
+- On dakika dolduğu için uygulamayı bitirmelidir
+- Beş dakika dinlenip yeniden başlamalıdır
+- Kişiyi kendi aracıyla hastaneye taşımalıdır
+! Yaşam desteği için sabit bir süre sınırı yoktur. Kişi soluyana ya da ekip gelene kadar devam edilir.
+
+@ iy711 tyd
+? Yaşam desteği yapılırken yandaki araçta yangın başlamış ve alevler yaklaşmaktadır. Ne yapılmalıdır?
++ Güvenli yere geçilip uygulamaya orada devam edilmelidir
+- Aynı yerde kalınıp yalnız bası hızı artırılmalıdır
+- Uygulama bırakılıp yangının sönmesi beklenmelidir
+- Yalnız solunum desteği verilip basılar kesilmelidir
+! Olay yeri tehlikeli hâle gelirse güvenlik öne geçer. Taşıma kısa tutulup basılara hemen dönülür.
+
+@ iy712 tyd
+? Yaşam desteğiyle solumaya başlayan kişi yan yatırılmıştır. Birkaç dakika sonra soluması yeniden durmuştur. Ne yapılmalıdır?
++ Sırtüstü çevrilip yaşam desteğine yeniden başlanmalıdır
+- Yan yatışta bırakılıp ambulans beklenmelidir
+- Yan yatarken sırtına beş kez vurulmalıdır
+- Oturtulup yüzüne soğuk su serpilmelidir
+! Kalp yeniden durabilir. Göğüs basısı ancak sırtüstü ve sert zeminde etkili uygulanır.
+
+@ iy713 tyd
+? Bilinci kapalı, ancak normal soluk alan bir kişiye göğüs basısı yapılmak isteniyor. Bu durumda hangisi doğrudur?
++ Bası yapılmaz, yan yatırılıp solunumu izlenir
+- Yalnızca 30 bası yapılıp sonuca bakılır
+- Bası yerine yalnızca suni solunum verilir
+- Basılar yarı derinlikte ve yavaş yapılır
+! Normal solunum varsa yaşam desteği gerekmez. Bu kişide önemli olan soluk yolunun açık kalmasıdır.
+
+@ iy714 tyd
+? Kazalı araçta oturan sürücünün solunumu durmuştur ve çevre güvenlidir. Etkili göğüs basısı için ne yapılmalıdır?
++ Omurgası korunarak dışarı alınıp sert zemine yatırılmalıdır
+- Koltuk hafif geriye yatırılıp basıya koltukta başlanmalıdır
+- Emniyet kemeri sıkılıp göğsüne yandan bastırılmalıdır
+- Araçtan çıkarılmayıp yalnız burnundan üflenmelidir
+! Solunum durması yaralıyı araçtan çıkarma nedenidir. Yumuşak koltukta bası göğsü yeterince çökertmez.
+
+@ iy715 tyd
+? Göğüs basısı yapacak ilk yardımcı yerde yatan yetişkinin neresinde diz çökmelidir?
++ Yanında, göğsü hizasında
+- Başının arkasında, yüzü hizasında
+- Ayak ucunda, bacaklarının arasında
+- Yanında, dizleri hizasında
+! Göğüs hizasında durmak, kolların göğüs kemiğine dik gelmesini ve soluk verirken az hareket etmeyi sağlar.
+
+@ iy716 tyd
+? Ergenliğe girmiş 14 yaşındaki birine göğüs basısı hangi derinlikte yapılır?
++ 5 - 6 cm
+- 1 - 2 cm
+- 3 - 4 cm
+- 8 - 9 cm
+! Ergenlerde bası derinliği yetişkindeki gibidir, en az 5 ve en fazla 6 cm olmalıdır.
+
+@ iy717 tyd
+? Yalnız göğüs basısı uygulanan kişinin durumu ne kadar aralıkla yeniden değerlendirilir?
++ 2 dakikada bir
+- 10 saniyede bir
+- 15 dakikada bir
+- 30 dakikada bir
+! Çok sık kontrol basıları kesintiye uğratır, çok seyrek kontrol ise solunumun döndüğünü geç fark ettirir.
+
+@ iy718 tyd
+? Kalp durduktan sonra göğüs basısına geç başlanmasının en önemli sonucu hangisidir?
++ Beyinde kalıcı hasar olasılığının artması
+- Kaburgaların daha kolay kırılması
+- Vücut sıcaklığının hızla yükselmesi
+- OED pedlerinin göğse yapışmaması
+! Beyin oksijensizliğe birkaç dakika dayanır. Her gecikme kurtulma ve sağlıklı yaşama olasılığını düşürür.
+
+@ iy719 tyd
+? Yanıtsız kişinin yanında iki ilk yardımcı vardır ve OED yakındaki istasyondadır. Görev nasıl paylaşılmalıdır?
++ Biri kişiye yardım eder, diğeri 112'yi arayıp OED'yi getirir
+- İkisi birlikte OED'yi almaya gider, kişi kısa süre yalnız kalır
+- Biri OED'yi getirir, diğeri o gelene kadar hiç dokunmaz
+- İkisi kişinin yanında kalır, OED'yi ambulansın getirmesi beklenir
+! Yardım çağrısı ve cihaz gecikmemeli, kişi de yalnız kalmamalıdır. Görev paylaşımı bunu sağlar.
+
+@ iy720 tyd
+? OED kalp durmasından sonra yaklaşık hangi sürede kullanılırsa yaşama olasılığını en çok artırır?
++ İlk 3 - 5 dakika içinde
+- İlk 30 - 40 dakika içinde
+- Birinci saatin sonunda
+- Kişi hastaneye varınca
+! Şok ne kadar erken verilirse kalbin normal ritme dönme olasılığı o kadar yüksektir.
+
+@ iy721 tyd
+? OED cihazı aşağıdakilerden hangisini değerlendirmez?
++ Kişinin soluk alıp almadığını
+- Kalbin ritmini
+- Şokun gerekli olup olmadığını
+- Bozuk ritmin şoka uygunluğunu
+! Cihaz yalnızca kalp ritmini çözümler. Solunumu izlemek ilk yardımcının görevidir.
+
+@ iy722 tyd
+? Yarı otomatik OED'yi tam otomatik olandan ayıran özellik hangisidir?
++ Şok düğmesine ilk yardımcının basması
+- Kalp ritmini ilk yardımcının yorumlaması
+- Pedlerinin giysi üzerine yapıştırılması
+- Yalnız hastanede kullanılabilmesi
+! İki cihaz da ritmi kendisi tanır. Tam otomatik şoku kendisi verir, yarı otomatik düğmeye basılmasını ister.
+
+@ iy723 tyd
+? OED olay yerine getirildiğinde cihazla ilgili ilk yapılması gereken nedir?
++ Cihazı açıp komutlarını izlemek
+- Şok düğmesine hemen basmak
+- Pedleri kutusunda bırakıp beklemek
+- Cihazı kişinin karnına yerleştirmek
+! Cihaz açıldığında sesli ya da görüntülü olarak her adımı söyler. Pedler bu yönlendirmeyle yapıştırılır.
+
+@ iy724 tyd
+? Yarı otomatik OED "Şok düğmesine basın" uyarısını vermiştir. Düğmeye basmadan hemen önce ne yapılmalıdır?
++ Kimsenin kişiye dokunmadığından emin olunmalıdır
+- Pedler sökülüp yerleri değiştirilmelidir
+- Kişinin ellerinden sıkıca tutulmalıdır
+- Kişiye iki kez soluk verilmelidir
+! Şok sırasında kişiye değen herkes elektrikten etkilenebilir. Çevredekiler yüksek sesle uyarılır.
+
+@ iy725 tyd
+? Kalbi duran bir kadına OED uygulanacaktır. Kazağı ve sütyeni için hangisi yapılmalıdır?
++ Açılmalı ya da kesilmeli, pedler çıplak deriye yapıştırılmalıdır
+- Çıkarılmamalı, pedler giysilerin üzerine sıkıca bastırılmalıdır
+- Islatılmalı, pedler ıslak kumaşın üzerine yapıştırılmalıdır
+- Çıkarılmamalı, pedler karın bölgesine yapıştırılmalıdır
+! Pedler ancak çıplak ve kuru göğse tam yapışırsa ritmi okuyup şoku iletebilir.
+
+@ iy726 tyd
+? OED pedi göğsün yoğun kılları nedeniyle deriye yapışmamaktadır. Ne yapılmalıdır?
++ Pedin geleceği yerdeki kıllar tıraş edilmelidir
+- Ped kılların üzerinde elle bastırılarak tutulmalıdır
+- Pedin altına krem veya yağ sürülmelidir
+- Pedler göğüs yerine karna yapıştırılmalıdır
+! Kıllar deriyle teması engeller. OED kitindeki tıraş bıçağı bu amaçla kullanılır ve işlem hızlı yapılır.
+
+@ iy727 tyd
+? Kalbi duran hamile bir kadın için yakında OED bulunmaktadır. Hangisi doğrudur?
++ OED kullanılabilir, komutlar izlenir
+- Hamilelerde OED kullanılması yasaktır
+- OED yalnız doğumdan sonra kullanılabilir
+- OED açılır, fakat pedler takılmaz
+! Annenin kalbi çalışmazsa bebek de yaşayamaz. Hamilelik OED kullanımına engel değildir.
+
+@ iy728 tyd
+? OED pedinin yapıştırılacağı bölgede açık yara vardır. Ped nasıl yerleştirilmelidir?
++ Yaranın üzerine gelmeyecek biçimde
+- Yaranın tam ortasını kapatacak biçimde
+- Yaraya merhem sürülüp onun üzerine
+- Diğer pedin üzerine binecek biçimde
+! Ped yaraya yapıştırılmaz. Şokun etkili olması için sağlam deriye ve diğer pede değmeden konur.
+
+@ iy729 tyd
+? Sürekli oksijen tüpü kullanan bir hastanın kalbi durmuş ve OED getirilmiştir. Şoktan önce ne yapılmalıdır?
++ Oksijen kapatılmalı veya uzaklaştırılmalıdır
+- Oksijenin akış hızı sonuna kadar açılmalıdır
+- Oksijen maskesi pedlerin üzerine konmalıdır
+- Oksijen tüpü kişinin göğsüne yaslanmalıdır
+! Yoğun oksijen yanmayı kolaylaştırır. Şok sırasında oluşabilecek kıvılcım yangına yol açabilir.
+
+@ iy730 tyd
+? Kalbi duran kişi gaz sızıntısı olan bir depoda yatmaktadır. OED için hangisi doğrudur?
++ Kişi güvenli açık alana alınmadan kullanılmaz
+- Depoda kapılar kapatılarak hemen kullanılır
+- Yalnız tam otomatik cihaz depoda kullanılabilir
+- Pedler ıslatılırsa depoda kullanılabilir
+! OED'nin verdiği şok yanıcı gazı tutuşturabilir. Önce gazlı ortamdan uzaklaşılmalıdır.
+
+@ iy731 tyd
+? Kalbi duran işçi ıslak bir metal platformun üzerindedir. OED kullanılmadan önce ne yapılmalıdır?
++ Kuru ve metal olmayan bir zemine alınmalıdır
+- Metal platform bol suyla yıkanmalıdır
+- Üzerine ıslak bir battaniye serilmelidir
+- Pedler metal yüzeye yapıştırılmalıdır
+! Su ve metal elektriği iletir. Şok hem çevredekilere geçebilir hem de etkisini yitirebilir.
+
+@ iy732 tyd
+? Üç yaşındaki çocukta OED pedleri göğsün önünde birbirine değecek kadar büyük kalıyor. Nasıl yerleştirilmelidir?
++ Biri göğsün önüne, diğeri kürek kemiklerinin arasına
+- İkisi göğsün önünde, kenarları üst üste binecek şekilde
+- Biri karnın alt bölümüne, diğeri uyluğun ön yüzüne
+- Biri alnın ortasına, diğeri göğüs kemiğinin üzerine
+! Birbirine değen pedlerde akım kalpten geçmez. Ön ve arka yerleşim pedleri ayırır.
+
+@ iy733 tyd
+? Kalbi duran 10 yaşındaki bir çocukta hangi OED pedi kullanılır?
++ Standart yetişkin pedi
+- Yalnız bebekler için olan ped
+- İkiye kesilmiş yetişkin pedi
+- Üst üste konmuş iki çocuk pedi
+! Sekiz yaşından büyük çocuklarda standart yetişkin cihazı ve pedleri kullanılır.
+
+@ iy734 tyd
+? OED pedlerini yapıştıracak kişi hangi pedin nereye konacağından emin değildir. Nereye bakmalıdır?
++ Pedlerin üzerindeki şekillere
+- Cihazın pil göstergesine
+- Pedlerin son kullanma tarihine
+- Cihazın üretim numarasına
+! Pedlerle birlikte göğüsteki yerlerini gösteren bir çizim bulunur. Cihazın sesli komutları da yardımcı olur.
+
+@ iy735 tyd
+? OED çalışırken "Şok verildi, yaşam desteğine başlayın" uyarısı gelmiş, ilk yardımcı ise cihazın yeniden ölçüm yapmasını sessizce beklemiştir. Bu davranış neden yanlıştır?
++ Beklerken beyne kan gitmesi durur
+- Cihaz dokunulmazsa bozulup kapanır
+- Kişinin göğsündeki pedler soğur
+- Cihaz ikinci şoku hiç veremez
+! Şoktan sonra kalp hemen yeterli kan pompalamayabilir. Cihaz uyarana kadar basılar sürdürülmelidir.
+
+@ iy736 tikanma
+? Kısmi tıkanmayı tam tıkanmadan ayıran temel fark nedir?
++ Bir miktar hava geçişinin sürmesi
+- Yalnızca yaşlılarda görülmesi
+- Yalnızca sıvılarla oluşması
+- Kişinin bilincinin kapalı olması
+! Kısmi tıkanmada hava azalmış olsa da geçer. Bu yüzden kişi öksürebilir ve ses çıkarabilir.
+
+@ iy737 tikanma
+? Boğazına yemek kaçan kişi konuşabilmekte, ancak soluk alırken ıslık gibi ses çıkmaktadır. Bu ses neyi gösterir?
++ Daralmış yoldan hava geçtiğini
+- Soluk yolunun tamamen kapandığını
+- Cismin mideye indiğini
+- Kalp atışının yavaşladığını
+! Hava dar aralıktan geçerken ses çıkarır. Tam tıkanmada hava geçmediği için ses de olmaz.
+
+@ iy738 tikanma
+? Lokması boğazına takılan ve kuvvetle öksüren kişi, utanıp tek başına lavaboya gitmek istiyor. Yanındaki ilk yardımcı ne yapmalıdır?
++ Öksürmesini söyleyip yanından ayrılmamalıdır
+- Rahatlaması için yalnız gitmesine izin vermelidir
+- Onu yere yatırıp göğsüne bastırmalıdır
+- Öksürmesini engelleyip su içmesini sağlamalıdır
+! Kısmi tıkanma birden tam tıkanmaya dönebilir. Yalnız kalan kişi yardım isteyemez.
+
+@ iy739 tikanma
+? Tıkanan yetişkine sırt vurusu yapacak ilk yardımcı nerede durmalıdır?
++ Yanında ve biraz arkasında
+- Tam önünde, yüz yüze
+- Önünde, diz çökmüş hâlde
+- İki adım uzağında, yan tarafında
+! Bu konum, bir elle göğsü desteklerken öbür elle kürek kemikleri arasına vurmayı sağlar.
+
+@ iy740 tikanma
+? Tam tıkanmada sırt vurusu elin hangi bölümüyle yapılır?
++ Avucun bileğe yakın topuğuyla
+- Kapalı yumruğun üst eklemleriyle
+- Birleştirilmiş parmakların ucuyla
+- Elin dış kenarıyla, keserek
+! Elin topuğu güçlü ve kontrollü darbe sağlar. Darbe cismi yerinden oynatacak basıncı oluşturur.
+
+@ iy741 tikanma
+? Karın basısı uygulayacak ilk yardımcı kişiye göre nerede durur?
++ Arkasında, kollarını karnına sararak
+- Önünde, ellerini omuzlarına koyarak
+- Sağ yanında, tek elini sırtına koyarak
+- Önünde, başını göğsüne yaslayarak
+! Arkadan sarılmak, yumruğu içe ve yukarı doğru çekebilmek için gereken konumdur.
+
+@ iy742 tikanma
+? Karın basısında yumruğun hangi yanı kişinin karnına yerleştirilir?
++ Başparmak tarafı
+- Serçe parmak tarafı
+- Parmak eklemlerinin üstü
+- Bilek kemiğinin dışı
+! Yumruğun başparmak tarafı karna konur, diğer elle kavranıp çekilir. Bu konum kuvveti iyi iletir.
+
+@ iy743 tikanma
+? Bilinci açık yetişkinde 5 sırt vurusu ve 5 karın basısı yapılmış, cisim çıkmamıştır. Sıradaki adım hangisidir?
++ 5 sırt vurusuna dönüp sırayla sürdürmek
+- Yalnızca karın basısını ara vermeden sürdürmek
+- Kişiye su içirip cismin inmesini beklemek
+- Kişiyi yüzüstü yatırıp beline bastırmak
+! İki uygulama, cisim çıkana ya da bilinç kapanana kadar 5'erli gruplar hâlinde dönüşümlü yapılır.
+
+@ iy744 tikanma
+? Beş sırt vurusunun ardından karın basısına geçmeden önce ne kontrol edilir?
++ Cismin çıkıp çıkmadığı ve kişinin soluk alması
+- Kişinin vücut sıcaklığı ve tansiyonunun düzeyi
+- Yemeğin içeriği ve ne zaman yenmeye başlandığı
+- Sırtta morluk oluşup oluşmadığı ve ağrının yeri
+! Tıkanıklık açıldıysa uygulama bırakılır. Kontrolsüz devam etmek gereksiz yaralanmaya yol açar.
+
+@ iy745 tikanma
+? Karnı kollarla sarılamayacak kadar kilolu kişide tam tıkanma vardır ve sırt vuruları işe yaramamıştır. Ne yapılmalıdır?
++ Göğüs kemiğine arkadan bası uygulanmalıdır
+- Karnın yalnız sağ yanına bastırılmalıdır
+- Göbeğin altına yumrukla vurulmalıdır
+- Kişi oturtulup kendiliğinden çıkması beklenmelidir
+! Karın kuşatılamıyorsa karın basısı etkili olmaz. Bunun yerine göğüs kemiğinin alt yarısına bası yapılır.
+
+@ iy746 tikanma
+? Tam tıkanan hamile kadına göğüs basısı yapılacaktır. İlk yardımcı kollarını nereden geçirir?
++ Koltuk altlarından
+- Boynunun iki yanından
+- Göbeğinin altından
+- Dizlerinin arkasından
+! Kollar koltuk altından geçirilip göğüs sarılır. Böylece karına baskı yapılmaz.
+
+@ iy747 tikanma
+? Hamileliğinin 8. ayındaki kadının soluk yolu tam tıkanmış, bilinci açıktır. İlk uygulanacak işlem hangisidir?
++ Sırtına 5 kez vurmak
+- Karnına 5 kez bastırmak
+- Sırtüstü yatırıp bacaklarını kaldırmak
+- Ağzına parmak sokup kusturmak
+! Hamilelerde de başlangıç sırt vurusudur. Değişen, sonraki aşamada karın yerine göğse bası yapılmasıdır.
+
+@ iy748 tikanma
+? Hamileliğin ileri döneminde karın basısı neden uygulanmaz?
++ Rahme ve bebeğe zarar verebileceği için
+- Hamilelerde soluk yolu tıkanmadığı için
+- Kişinin öksürmesini tamamen önlediği için
+- Karın basısı yalnız çocuklara uygun olduğu için
+! Büyüyen rahim karnın üst bölümüne ulaşır. Oraya yapılan ani bası anneye ve bebeğe zarar verebilir.
+
+@ iy749 tikanma
+? Boğazına cisim kaçan kişide cisim çıkmış, soluma düzelmiştir. Yine de hastaneye gidilmesinin nedeni nedir?
++ Solunum yolunda parça kalmış olabilmesi
+- Cismin türünün kayda geçirilmesinin gerekmesi
+- Kişinin kan şekerinin hızla yükselecek olması
+- Tıkanmanın bulaşıcı hastalık sayılması
+! Kalan küçük parça daha sonra solunum sorununa yol açabilir. Uygulanan basılar da iç organları zedelemiş olabilir.
+
+@ iy750 tikanma
+? Tıkanan kişinin boğazının derininde kaygan bir cisim görünüyor, ancak çıkarılabileceğinden emin olunamıyor. Ne yapılmalıdır?
++ Cisme dokunmadan vurulara ve basılara devam edilmelidir
+- Cisim iki parmakla sıkıştırılıp döndürülerek çekilmelidir
+- Cisim yutulsun diye arkaya doğru hafifçe itilmelidir
+- Kişinin başı geriye yatırılıp ağzına yağ damlatılmalıdır
+! Emin olunmayan müdahale cismi soluk yolunun daha derinine itebilir. Basınçla çıkarma sürdürülür.
+
+@ iy751 tikanma
+? Tekerlekli sandalyede oturan bilinci açık kişinin soluk yolu tam tıkanmıştır. Doğru yaklaşım hangisidir?
++ Oturur durumda öne eğip sırtına vurmak
+- Uygulama için önce ayağa kaldırmaya çalışmak
+- Sandalyeyle birlikte geriye doğru yatırmak
+- Bilinci kapanana kadar yalnızca beklemek
+! Sırt vurusu ayakta ya da oturur durumda yapılabilir. Zaman kaybetmeden göğüs desteklenip öne eğilir.
+
+@ iy752 tikanma
+? Tam tıkanma zamanında giderilmezse öncelikle hangi sonuç ortaya çıkar?
++ Solunum ve kalp durur
+- Mide kanaması başlar
+- Vücut sıcaklığı yükselir
+- Kan şekeri yükselir
+! Akciğerlere hava gitmeyince kandaki oksijen hızla düşer. Önce bilinç kapanır, ardından kalp durur.
+
+@ iy753 tikanma
+? Tıkanmada uygulanan karın basısı cismin çıkmasını nasıl sağlar?
++ Akciğerdeki havayı dışarı doğru iterek
+- Yemek borusunu tamamen kapatarak
+- Midedeki sıvıyı soluk yoluna çekerek
+- Boğaz kaslarını uyuşturup gevşeterek
+! Karna yapılan ani bası diyaframı yukarı iter. Akciğerden çıkan hava yapay bir öksürük gibi cismi iter.
+
+@ iy754 tikanma
+? Tıkanma nedeniyle bilinci kapanan yetişkine yaşam desteği uygulanıyor. Soluk vermeden önce ağız içi neden kontrol edilir?
++ Basılarla yukarı gelen cisim görülebileceği için
+- Dişlerin sayısı sağlık ekibine bildirileceği için
+- Ağız kuruduysa su verilmesi gerekeceği için
+- Dilin rengine göre bası hızı değişeceği için
+! Göğüs basıları cismi ağza doğru itebilir. Görünen ve çıkarılabilen cisim alınırsa hava yolu açılır.
+
+@ iy755 tikanma
+? Tıkanmada uygulanacak yöntem bakımından "bebek" sayılmanın üst yaş sınırı hangisidir?
++ 1 yaş
+- 3 yaş
+- 5 yaş
+- 8 yaş
+! Bir yaşından küçüklerde karın basısı yerine göğüs basısı yapılır. Daha büyüklerde yetişkindeki yöntem uygulanır.
+
+@ iy756 tikanma
+? Emekleyen bebek yerden bir şey alıp ağzına atmış, ardından ağlayamaz olmuş ve morarmaya başlamıştır. Bu durum neyi gösterir?
++ Soluk yolunun tam tıkandığını
+- Bebeğin uykusunun geldiğini
+- Bebeğin karnının acıktığını
+- Kısmi tıkanmanın geçtiğini
+! Ağlayan bebekte hava geçişi vardır. Ses çıkaramama ve morarma havanın geçmediğini gösterir.
+
+@ iy757 tikanma
+? Kısmi tıkanması olan, öksürüp ağlayabilen bebek nasıl tutulmalıdır?
++ Kucakta başı yükseltilerek veya omza yaslanarak
+- Ayaklarından tutulup baş aşağı sallanarak
+- Sırtüstü düz yatırılıp karnına bastırılarak
+- Yüzüstü yatağa bırakılıp yalnız bırakılarak
+! Başın yüksekte olması soluk almayı kolaylaştırır. Bebek cismi kendi öksürüğüyle çıkarana kadar izlenir.
+
+@ iy758 tikanma
+? Tıkanan bebeği ayaklarından tutup baş aşağı sallamak neden sakıncalıdır?
++ Bebek düşebilir, cisim derine kayabilir
+- Bebeğin uyku düzeni bozulur
+- Bebeğin ateşi aniden yükselir
+- Bebeğin karın sancısı başlar
+! Bu yöntem etkili değildir ve bebek elden kayıp yaralanabilir. Doğrusu, ön kolda başı desteklenerek yapılan sırt vurusudur.
+
+@ iy759 tikanma
+? Bebeğe sırt vurusu yaparken ilk yardımcının oturup ön kolunu uyluğuna dayaması ne sağlar?
++ Bebeğin düşmesini önleyen destek
+- Bebeğin daha sıcak tutulması
+- Vuru sayısının azaltılması
+- Bebeğin yüzünün yukarı dönmesi
+! Bebek ön kol boyunca yüzüstü tutulur. Uyluktan destek almak hem dengeyi hem baş aşağı eğimi sağlar.
+
+@ iy760 tikanma
+? Sırt vurusundan sonra göğüs basısı için sırtüstü çevrilen bebekte özellikle nereye destek verilir?
++ Başının arkasına
+- Ayak tabanlarına
+- Karnının üzerine
+- El bileklerine
+! Bebek başını kendisi tutamaz. Çevrilirken baş ve boyun desteklenmezse ani hareketle zarar görebilir.
+
+@ iy761 tikanma
+? Tıkanan bebeğe göğüs basısı kaç parmakla yapılır?
++ İki
+- Bir
+- Dört
+- Beş
+! İşaret ve orta parmak göğüs kemiğinin üzerine konur. Bu, küçük göğüste yeterli ve kontrollü bası sağlar.
+
+@ iy762 tikanma
+? Tıkanan bebekte cismi çıkarmak için yapılan göğüs basısı, yaşam desteğindeki basıdan nasıl ayrılır?
++ Daha keskin ve daha yavaş yapılır
+- Daha hafif ve daha hızlı yapılır
+- Göğüs yerine göbeğe yapılır
+- Otuzar kez art arda yapılır
+! Amaç kanı dolaştırmak değil, her basıda cismi iten ani bir hava akımı oluşturmaktır.
+
+@ iy763 tikanma
+? Aşağıdakilerden hangisi tam tıkanma belirtisi değildir?
++ Kuvvetli ve sesli öksürebilme
+- Soruları yalnız başıyla yanıtlama
+- Yüz ve dudaklarda morarma
+- Ses çıkaramama ve panik hâli
+! Kuvvetli öksürük için hava geçişi gerekir. Bu nedenle yalnız kısmi tıkanmada görülür.
+
+@ iy764 tikanma
+? Araç kullanırken ağzındaki çerezi soluk yoluna kaçıran, öksürebilen sürücü ne yapmalıdır?
++ Güvenli yere çekip durmalı ve öksürmeyi sürdürmelidir
+- Hızını artırıp en yakın hastaneye kadar öksürmemelidir
+- Direksiyonu bırakıp kendi sırtına vurmaya çalışmalıdır
+- Seyrederken su içip çerezin inmesini beklemelidir
+! Öksürük ve panik sürüşü tehlikeye atar. Aracın durması hem kaza riskini önler hem yardım istemeyi kolaylaştırır.
+
+@ iy765 tikanma
+? Yemek yerken soluk yolunun tıkanmasını önlemek için hangisi uygundur?
++ Lokmaları küçük alıp iyice çiğnemek
+- Ağızda lokma varken konuşup gülmek
+- Yemeği yürürken ve hızla yemek
+- Lokmayı çiğnemeden suyla yutmak
+! İyi çiğnenmiş küçük lokma kolay yutulur. Konuşmak ve gülmek yutma sırasında soluk yolunu açık bırakır.
+
+@ iy766 tikanma
+? Üç yaşındaki çocuğa arkadan karın basısı yapacak yetişkin nasıl konumlanırsa bası doğru yere gelir?
++ Çocuğun boyuna inecek şekilde diz çökerek
+- Çocuğu omzunun üzerine baş aşağı asarak
+- Ayakta durup çocuğun başını geriye çekerek
+- Çocuğu yüzüstü yatırıp üzerine eğilerek
+! Yetişkin alçalmazsa kollar göğse ya da boyna denk gelir. Diz çökmek yumruğu göbek üstüne getirir.
+
+@ iy767 tikanma
+? Tıkanan kişinin yanında üç kişi vardır. İlk yardımcı sırt vurusuna başlarken diğerlerinden öncelikle ne istemelidir?
++ Birinin 112'yi aramasını
+- Birinin kişiye su getirmesini
+- Üçünün aynı anda sırta vurmasını
+- Birinin kişinin ağzını kapatmasını
+! Yardım çağrısı ile ilk yardım aynı anda yürütülür. Bilinç kapanırsa ekip yola çıkmış olur.
+
+@ iy768 kanama
+? İlk yardımda kanama nasıl tanımlanır?
++ Damar bütünlüğü bozulup kanın damar dışına çıkması
+- Kanın damar içinde yavaşlayıp pıhtılaşmaya başlaması
+- Kalbin dakikadaki atım sayısının normalin altına inmesi
+- Kan basıncının normal sınırların üzerine yükselmesi
+! Damar duvarı zarar görünce kan damarın dışına çıkar. Bu akış vücudun dışına da içine de olabilir.
+
+@ iy769 kanama
+? Aşağıdakilerden hangisi kanamanın ciddiyetini belirleyen etkenlerden değildir?
++ Kişinin kan grubu
+- Kanamanın hızı
+- Kişinin yaşı
+- Kanın aktığı bölge
+! Kanamanın hızı, miktarı, bölgesi ve kişinin yaşı ile fiziksel durumu tehlikeyi belirler. Kan grubu kanamayı ağırlaştırmaz.
+
+@ iy770 kanama
+? Atardamar kanamasında kan neden fışkırarak akar?
++ Kan yüksek basınçla pompalandığı için
+- Kan bu damarda daha soğuk olduğu için
+- Damar deriye çok yakın olduğu için
+- Kan bu damarda pıhtılaşamadığı için
+! Kalbin her kasılması kanı atardamarlara yüksek basınçla iter. Bu yüzden kan kalp atımıyla uyumlu fışkırır ve kısa sürede çok kan kaybedilir.
+
+@ iy771 kanama
+? Toplardamardan akan kanın koyu kırmızı olmasının nedeni nedir?
++ Oksijeninin azalmış olması
+- Damarda uzun süre pıhtılı kalması
+- İçinde hiç alyuvar bulunmaması
+- Akciğerden yeni dönmüş olması
+! Kan dokulara oksijen bıraktıktan sonra toplardamarlarla kalbe döner. Oksijeni azalan kanın rengi koyulaşır.
+
+@ iy772 kanama
+? Dış kanamada yara üzerine en az kaç dakika kesintisiz bası uygulanmalıdır?
++ 5
+- 1
+- 2
+- 3
+! Pıhtının oluşup tutunması için zaman gerekir. Bu nedenle bası en az 5 dakika boyunca ara verilmeden sürdürülür.
+
+@ iy773 kanama
+? Kolundaki yaraya 10 dakikadır doğrudan bası uygulanan kişinin kanaması sürüyor. Bundan sonra ne yapılmalıdır?
++ Bez ekleyip daha geniş alana daha sıkı bastırmak
+- Eski bezleri atıp yarayı bol suyla yıkamak
+- Basıyı bırakıp yarayı havayla temas ettirmek
+- Yaranın içine buz parçaları yerleştirmek
+! Alttaki bezler kaldırılmadan üzerine yenileri eklenir. Basının alanı ve gücü artırılınca kanayan damar daha iyi sıkışır.
+
+@ iy774 kanama
+? Kaza geçiren kişinin pantolonunun bacağı hızla kana bulanıyor, ancak yara görünmüyor. Önce ne yapılmalıdır?
++ Pantolon kesilerek yara açığa çıkarılmalıdır
+- Pantolonun üzerine buz torbası konmalıdır
+- Pantolonun paçası iple sıkıca bağlanmalıdır
+- Kanın durup durmadığı uzaktan izlenmelidir
+! Basının işe yaraması için kanayan noktanın bulunması gerekir. Giysiyi kesmek uzvu oynatmadan yarayı görmeyi sağlar.
+
+@ iy775 kanama
+? Doğrudan basıdan sonra basınçlı bandaj uygulanmasının amacı nedir?
++ Yara üzerindeki basıyı sürdürmek
+- Uzva giden kan akışını tamamen kesmek
+- Yaranın mikroptan arınmasını sağlamak
+- Yaranın hava almasını kolaylaştırmak
+! Bandaj, yaraya konan bezleri yerinde tutarak basının devam etmesini sağlar. Uzvun dolaşımını tamamen kesmesi istenmez.
+
+@ iy776 kanama
+? Parmağında hafif bir kesik olan kişi yatmak istemiyor, oturunca daha rahat ediyor. Nasıl davranılmalıdır?
++ Oturtulup yarasına bası uygulanır
+- Ayakta tutulup kolu aşağı sarkıtılır
+- Yüzüstü yatırılıp kolu bağlanır
+- Yürütülerek kanın durması beklenir
+! Ağır kanamada kişi sırtüstü yatırılır. Yaralanma hafifse ve kişi oturarak rahat ediyorsa oturur durumda da yardım edilebilir.
+
+@ iy777 kanama
+? Basınçlı bandajın sıkılığı nasıl olmalıdır?
++ Kanamayı durduracak, dolaşımı kesmeyecek kadar
+- Altından üç parmak rahatça geçecek kadar gevşek
+- Parmaklar morarıncaya kadar sıkı
+- Uzuvda uyuşma başlayıncaya kadar sıkı
+! Çok gevşek bandaj kanamayı durdurmaz, çok sıkı olan ise dokuyu kansız bırakır. Uyuşma ve renk değişikliği bandajın fazla sıkı olduğunu gösterir.
+
+@ iy778 kanama
+? Ciddi dış kanaması kontrol altına alınan yaralının bilinci ve yaşam bulguları hangi aralıkla kontrol edilmelidir?
++ 2-3 dakikada bir
+- 10-15 dakikada bir
+- 20-30 dakikada bir
+- 45-60 dakikada bir
+! Kan kaybeden kişinin durumu hızla bozulabilir. Sık kontrol, bilinç ve solunumdaki kötüleşmenin hemen fark edilmesini sağlar.
+
+@ iy779 kanama
+? Bir yaralının kolundaki kesikten koyu renkli kan sızıyor, uyluğundaki yaradan ise açık kırmızı kan fışkırıyor. Tek ilk yardımcı önce neye yönelmelidir?
++ Uyluktaki yaraya bastırmaya
+- Koldaki kesiği bandajlamaya
+- Koldaki kesiği suyla yıkamaya
+- Yaralının üzerini örtmeye
+! Açık renkli ve fışkıran kan atardamar kanamasını gösterir. Kısa sürede çok kan kaybettirdiği için önce bu kanamaya müdahale edilir.
+
+@ iy780 kanama
+? Damar dışına çıkan kanın karın veya göğüs boşluğunda toplandığı kanama hangisidir?
++ İç kanama
+- Dış kanama
+- Burun kanaması
+- Kulak kanaması
+! İç kanamada kan vücudun içinde kalır. Kafatası, göğüs kafesi ve karın boşluğu kanın toplanabildiği başlıca yerlerdir.
+
+@ iy781 kanama
+? Aşağıdakilerden hangisi iç kanama belirtisi değildir?
++ Cildin sıcak ve kuru olması
+- Solunumun hızlanması
+- Karında ağrı ve şişlik olması
+- Huzursuzluk ve uyku hâli
+! İç kanamada deriye giden kan azaldığı için cilt soğuk, soluk ve nemli olur. Sıcak ve kuru cilt bu tabloya uymaz.
+
+@ iy782 kanama
+? Kaza geçiren kişinin kolundaki küçük kesiğin kanaması durmuştur. Ancak cildi giderek soluyor ve karnı şişiyor. Ne düşünülmelidir?
++ İç kanamanın da bulunduğu
+- Koldaki bandajın gevşek olduğu
+- Kişinin yalnızca korktuğu
+- Koldaki yaranın iltihaplandığı
+! Bir yaralıda dış ve iç kanama aynı anda bulunabilir. Görünen kanama durduğu hâlde solukluğun artması iç kanama yönünden uyarıcıdır.
+
+@ iy783 kanama
+? İç kanama şüphesi olan yaralıyı arkadaşları oturtarak kendi araçlarıyla götürmek istiyor. 112 ekibi yoldadır. Doğru davranış hangisidir?
++ Yatırıp oynatmadan ekibi beklemek
+- Ayağa kaldırıp araca yürütmek
+- Araca bindirip hızla götürmek
+- Yola çıkmadan önce sıvı içirmek
+! Gereksiz hareket iç kanamayı artırabilir. Kişi sırtüstü yatırılır, sıcak tutulur ve ekip gelene kadar izlenir.
+
+@ iy784 kanama
+? İç kanamanın dış kanamaya göre geç fark edilmesinin başlıca nedeni nedir?
++ Kaybedilen kanın görülmemesi
+- Kan kaybının her zaman az olması
+- Yaralının bilincinin hep açık kalması
+- Belirtilerin ancak günler sonra çıkması
+! Kan vücut içinde kaldığı için miktarı dışarıdan anlaşılmaz. Bu yüzden solukluk, hızlı nabız ve huzursuzluk gibi belirtiler dikkatle izlenir.
+
+@ iy785 kanama
+? Aşağıdaki olaylardan hangisinden sonra iç kanama olasılığı en yüksektir?
++ Üçüncü kattan düşme
+- Parmağa iğne batması
+- Ayak bileğinin burkulması
+- Elin sıcak çaydan haşlanması
+! Yüksekten düşme, trafik kazası ve şiddetli darbeler iç organları ve büyük damarları yaralayabilir.
+
+@ iy786 kanama
+? Burun kanaması olan kişiye nasıl soluk alması söylenir?
++ Ağzından
+- Yalnızca burnundan
+- Soluğunu uzun süre tutarak
+- Hızlı ve derin çekerek
+! Burun kanatları sıkıldığı için soluk ağızdan alınır. Böylece bası kesintiye uğramadan sürer.
+
+@ iy787 kanama
+? Burun kanamasında başın geriye atılmasının başlıca sakıncası nedir?
++ Kanın boğaza akması
+- Burun kemiğine fazla yük binmesi
+- Göz tansiyonunun düşmesi
+- Boyun damarlarının tıkanması
+! Baş geriye atılınca kan yutağa akar. Bu durum mide bulantısına, kusmaya veya kanın soluk yoluna kaçmasına yol açabilir.
+
+@ iy788 kanama
+? Trafik kazasında yüzünü çarpan kişinin burnu kanıyor, boynunda da şiddetli ağrı var. Aşağıdakilerden hangisinden kaçınılmalıdır?
++ Başını öne eğdirmekten
+- Ağzından solumasını istemekten
+- Hareket etmemesini söylemekten
+- Başını elle sabit tutmaktan
+! Burun kanamasında baş hafifçe öne eğilir, ancak boyun yaralanması şüphesinde bu yapılmaz. Boynun hareketi omuriliğe zarar verebilir.
+
+@ iy789 kanama
+? Kışın sürekli ısıtılan kuru bir odada oturan kişinin burnu kendiliğinden sık sık kanıyor. En olası neden hangisidir?
++ Burun içinin kuruması
+- Kulak zarının yırtılması
+- Kan basıncının düşmesi
+- Vücudun fazla su alması
+! Kuruyan burun içi örtüsü çatlar ve buradaki ince damarlar kolayca kanar. Alerji, darbe ve yüksek tansiyon da burun kanaması nedenidir.
+
+@ iy790 kanama
+? Burun kanaması yeni duran kişiye ne önerilmelidir?
++ Burnunu sümkürmemesi
+- Burnunu sıcak suyla yıkaması
+- Burnundaki kabuğu koparması
+- Hemen ağır spor yapması
+! Sümkürmek ve burnu kurcalamak yeni oluşan pıhtıyı yerinden oynatır. Bu da kanamayı yeniden başlatabilir.
+
+@ iy791 kanama
+? Başını çarpmamış bir kişinin kulak kepçesi çizilmiş ve hafifçe kanamaktadır. Uygun uygulama hangisidir?
++ Temiz bir bezle silinip temizlenmesi
+- Kulak yoluna pamuk sıkıştırılması
+- Kulak yoluna alkol damlatılması
+- Kulağın sıcak suyla doldurulması
+! Hafif kulak kanamasında dışarıdaki kan temiz bezle temizlenir. Kulak yoluna bir şey sokmak veya damlatmak zarar verebilir.
+
+@ iy792 kanama
+? Kulağından kan gelen kişinin bilinci kapalıdır, solunumu vardır ve omurga yaralanması düşünülmemektedir. Nasıl yatırılmalıdır?
++ Kanayan kulağı altta kalacak şekilde yan
+- Kanayan kulağı üstte kalacak şekilde yan
+- Başı yüksekte olacak şekilde sırtüstü
+- Yüzü yere dönük olacak şekilde yüzüstü
+! Kanayan kulak altta olunca kan dışarı akar ve içeride birikmez. Yan yatış soluk yolunun açık kalmasına da yardım eder.
+
+@ iy793 kanama
+? Başını çarpan kişinin kulağından gelen kan neden kulak yolu tıkanarak durdurulmaya çalışılmaz?
++ Kan ve sıvı içeride birikebilir
+- Kulak yolu fazla ısınabilir
+- Kulağın işitmesi geçici artabilir
+- Kulak kepçesi soğuktan donabilir
+! Kafatası kırığında kulaktan kan veya beyin omurilik sıvısı gelebilir. Akış engellenmez, kulak üzerine temiz bez hafifçe konur.
+
+@ iy794 kanama
+? Kopan uzuv için hazırlanan ikinci torbadaki su ve buz oranı nasıl olmalıdır?
++ 1 ölçek su, 2 ölçek buz
+- 2 ölçek su, 1 ölçek buz
+- 3 ölçek su, 1 ölçek buz
+- 4 ölçek su, 1 ölçek buz
+! Bu karışım parçayı dondurmadan soğuk tutar. Kopan parça bu karışıma doğrudan değil, su geçirmez torba içinde konur.
+
+@ iy795 kanama
+? Kopan uzuv parçası yaralıyla birlikte en geç kaç saat içinde sağlık kuruluşuna ulaştırılmalıdır?
++ 6
+- 12
+- 18
+- 24
+! Kansız kalan doku zamanla canlılığını yitirir. Uygun koşulda saklanan parça en geç 6 saat içinde hastaneye ulaştırılmalıdır.
+
+@ iy796 kanama
+? Kopan parmağın konduğu torbanın üzerine ne yazılmalıdır?
++ Yaralının adı ve soyadı
+- Yaralının ev adresi
+- Yaralının kan basıncı
+- Kazaya karışan aracın plakası
+! Ad ve soyad, özellikle birden fazla yaralı olduğunda parçanın karışmasını önler.
+
+@ iy797 kanama
+? Kopan uzuv parçası hastaneye nasıl gönderilmelidir?
++ Yaralıyla aynı araçta
+- Yaralının ameliyatından sonra
+- Yaralıdan ayrı bir araçta
+- Posta kolisiyle, ertesi gün
+! Parça ile yaralı birlikte ulaşırsa ameliyat için zaman kaybedilmez ve parçanın karışması ya da kaybolması önlenir.
+
+@ iy798 kanama
+? Kopan parmağın doğrudan buzun içine konması neden sakıncalıdır?
++ Doku donarak zarar görür
+- Doku ısınarak bozulur
+- Parçadaki kan hızla sulanır
+- Parça su çekerek yumuşar
+! Buzla doğrudan temas hücreleri dondurur ve parçanın yerine dikilme şansını azaltır. Bu yüzden arada su geçirmez torba bulunur.
+
+@ iy799 kanama
+? Parmağı tam kopmamış, deriyle tutunan yaralıda parmak için ne yapılmalıdır?
++ Normal konumuna getirilip temiz bezle sarılır
+- Ters yöne bükülüp sıkıca bağlanır
+- Bol suyla ıslatılıp açıkta bırakılır
+- Tutunan deri gerilip aşağı sarkıtılır
+! Kopmayan yapılar korunur ve parça olağan konumunda sarılır. Temiz ve kuru bezin üzerine buz paketi konabilir.
+
+@ iy800 kanama
+? Makineye kolunu kaptıran işçinin eli bilekten kopmuş, kol ucu yoğun kanamaktadır. İlk öncelik hangisidir?
++ Kol ucundaki kanamayı durdurmak
+- Kopan eli arayıp yıkamak
+- Kopan eli buz torbasına koymak
+- Kopan eli yerine bağlamak
+! Kan kaybı yaşamı doğrudan tehdit eder. Kopan parçanın saklanması, yaralının kanaması kontrol altına alındıktan sonra düşünülür.
+
+@ iy801 kanama
+? Kol kanamasında turnikeyi sıkan ilk yardımcı, daha fazla sıkmayı ne zaman kesmelidir?
++ Kanama durduğunda
+- Kol tamamen morardığında
+- Yaralının ağrısı tamamen geçtiğinde
+- Yaralının bilinci kapandığında
+! Kanama durduktan sonra daha fazla sıkmak dokulara gereksiz zarar verir. Sıkılan turnike ekip gelene kadar gevşetilmez veya açılmaz.
+
+@ iy802 kanama
+? Turnike yapmak için ince ip veya tel kullanılması neden sakıncalıdır?
++ Deriyi ve alttaki dokuyu keser
+- Kanın pıhtılaşmasını hızlandırır
+- Vücut sıcaklığını düşürür
+- Kan basıncını tehlikeli artırır
+! Dar ve sert malzeme basıncı ince bir çizgide toplar. Bu durum deriyi, damarları ve sinirleri yaralar.
+
+@ iy803 kanama
+? Boynunun yan tarafı kesilen ve kanayan bilinci açık yaralıda hangisi uygulanmalıdır?
++ Yara üzerine doğrudan bası
+- Boyun çevresine turnike
+- Boynu saran sıkı bandaj
+- Boynun iki yanına birlikte bası
+! Boyna turnike ya da çepeçevre sıkı sargı yapılmaz. Bunlar soluk yolunu ve beyne giden kanı engeller, bu nedenle yalnızca yaraya bastırılır.
+
+@ iy804 kanama
+? Yardım sırasında ilk yardımcının eline yaralının kanı bulaşmıştır. Yardım bittikten sonra ne yapmalıdır?
++ Ellerini su ve sabunla yıkamalıdır
+- Ellerini kuru peçeteyle silip bırakmalıdır
+- Ellerini benzinle ovup kurutmalıdır
+- Kanın kendiliğinden kurumasını beklemelidir
+! Kanla bulaşan hastalıklar olabilir. Su ve sabunla yıkamak bulaşma riskini azaltır, benzin gibi maddeler ise deriye zarar verir.
+
+@ iy805 kanama
+? Kanayan yaraya tütün veya kahve basılması neden yanlıştır?
++ Yarada enfeksiyona yol açabilir
+- Kanı anında sulandırır
+- Kan basıncını hızla yükseltir
+- Yaranın kenarlarını uyuşturur
+! Bu maddeler temiz değildir ve yaraya mikrop taşır. Sonradan yaranın temizlenmesini ve değerlendirilmesini de güçleştirir.
+
+@ iy806 kanama
+? Aşağıdakilerden hangisi doğal deliklerden olan kanamaya örnektir?
++ Kulaktan kan gelmesi
+- Dizdeki sıyrığın kanaması
+- Avuçtaki kesiğin kanaması
+- Alındaki yarığın kanaması
+! Kulak, burun, ağız, makat ve üreme organlarından gelen kanamalar bu gruptadır. Diğerleri deri yarasından olan kanamalardır.
+
+@ iy807 kanama
+? Bacağı kanayan yaralının ağrısı için arkadaşı aspirin vermek istiyor. Aspirin bu durumda neden sakıncalıdır?
++ Pıhtılaşmayı zorlaştırır
+- Damarları tamamen tıkar
+- Vücut sıcaklığını yükseltir
+- Kanın rengini koyulaştırır
+! Aspirin kan pulcuklarının işlevini azaltır ve kanamayı uzatabilir. Ayrıca ciddi yaralıya ağızdan hiçbir şey verilmez.
+
+@ iy808 kanama
+? Uyluğundan ağır kanaması olan yaralıda uygulamaların doğru sırası hangisidir?
++ Doğrudan bası, basınçlı bandaj, durmazsa turnike
+- Turnike, doğrudan bası, durmazsa basınçlı bandaj
+- Basınçlı bandaj, turnike, durmazsa doğrudan bası
+- Turnike, basınçlı bandaj, durmazsa doğrudan bası
+! Önce en basit ve dokuya en az zarar veren yöntem uygulanır. Turnike, bası ve basınçlı bandajla durmayan ağır uzuv kanaması içindir.
+
+@ iy809 kanama
+? Göğsünü çarpan kişinin öksürürken ağzından açık kırmızı, köpüklü kan geliyor. Kanama en çok hangi organı düşündürür?
++ Akciğeri
+- Mideyi
+- Böbreği
+- Karaciğeri
+! Kan akciğerde havayla karıştığı için köpüklü ve açık renkli görünür. Bu bulgu acil tıbbi yardım gerektirir.
+
+@ iy810 kanama
+? Karın ağrısı olan kişi kahve telvesi görünümünde kusmuştur. Bu bulgu neyi düşündürür?
++ Mide kanamasını
+- Burun kemiği kırığını
+- Safra kesesi taşını
+- Soluk borusu tıkanıklığını
+! Midede bekleyen kan asitle karşılaşınca koyulaşır ve kahve telvesine benzer. Kişiye bir şey yedirilmeden 112 aranır.
+
+@ iy811 kanama
+? Kan kaybeden yaralının vücut sıcaklığının düşmesi neden istenmez?
++ Kanın pıhtılaşması zorlaşır
+- Yaranın rengi değişir
+- Tansiyon çok yükselir
+- Yaranın kenarları kapanır
+! Vücut soğudukça pıhtılaşma bozulur ve kanama uzar. Bu nedenle kan kaybeden kişinin üzeri örtülür.
+
+@ iy812 kanama
+? Bacağındaki kanama bandajla durdurulan yaralının üzeri battaniyeyle örtülecektir. Bandajlı bölge nasıl bırakılmalıdır?
++ Görülebilecek şekilde açıkta
+- Battaniyenin altında, kapalı
+- Üzerine ağır bir eşya konarak
+- Battaniyeye sıkıca bağlanarak
+! Kanama yeniden başlarsa örtünün altında fark edilmeyebilir. Bandajlı bölge açıkta kalınca kolayca izlenir.
+
+@ iy813 kanama
+? Ayakta duran yaşlı kişinin bacağındaki varisli damar çatlamış ve kanıyor. İlk uygulama hangisi olmalıdır?
++ Yatırıp kanayan yere bastırmak
+- Yürüterek dolaşımı hızlandırmak
+- Bacağını sıcak suya sokmak
+- Oturtup bacağını aşağı sarkıtmak
+! Ayakta durmak bacak toplardamarlarındaki basıncı yükseltir ve kanamayı artırır. Yatırıp doğrudan bastırmak kan kaybını azaltır.
+
+@ iy814 kanama
+? Avucunun içi kesilen ve yarasında cam kalmayan kişi, bası uygulamasını kendi kendine en kolay nasıl sürdürür?
++ Temiz bezi avucunda sıkarak
+- Parmaklarını geriye gererek
+- Elini aşağı sarkıtıp sallayarak
+- Bezi bileğine gevşekçe dolayarak
+! Yaranın üzerine konan bez yumruk içinde sıkıldığında bası doğrudan kesiğin üzerine gelir.
+
+@ iy815 sok
+? Aşağıdakilerden hangisi tıkayıcı nedenlere bağlı şoka örnektir?
++ Akciğere pıhtı atması sonucu gelişen şok
+- Şiddetli ishal sonucu gelişen şok
+- Arı sokması sonucu gelişen şok
+- Yaygın enfeksiyon sonucu gelişen şok
+! Büyük bir pıhtı kanın akciğere geçişini engeller ve kalbin pompaladığı kan azalır. Akciğer sönmesi ve kalp çevresinde kan toplanması da bu gruptadır.
+
+@ iy816 sok
+? Şokta dokularda oluşan hasarın büyüklüğü öncelikle neye bağlıdır?
++ Oksijensiz kalınan süreye
+- Kişinin boy uzunluğuna
+- Havanın nem oranına
+- Kişinin ten rengine
+! Hücreler oksijensiz kaldıkça zarar artar. Bu yüzden şokta erken fark etme ve erken yardım çok önemlidir.
+
+@ iy817 sok
+? Şoktaki kişinin solunumu genellikle nasıldır?
++ Hızlı ve yüzeysel
+- Yavaş ve derin
+- Normal hızda ve derin
+- Yavaş ve hırıltılı
+! Dokulara giden oksijen azalınca vücut solunumu hızlandırır. Soluklar sık ama yüzeyseldir.
+
+@ iy818 sok
+? Şok geliştikçe kan basıncında (tansiyonda) hangi değişiklik beklenir?
++ Düşer
+- Yükselir
+- Hiç değişmez
+- Önce düşer, sonra çok yükselir
+! Dolaşan kan azalınca veya damarlar genişleyince basınç düşer. Yaşamsal organlara giden kan da yetersizleşir.
+
+@ iy819 sok
+? Aşağıdakilerden hangisi şok belirtilerinden değildir?
++ Yavaş ve dolgun nabız
+- Dudak çevresinde solukluk
+- Susuzluk hissi
+- Baş dönmesi ve güçsüzlük
+! Şokta kalp, eksilen dolaşımı karşılamak için hızlanır. Nabız bu nedenle hızlı ve zayıf alınır.
+
+@ iy820 sok
+? Göğsünden yaralanan ve soluk darlığı çeken kişide şok belirtileri de vardır. Bacaklarının yükseltilmesi neden uygun değildir?
++ Solunumunu daha da zorlaştırabilir
+- Bacaklarda ödem oluşturabilir
+- Kanın pıhtılaşmasını durdurabilir
+- Vücut sıcaklığını hızla yükseltir
+! Bacaklar kalkınca karın organları göğse doğru itilir ve solunum güçleşir. Göğüs yaralanmasında bu nedenle bacaklar kaldırılmaz.
+
+@ iy821 sok
+? Şiddetli göğüs ağrısı olan, soğuk terleyen ve cildi solan kişide kalp krizi düşünülüyor. Bacaklar için hangisi doğrudur?
++ Yukarı kaldırılmamalıdır
+- 30 cm kaldırılmalıdır
+- 60 derece kaldırılmalıdır
+- Sırayla kaldırılıp indirilmelidir
+! Bacaklar yükselince kalbe dönen kan artar ve zorlanan kalbin yükü çoğalır. Kalp krizi şüphesinde bu uygulama yapılmaz.
+
+@ iy822 sok
+? Şok pozisyonunda yaralının bacaklarının altına hangisinin konması uygundur?
++ Katlanmış kalın battaniye
+- Yuvarlanabilen boş bidon
+- Keskin kenarlı metal kutu
+- Devrilebilen dar tabure
+! Destek yumuşak, geniş ve sabit olmalıdır. Kayan veya sert bir destek bacakların düşmesine ve yeni yaralanmaya yol açar.
+
+@ iy823 sok
+? Kan kaybeden kişinin ayakları yükseltilince bacağındaki ağrı belirgin şekilde artıyor. Ne yapılmalıdır?
++ Bacaklar indirilip düz yatırılmalıdır
+- Bacaklar daha yukarı kaldırılmalıdır
+- Kişi hemen ayağa kaldırılmalıdır
+- Kişi yüzüstü çevrilmelidir
+! Hareket veya pozisyon ağrıya neden oluyorsa ayaklar yükseltilmez. Fark edilmemiş bir kırık bulunabilir.
+
+@ iy824 sok
+? Şok pozisyonunda ayakların yükseltilmesinin amacı nedir?
++ Beyin ve kalbe dönen kanı artırmak
+- Bacaklardaki kas ağrısını gidermek
+- Ayakların daha çabuk ısınmasını sağlamak
+- Midenin kısa sürede boşalmasını sağlamak
+! Bacaklardaki kanın bir bölümü yer çekiminin etkisiyle gövdeye döner. Böylece yaşamsal organların kanlanması desteklenir.
+
+@ iy825 sok
+? Şok pozisyonundaki kişinin başının altına yakını kalın bir yastık koymak istiyor. Ne yapılmalıdır?
++ Yastık konmayıp baş düz tutulmalıdır
+- Yastık konup üzerine bir tane eklenmelidir
+- Yastık konup baş öne eğilmelidir
+- Yastık konmayıp baş yana sarkıtılmalıdır
+! Şok pozisyonunda kişi düz olarak sırtüstü yatar. Başın yükseltilmesi beyne giden kanı azaltır.
+
+@ iy826 sok
+? Şok belirtileri olan kişinin kravatı ve kemeri sıkıdır. Bunlar için ne yapılmalıdır?
++ Bekletmeden gevşetilmelidir
+- Biraz daha sıkılmalıdır
+- Ekip gelene kadar ellenmemelidir
+- Boynuna ve beline sabitlenmelidir
+! Sıkan giysiler solunumu ve kan dolaşımını güçleştirir. Gevşetmek için kişinin fazla hareket ettirilmesi gerekmez.
+
+@ iy827 sok
+? İlaç iğnesinden sonra fenalaşan kişide hangi bulgu, basit bayılmadan çok anafilaktik şoku düşündürür?
++ Yüzde şişme ve yaygın döküntü
+- Yatınca hızla kendine gelme
+- Kısa süreli göz kararması
+- Ayağa kalkınca baş dönmesi
+! Yüz, dil ve boğazda şişme, döküntü ve nefes darlığı ağır alerjiyi gösterir. Bayılma ise genellikle yatınca kısa sürede düzelir.
+
+@ iy828 sok
+? Aşağıdakilerden hangisi anafilaktik şoka neden olabilir?
++ Penisilin iğnesi yapılması
+- Uzun süre ayakta kalınması
+- Ayak bileğinin burkulması
+- Burnun kısa süre kanaması
+! Anafilaktik şok ağır bir alerjik tepkidir. İlaçlar, besinler ve böcek sokmaları başlıca nedenleridir.
+
+@ iy829 sok
+? Kan kaybeden kişide şok gelişirken susuzluk hissi neden ortaya çıkar?
++ Dolaşan sıvı azaldığı için
+- Vücut aşırı ısındığı için
+- Mide boş kaldığı için
+- Kan şekeri yükseldiği için
+! Kan kaybıyla damarlardaki sıvı azalır ve vücut su isteği oluşturur. Buna rağmen kişiye ağızdan su verilmez.
+
+@ iy830 sok
+? Göğsüne ağır darbe alan kişide içeride biriken hava akciğeri söndürmüştür. Bu durum neden şoka yol açabilir?
++ Kalbe kan dönüşünü engelleyebilir
+- Kanın pıhtılaşmasını hızlandırır
+- Kandaki şeker miktarını düşürür
+- Vücuttan sıvı atılmasını artırır
+! Göğüste biriken hava kalbe ve büyük damarlara bası yapabilir. Kalp yeterince dolamayınca dokulara giden kan azalır.
+
+@ iy831 sok
+? Kazada yaralanan kişinin cildi soğuk ve nemli, nabzı hızlı ve zayıftır. Tansiyon ölçecek alet yoktur. İlk yardımcı ne yapmalıdır?
++ Belirtilere göre şok kabul edip yardıma başlamalıdır
+- Tansiyon aleti bulununcaya kadar beklemelidir
+- Tansiyon ölçülemediği için kişiyi oturtup izlemelidir
+- Belirtiler geçinceye kadar kişiyi yavaşça yürütmelidir
+! Şok, belirtilerden tanınabilir ve ölçüm beklemek zaman kaybettirir. Yaralı yatırılır, 112 aranır ve varsa kanaması durdurulur.
+
+@ iy832 sok
+? Bayılma ile şok arasındaki farkla ilgili hangisi doğrudur?
++ Şok yatmakla kendiliğinden düzelmez
+- Bayılma her zaman kan kaybından olur
+- Şokta bilinç baştan sona açık kalır
+- Bayılma şoktan daha uzun sürer
+! Bayılma kısa süreli ve geçicidir, kişi yatınca genellikle çabuk kendine gelir. Şok ise nedeni giderilmezse ilerler.
+
+@ iy833 sok
+? Ağır kan kaybına bağlı şokta ilk yardım uygulansa bile neden mutlaka hastaneye ulaşmak gerekir?
++ Kaybedilen kan orada yerine konur
+- Şok belirtileri ilk yardımla artar
+- Yaralıya evde ilaç bulunamaz
+- Yaranın pansumanı orada yenilenir
+! İlk yardım kanamayı durdurur ve kötüleşmeyi yavaşlatır. Kan, damar yolundan sıvı ve ameliyat ise ancak hastanede sağlanır.
+
+@ iy834 sok
+? Kan kaybından şoka giren kişiye çevredekiler tokat atıp ayıltmaya çalışıyor. İlk yardımcı ne yapmalıdır?
++ Engel olup kişiyi sakin ve hareketsiz tutmalıdır
+- Daha hızlı ayılması için yüzüne buzlu su dökmelidir
+- Kollarından çekip kişiyi oturur duruma getirmelidir
+- Burnuna kolonya tutup derin soluk aldırmalıdır
+! Sarsmak ve oturtmak dolaşımı daha da bozar. Kişi yatırılır, hareket ettirilmez, kanaması durdurulur ve yardım istenir.
+
+@ iy835 sok
+? Şok pozisyonunda yatan kişinin solunumu durmuştur. Ne yapılmalıdır?
++ Hemen temel yaşam desteğine başlanmalıdır
+- Bacakları biraz daha yukarı kaldırılmalıdır
+- Üzerine ikinci bir battaniye örtülmelidir
+- Birkaç dakika daha beklenip bakılmalıdır
+! Solunumun durması yaşamı doğrudan tehdit eder. Pozisyonla zaman yitirilmez, kalp masajı ve solunum desteğine geçilir.
+
+@ iy836 sok
+? Koyu tenli bir yaralıda şoka bağlı solukluk en iyi nereden anlaşılır?
++ Dudak içi ve tırnak yatağından
+- Kol ve bacak derisinden
+- Sırt ve omuz derisinden
+- Kulak arkası ve enseden
+! Koyu tende solukluk deriden zor fark edilir. Dudak içi ve tırnak yatağı gibi renk maddesinin az olduğu yerler daha güvenilirdir.
+
+@ iy837 sok
+? Yaralının tırnağına kısa süre bastırılıp bırakılmış, beyazlayan tırnağın pembeleşmesi normalden uzun sürmüştür. Bu neyi düşündürür?
++ Dolaşımın yetersiz olduğunu
+- Parmakta kırık olmadığını
+- Bilincin tamamen açık olduğunu
+- Vücut sıcaklığının yükseldiğini
+! Bastırınca boşalan ince damarların yeniden dolması dolaşım hakkında bilgi verir. Uzayan süre şok yönünden uyarıcıdır.
+
+@ iy838 sok
+? Soğuk asfaltta yatan şoktaki yaralının ısı kaybı nasıl azaltılmalıdır?
++ Az oynatarak altına ve üstüne örtü konarak
+- Kolları ve bacakları kuvvetle ovularak
+- Ayağa kaldırılıp yavaş yavaş yürütülerek
+- Göğsüne sıcak su dökülüp örtülerek
+! Vücut soğuk zemine de ısı kaybeder. Yaralı fazla hareket ettirilmeden alttan ve üstten yalıtılır.
+
+@ iy839 sok
+? Şok ağırlaştıkça kişinin bilincinde hangi değişiklik beklenir?
++ Huzursuzluğun yerini uyku hâli alır
+- Uyku hâlinin yerini uyanıklık alır
+- Dikkat ve bellek giderek güçlenir
+- Bilinç hiçbir aşamada etkilenmez
+! Beyne giden oksijen azaldıkça önce huzursuzluk görülür. Ardından uyku hâli gelişir ve bilinç kapanabilir.
+
+@ iy840 sok
+? Şoktaki kişide idrar miktarı neden azalır?
++ Böbreklere giden kan azaldığı için
+- Mesane tamamen boşaldığı için
+- Kişi çok fazla terlediği için
+- Bağırsaklar daha hızlı çalıştığı için
+! Vücut kanı öncelikle beyin ve kalbe yönlendirir. Böbreklerin kanlanması azalınca süzdükleri idrar da azalır.
+
+@ iy841 sok
+? Kazadan sonra şok belirtileri gösteren bilinci açık yaralı "Öleceğim" diyerek paniğe kapılıyor. İlk yardımcının en uygun davranışı hangisidir?
++ Yanında kalıp yapılanları sakince anlatmak
+- Durumunun çok ağır olduğunu vurgulamak
+- Sakinleşmesi için onu yalnız bırakmak
+- Yüksek sesle susmasını istemek
+! Korku ve telaş nabzı hızlandırır, oksijen gereksinimini artırır. Güven vermek ve yanında kalmak ilk yardımın parçasıdır.
+
+@ iy842 sok
+? Kan kaybına bağlı şoktaki kişinin oturtulması neden sakıncalıdır?
++ Beyne giden kan azalır
+- Akciğerler tamamen kapanır
+- Kan basıncı aşırı yükselir
+- Kan daha hızlı pıhtılaşır
+! Oturunca kan yer çekimiyle bacaklarda toplanır. Zaten düşük olan kan basıncı beyni beslemeye yetmez ve bilinç kapanabilir.
+
+@ iy843 sok
+? Bacağındaki dış kanama durdurulan yaralının nabzı giderek hızlanıyor ve soruları karıştırmaya başlıyor. Bu neyi gösterir?
++ Şokun ilerlediğini
+- Yaranın iyileştiğini
+- Bandajın gevşediğini
+- Ağrının azaldığını
+! Dış kanamanın durması tehlikenin bittiği anlamına gelmez. Hızlanan nabız ve bulanan bilinç dolaşımın kötüleştiğini gösterir.
+
+@ iy844 sok
+? Kolundaki kapalı yaralanma nedeniyle içeriye kanaması olduğu düşünülen kişide şok belirtileri başlıyor. Kol için ne yapılmalıdır?
++ Oynamayacak şekilde sabitlenmelidir
+- Sıcak kompresle ısıtılmalıdır
+- Masaj yapılarak gevşetilmelidir
+- Aşağı yukarı hareket ettirilmelidir
+! Hareket kanamayı artırır. Kol veya bacaktan kaynaklanan iç kanamada uzuv hareketsiz tutulmalıdır.
+
+@ iy845 sok
+? Şoktaki yaralının çevresinde kalabalık toplanmış, iyice yaklaşmıştır. İlk yardımcı ne istemelidir?
++ Kalabalığın uzaklaşmasını
+- Yaralının etrafını sıkıca sarmasını
+- Kalabalığın yaralıyı oturtmasını
+- Herkesin yaralıya soru sormasını
+! Yaralının temiz hava alması ve sakin kalması gerekir. Kalabalık, ekibin yaralıya ulaşmasını da güçleştirir.
+
+@ iy846 sok
+? Şoktaki kişinin bilinci bulanıktır ve yakını su içirmek istemektedir. En acil tehlike hangisidir?
++ Suyun soluk yoluna kaçması
+- Suyun kanı koyulaştırması
+- Suyun tansiyonu çok yükseltmesi
+- Suyun vücudu aşırı ısıtması
+! Bilinç bulanıkken yutma refleksi zayıflar. İçilen su akciğere kaçarak soluk yolunu tıkayabilir.
+
+@ iy847 sok
+? Kan kaybeden yaralının nabzı şah damarından alınıyor, el bileğinden alınamıyor. Bu durum en çok neyi düşündürür?
++ Kan basıncının düştüğünü
+- Kan basıncının yükseldiğini
+- Kalbin tamamen durduğunu
+- Solunumun normale döndüğünü
+! Basınç düşünce kalpten uzaktaki damarlarda nabız kaybolur. Boyundaki büyük damarda ise nabız daha uzun süre alınabilir.
+
+@ iy848 sok
+? Bacağından yoğun kanayan, bilinci açık ve şok belirtileri başlayan yaralı için doğru sıra hangisidir?
++ Yatırmak, kanamaya bastırmak, üzerini örtmek
+- Su içirmek, üzerini örtmek, kanamaya bastırmak
+- Oturtmak, üzerini örtmek, su içirmek
+- Üzerini örtmek, yürütmek, kanamaya bastırmak
+! Yatırmak dolaşımı destekler, kanamanın durdurulması ise şokun nedenini hedef alır. Ardından ısı kaybı önlenir, ağızdan bir şey verilmez.
+
+@ iy849 yara
+? Deri veya mukoza bütünlüğünün bir darbe sonucu bozulmasına ne ad verilir?
++ Yara
+- Çıkık
+- Burkulma
+- Ödem
+! Deri koruyucu bir örtüdür. Bütünlüğü bozulunca kanama olabilir ve mikroplar vücuda girebilir.
+
+@ iy850 yara
+? Cam parçasıyla oluşan, kenarları düzgün ve derinliği kolay belirlenen yara hangi türdendir?
++ Kesik yara
+- Ezikli yara
+- Parçalı yara
+- Delici yara
+! Bıçak ve cam gibi keskin cisimler düzgün kenarlı kesikler oluşturur. Ezikli ve parçalı yaraların kenarları ise düzensizdir.
+
+@ iy851 yara
+? Kolun üzerine taş düşmesi sonucu oluşan, kenarları zedelenmiş ve az kanayan yara hangi türdendir?
++ Ezikli yara
+- Kesik yara
+- Delici yara
+- Cerrahi yara
+! Taş, sopa ve yumruk gibi künt etkenler dokuyu ezer. Kanama fazla olmasa da doku zedelenmesi ve hassasiyet belirgindir.
+
+@ iy852 yara
+? Delici yaraların ayırt edici özelliği hangisidir?
++ Derinliğinin genişliğinden fazla olması
+- Yalnızca derinin en üstünü sıyırması
+- Deride hiçbir açıklık oluşturmaması
+- Derinliğinin dışarıdan kolayca ölçülmesi
+! Uzun ve sivri cisimler deride küçük bir delik açar, ancak derine iner. Bu nedenle yaranın görünüşü yanıltıcıdır.
+
+@ iy853 yara
+? Elini dönen bir makineye kaptıran kişide dokular çekilip kopmuş, yara kenarları düzensizdir. Bu yara hangi türdendir?
++ Parçalı yara
+- Kesik yara
+- Delici yara
+- Sıyrık yara
+! Parçalı yara dokular üzerindeki çekme etkisiyle oluşur. Deri, kas ve damarlar birlikte zarar görebilir.
+
+@ iy854 yara
+? Bir yaranın üzerinden en az kaç saat geçmişse yara gecikmiş, yani enfeksiyon riski yüksek sayılır?
++ 6
+- 12
+- 18
+- 24
+! Zaman geçtikçe yaradaki mikroplar çoğalır. Bu nedenle 6 saatten fazla gecikmiş yaralar kirli yara grubunda değerlendirilir.
+
+@ iy855 yara
+? Aşağıdaki yaralardan hangisinde enfeksiyon riski en yüksektir?
++ Köpek ısırığı yarası
+- Ameliyatta açılan kesik
+- Kâğıdın yaptığı ince çizik
+- Derisi açılmamış ezik
+! Hayvanın ağzındaki mikroplar dişlerle dokunun içine taşınır. Isırık yaraları bu yüzden kirli yara sayılır ve hekim değerlendirmesi gerekir.
+
+@ iy856 yara
+? Aşağıdakilerden hangisi ciddi yara olarak değerlendirilip tıbbi yardım gerektirir?
++ İçinde kemiğin göründüğü yara
+- Kısa sürede kanaması duran çizik
+- Üst deriyle sınırlı küçük sıyrık
+- Tırnak kenarındaki deri soyulması
+! Kas veya kemiğin göründüğü, kenarları birleşmeyen ya da kanaması durmayan yaralar ciddi kabul edilir.
+
+@ iy857 yara
+? Eline çivi batan kişinin tetanos riskini değerlendirmek için hangi bilgi en yararlıdır?
++ Son tetanos aşısının tarihi
+- En son yediği yemeğin türü
+- Daha önce geçirdiği kırıklar
+- Kullandığı gözlük numarası
+! Tetanosa karşı koruma aşıyla sağlanır ve zamanla azalır. Aşı bilgisi, hekimin yeni doz gerekip gerekmediğine karar vermesini sağlar.
+
+@ iy858 yara
+? Kazadan sonra yaralının kulak arkasında ve göz çevresinde morluk belirmiştir. Bu bulgu en çok neyi düşündürür?
++ Kafatası kırığını
+- Köprücük kemiği kırığını
+- Çene ekleminin burkulmasını
+- Boyun kasının zorlanmasını
+! Kafatası tabanındaki kırıktan sızan kan bu bölgelerde deri altında toplanabilir. Yaralı oynatılmaz ve 112 aranır.
+
+@ iy859 yara
+? Başını çarpan bilinci açık kişinin burnundan su gibi berrak bir sıvı geliyor. Doğru davranış hangisidir?
++ Akışı durdurmaya çalışmadan 112'yi aramak
+- Burun deliklerini pamukla sıkıca doldurmak
+- Kişiden burnunu kuvvetle sümkürmesini istemek
+- Burun içini tuzlu suyla iyice yıkamak
+! Bu sıvı beyin omurilik sıvısı olabilir ve kafatası kırığını düşündürür. Burnu tıkamak veya yıkamak sıvı birikmesine ve enfeksiyona yol açabilir.
+
+@ iy860 yara
+? Kaskı olmadan düşen bisikletli, kazayı ve öncesindeki birkaç dakikayı hatırlamıyor. Bu durum neyi düşündürür?
++ Beynin darbeden etkilendiğini
+- Kulak zarının yırtıldığını
+- Kan şekerinin yükseldiğini
+- Göz sinirinin zedelendiğini
+! Darbe sonrası hafıza kaybı baş yaralanması belirtisidir. Kişi kendini iyi hissetse bile sağlık kuruluşunda değerlendirilmelidir.
+
+@ iy861 yara
+? Göğsünün sol tarafına darbe alan bilinci açık yaralı yarı oturtulmuştur. Hangi yöne doğru eğilmesi istenir?
++ Sola
+- Sağa
+- Arkaya
+- Tam öne
+! Yaralı tarafa eğilmek o bölgenin hareketini azaltır ve ağrıyı hafifletir. Sağlam akciğer de daha rahat çalışır.
+
+@ iy862 yara
+? Göğsünün sağ tarafına demir çubuk saplanan kişinin bilinci kapalı, solunumu vardır. Derlenme pozisyonunda hangi tarafı altta kalmalıdır?
++ Sağlam olan sol tarafı
+- Çubuğun bulunduğu sağ tarafı
+- Çubuk çıkarılıp sağ tarafı
+- Çubuk çıkarılıp sol tarafı
+! Saplanmış cisim varken yaralı sağlam tarafına çevrilir. Böylece cisme yüklenilmez, cisim de yerinden çıkarılmaz.
+
+@ iy863 yara
+? Karna saplanmış bıçağın yerinden çıkarılması neden tehlikelidir?
++ Tuttuğu kanama birden artabilir
+- Karın kasları aniden kasılır
+- Yara kendiliğinden hemen kapanır
+- Vücut sıcaklığı aniden yükselir
+! Saplanan cisim zedelediği damara bası yaparak kanamayı sınırlayabilir. Çıkarılması hem kanamayı hem de doku hasarını artırır.
+
+@ iy864 yara
+? Göğsüne darbe alan kişide aşağıdaki değişikliklerden hangisi durumun kötüleştiğini gösterir?
++ Dudaklarının morarması
+- Cümlelerini uzatması
+- Ağrısının hafiflemesi
+- Cildinin pembeleşmesi
+! Morarma, kanın yeterince oksijenlenmediğini gösterir. Solunum yakından izlenir ve durması hâlinde temel yaşam desteğine başlanır.
+
+@ iy865 yara
+? Bıçakla yaralanan kişinin karnı tahta gibi sert ve çok ağrılıdır. Bu bulgu nasıl yorumlanır?
++ Durumun ciddi olduğu düşünülür
+- Kasların üşüdüğü düşünülür
+- Yaranın yüzeysel olduğu anlaşılır
+- Kanamanın durduğu anlaşılır
+! Karın içine kan veya bağırsak içeriği yayılınca karın kasları sertleşir. Bu bulgu acil hastane tedavisi gerektirir.
+
+@ iy866 yara
+? Karnından dışarı bağırsak çıkan yaralıda üzerine örtülen nemli bezin üstü ne ile kapatılmalıdır?
++ Temiz şeffaf gıda ambalajıyla
+- Pamuk ve kolonyayla
+- Buz dolu bir torbayla
+- Ağır bir havlu rulosuyla
+! Şeffaf ambalaj veya alüminyum folyo nemin ve ısının korunmasına yardım eder. Üzerine organları sıkmayan bir bandaj yapılır.
+
+@ iy867 yara
+? Karından dışarı çıkan organların üzerine kuru değil nemli bez konmasının nedeni nedir?
++ Organların kurumasını önlemek
+- Organların içeri girmesini sağlamak
+- Kanın daha hızlı akmasını sağlamak
+- Karın kaslarını sıkılaştırmak
+! Dışarıda kalan organ yüzeyi hızla kurur ve zarar görür. Kuru bez ayrıca dokuya yapışabilir.
+
+@ iy868 yara
+? Bisikletten düşerken karnını gidona çarpan çocukta hangi bulgu en acil uyarıdır?
++ Karnın giderek şişip sertleşmesi
+- Dizinde küçük bir sıyrık olması
+- Avuçlarının tozlu ve kirli olması
+- Dirseğinde hafif kızarıklık olması
+! Gidon darbesi dışarıdan hafif görünse de dalak veya karaciğeri yaralayabilir. Şişen ve sertleşen karın iç kanama belirtisi olabilir.
+
+@ iy869 yara
+? Kazadan sonra sürücünün karnında emniyet kemeri boyunca morluk ve artan ağrı vardır. Sürücü "Geçer" diyor. Doğru öneri hangisidir?
++ Sağlık kuruluşuna başvurması
+- Morluğa sıcak su torbası koyması
+- Karnına masaj yapıp dinlenmesi
+- Ağrı kesici alıp yola devam etmesi
+! Kemer izi ve artan ağrı, iç organ yaralanmasının dışarıdan görünen işareti olabilir. Belirtiler saatler içinde ağırlaşabilir.
+
+@ iy870 yara
+? Bacağı ağır bir beton blok altında kalan yaralının kurtarılması ilk yardımcı için güvenli değildir. Ne yapılmalıdır?
++ Ekip beklenirken yaşam bulgularını izlemek
+- Bacağı kuvvetle çekerek çıkarmak
+- Bloğu tek başına kaldırmayı denemek
+- Yaralıyı bırakıp olay yerinden ayrılmak
+! Yaralı, ancak mümkün ve güvenliyse ezici kuvvetten uzaklaştırılır. Değilse 112'ye bilgi verilir ve yaralı gözlenir.
+
+@ iy871 yara
+? Uzun süre göçük altında kalan bacak kurtarıldıktan sonra yaralının genel durumu neden birden bozulabilir?
++ Kasta biriken zararlı maddeler kana karışır
+- Kemik iliği yeni kan hücresi üretemez
+- Bacaktaki deri hızla su toplar
+- Bacağa giden kan tamamen kesilir
+! Ezilen ve kansız kalan kasta zararlı maddeler birikir. Bası kalkınca kana karışan bu maddeler başta böbrekler olmak üzere organlara zarar verir.
+
+@ iy872 yara
+? Kopan daimi diş için süt bulunamıyor. Dişi saklamak için hangisi kullanılabilir?
++ Kişinin kendi tükürüğü
+- Kolonyalı temiz su
+- Tentürdiyotlu pamuk
+- Sıcak ve tuzlu çay
+! Dişin kökündeki canlı hücreler nemli kalmalıdır. Kişinin kendi tükürüğü buna uygundur, alkol ve iyot ise hücreleri öldürür.
+
+@ iy873 yara
+? Kopan dişin kökünün ovularak temizlenmesi neden yanlıştır?
++ Köke tutunan canlı doku zarar görür
+- Dişin rengi kısa sürede koyulaşır
+- Dişin çiğneme yüzeyi incelir
+- Diş eti kanaması kalıcı hâle gelir
+! Kök yüzeyindeki doku dişin yeniden tutunmasını sağlar. Bu yüzden diş kökünden tutulmaz ve temizlenmeye çalışılmaz.
+
+@ iy874 yara
+? Kazada kopan daimi dişin yeniden tutunma şansını en çok hangisi artırır?
++ Kısa sürede diş hekimine ulaşmak
+- Dişi birkaç gün kuruması için bekletmek
+- Dişi kuru peçeteye sarıp saklamak
+- Dişi çamaşır suyunda bekletmek
+! Geçen süre uzadıkça diş dokularında geri dönüşsüz hasar oluşur. Diş nemli tutularak kişiyle birlikte hemen hekime götürülür.
+
+@ iy875 yara
+? Gözüne toz kaçan kişiye yardım edecek ilk yardımcı göze dokunmadan önce ne yapmalıdır?
++ Kendi ellerini yıkamalıdır
+- Kişinin gözünü ovmalıdır
+- Göze sıcak hava üflemelidir
+- Gözü sıkıca bağlamalıdır
+! Kirli eller göze mikrop taşır. Eller yıkandıktan sonra göz kapakları aralanıp göz dikkatlice incelenir.
+
+@ iy876 yara
+? Toz kaçan göz suyla hangi yönde yıkanmalıdır?
++ Burun tarafından dışa doğru
+- Dış köşeden buruna doğru
+- Diğer göze doğru akıtılarak
+- Alttan yukarı doğru püskürtülerek
+! Suyun dışa akması, yabancı cismin sağlam göze taşınmasını önler. Su temiz ve oda sıcaklığında olmalıdır.
+
+@ iy877 yara
+? Gözüne toz kaçan kişide cisim görünmüyor, batma sürüyor. Üst göz kapağının altındaki tozu çıkarmak için hangisi denenebilir?
++ Üst kapağı alt kapağın üzerine çekmek
+- Üst kapağı kürdanla kaldırıp kazımak
+- Göz kapağına parmakla kuvvetle bastırmak
+- Gözü sıkıca yumup kapağı ovuşturmak
+! Üst kapak alt kapağın üzerine çekilince alt kirpikler tozu süpürebilir. Sert cisim kullanmak ve ovmak göze zarar verir.
+
+@ iy878 yara
+? Gözde görünen toz zerresi yumuşak peçeteyle alınırken gözün hangi bölümüne dokunulmamalıdır?
++ Renkli kısmına
+- Alt kapağın içine
+- Alt kapağın kenarına
+- Burun tarafındaki köşeye
+! Renkli kısmın önündeki saydam tabaka kolayca çizilir ve görme etkilenebilir. Bu bölgedeki cisme dokunulmaz, sağlık kuruluşuna gidilir.
+
+@ iy879 yara
+? Dört yaşındaki çocuğun birkaç gündür yalnız bir burun deliğinden kötü kokulu akıntı geliyor. Öncelikle ne düşünülmelidir?
++ Burnunda yabancı cisim olduğu
+- Kulak zarının delindiği
+- Burun kemiğinin kırıldığı
+- Göz kanalının kuruduğu
+! Burunda kalan cisim tıkanıklık ve enfeksiyona yol açar. Tek taraflı kötü kokulu akıntı bunun tipik belirtisidir.
+
+@ iy880 yara
+? Çocuğun burnuna kaçan nohudu cımbızla almaya çalışmanın sakıncası nedir?
++ Cismi daha ileri itebilir
+- Cismin hızla erimesine yol açar
+- Burun kemiğini inceltir
+- Çocuğun işitmesini azaltır
+! Cımbız, tığ veya şiş cismi derine itebilir ve burnu yaralayabilir. Çocuk ağzından soluyarak sağlık kuruluşuna götürülür.
+
+@ iy881 yara
+? Kulağına küçük bir cisim kaçan kişide hangi belirti beklenir?
++ İşitmenin azalması
+- Görmenin bulanıklaşması
+- Koku almanın artması
+- Tat almanın güçlenmesi
+! Cisim kulak yolunu daraltarak sesin geçişini azaltır. Kulakta ağrı, kaşıntı ve baş dönmesi de görülebilir.
+
+@ iy882 yara
+? Toplu iğne yutan kişi neden kusturulmamalıdır?
++ İğne geri çıkarken yemek borusunu yaralayabilir
+- Kusma iğnenin midede paslanmasına neden olur
+- Kusma iğnenin mide asidinde erimesini önler
+- Kusma iğnenin bağırsağa geçişini hızlandırır
+! Keskin cisim yukarı çıkarken yeniden zarar verebilir veya soluk yoluna kaçabilir. Kişi hemen sağlık kuruluşuna götürülür.
+
+@ iy883 yara
+? İki gün önce küçük bir metal parça yutan kişide hangi durum hemen sağlık kuruluşuna başvurmayı gerektirir?
++ Karın ağrısı ve kanlı dışkı
+- İştahın normal sürmesi
+- Uykunun düzenli olması
+- Günde bir kez dışkılama
+! Yutulan cisim sindirim yolunu yırtabilir veya tıkayabilir. Kanlı dışkı ve karın ağrısı bu tehlikenin işaretidir.
+
+@ iy884 yara
+? Kedi ısırığı olan yara su ve sabunla en uygun ne kadar süre yıkanmalıdır?
++ 10-15 dakika
+- 10-15 saniye
+- 1-2 dakika
+- 30-40 saniye
+! Uzun süre yıkamak yaradaki mikrop ve virüs miktarını azaltır. Ardından kuduz ve tetanos için sağlık kuruluşuna gidilir.
+
+@ iy885 yara
+? Hayvan ısırıklarından sonra özellikle hangi hastalıklara karşı aşı gerekip gerekmediği değerlendirilir?
++ Kuduz ve tetanos
+- Kızamık ve suçiçeği
+- Sıtma ve kolera
+- Verem ve kabakulak
+! Isırıkla kuduz virüsü ve tetanos mikrobu bulaşabilir. Kuduz belirtileri başladıktan sonra neredeyse her zaman ölümcüldür, bu nedenle geç kalınmaz.
+
+@ iy886 yara
+? Kavgada elinden bir insan tarafından ısırılan kişinin derisi yırtılmıştır. Doğru yaklaşım hangisidir?
++ Yıkanıp sağlık kuruluşuna gidilmesi
+- Hayvan ısırığı olmadığı için önemsenmemesi
+- Yaranın emilerek temizlenmesi
+- Yaranın hava almayacak biçimde yapıştırılması
+! İnsan ağzında da çok sayıda mikrop bulunur. İnsan ısırıkları da ciddi yaralar arasında sayılır.
+
+@ iy887 yara
+? Koluna uzun bir cam parçası saplanan yaralıda bandaj nasıl uygulanmalıdır?
++ Cismin çevresine dolgu konup sarılarak
+- Cismin üzerine sıkıca bastırılıp sarılarak
+- Cisim ortadan kırılıp üzeri sarılarak
+- Cisim döndürülüp gevşetildikten sonra sarılarak
+! Dolgu, cismin oynamasını önler. Bandaj cismi derine itmeden dolguların üzerinden geçirilir.
+
+@ iy888 yara
+? Dizini masaya çarpan kişinin derisi sağlamdır, bölge şişip morarmaya başlamıştır. Uygun uygulama hangisidir?
++ Beze sarılı buz koymak
+- Sıcak havlu koymak
+- Kuvvetle masaj yapmak
+- Morluğu iğneyle delmek
+! Soğuk, ince damarları daraltarak deri altına sızan kanı ve şişliği azaltır. Sıcak ve masaj ise şişliği artırır.
+
+@ iy889 yara
+? Açık yaranın üzerine konacak temiz bezin büyüklüğü nasıl olmalıdır?
++ Yara kenarlarını aşacak kadar
+- Yaranın yarısını örtecek kadar
+- Yaranın içine sığacak kadar
+- Yarayla tam aynı ölçüde
+! Kenarları aşan bez yarayı her yönden kirden korur. Biraz kayması durumunda da yara açıkta kalmaz.
+
+@ iy890 yara
+? Yüzünü cama çarpan yaralının ağzında kan ve kırık diş parçaları vardır. Öncelikle neyin sağlanması gerekir?
++ Soluk yolunun açık olması
+- Kırık dişlerin sayılması
+- Yüzdeki kanın silinmesi
+- Dudakların buzla uyuşturulması
+! Kan ve diş parçaları soluk yolunu tıkayabilir. Yüz yaralanmalarında en büyük tehlikelerden biri solunumun engellenmesidir.
+
+@ iy891 yara
+? Yüz kemikleri kırık, bilinci kapalı yaralının soluk yolu açılırken neye dikkat edilmelidir?
++ Kırık kemiklere kuvvet uygulanmamasına
+- Başın sağa sola hızla çevrilmesine
+- Kırık kemiklerin yerine itilmesine
+- Ağzın sıkıca kapalı tutulmasına
+! Kırık bölgeye bastırmak kemik parçalarını yerinden oynatır ve soluk yolunu daraltabilir. Baş ve boyun da aynı hizada tutulur.
+
+@ iy892 yara
+? Kenarları birleşmeyen derin kesiği olan kişi "Yarın giderim" diyor. Beklemek neden sakıncalıdır?
++ Enfeksiyon riski artar
+- Yara daha çok uyuşur
+- Çevredeki kemik incelir
+- Tansiyon kalıcı yükselir
+! Açık kalan yarada mikroplar zamanla çoğalır. Gecikme yaranın dikilerek kapatılmasını da zorlaştırabilir.
+
+@ iy893 yara
+? Akşam başını çarpan kişi uyumuştur. Kontrol etmek isteyen yakını, seslenip dokunmasına rağmen onu uyandıramıyor. Ne yapılmalıdır?
++ Hemen 112 aranmalıdır
+- Sabaha kadar uyuması beklenmelidir
+- Ağzına şekerli su verilmelidir
+- Oturtulup başı sarsılmalıdır
+! Baş darbesinden sonra uyandırılamamak normal uyku değil, bilinç kaybıdır. Kafa içi kanama belirtisi olabilir.
+
+@ iy894 yara
+? Derin bir yarada ilk yardımcı tarafından aşağıdakilerden hangisi yapılmaz?
++ Yaranın içinin kurcalanması
+- Kanamanın basıyla durdurulması
+- Yaranın temiz bezle örtülmesi
+- Tetanos konusunda uyarılması
+! Yaranın içini kurcalamak kanamayı ve enfeksiyon riskini artırır. Derin yaranın temizliği sağlık kuruluşunda yapılır.
+
+@ iy895 kirik
+? Açık kırığı kapalı kırıktan daha tehlikeli yapan özellik hangisidir?
++ Enfeksiyon riskinin yüksek olması
+- Ağrının hiç hissedilmemesi
+- Yalnız çocuklarda görülmesi
+- Kemiğin daha çabuk kaynaması
+! Açık kırıkta deri bütünlüğü bozulur ve mikroplar kemiğe kadar ulaşabilir. Kanama tehlikesi de vardır.
+
+@ iy896 kirik
+? Önemli bir darbe olmadan kendiliğinden kırık oluşma riski en çok hangi grupta artar?
++ Yaşlılarda
+- Gençlerde
+- Sporcularda
+- Okul çağı çocuklarında
+! Yaşla birlikte kemikler zayıflar. Basit bir düşme, hatta ters bir hareket bile kırığa yol açabilir.
+
+@ iy897 kirik
+? Burkulmayı çıkıktan ayıran özellik hangisidir?
++ Eklem yüzeylerinin anlık ayrılması
+- Eklem yüzeylerinin kalıcı ayrılması
+- Kemiğin iki parçaya bölünmesi
+- Kemik ucunun deriyi delmesi
+! Burkulmada eklem yüzeyleri bir an ayrılır ve eski konumuna döner. Çıkıkta ise ayrılma kalıcıdır.
+
+@ iy898 kirik
+? Burkulmada öncelikle hangi yapı zarar görür?
++ Eklem bağları
+- Kemik iliği
+- Kafa derisi
+- Toplardamar kapakçıkları
+! Eklem normal hareket sınırının dışına zorlanınca kemikleri birbirine bağlayan bağlar gerilir veya yırtılır.
+
+@ iy899 kirik
+? Üst kolu kırılan yaralının kolu askıya alınmıştır. Kol gövdeye sabitlenmeden önce kol ile gövde arasına ne konmalıdır?
++ Havlu gibi yumuşak dolgu
+- İnce ve sert metal çubuk
+- Islak ve buzlu bir bez
+- Dar ve sert bir kemer
+! Dolgu, kol ile göğüs arasındaki boşluğu doldurur ve kemiğin oynamasını azaltır. Deriye baskı yapılmasını da önler.
+
+@ iy900 kirik
+? Köprücük kemiği kırığında kol askısının düğümü nereye gelmemelidir?
++ Kırık bölgesinin üzerine
+- Sağlam omuz tarafına
+- Boynun sağlam yanına
+- Ağrısız bir noktaya
+! Düğüm kırık kemiğin üzerine baskı yaparsa ağrı ve doku hasarı artar. Bu yüzden yaralı bölgeden uzağa atılır.
+
+@ iy901 kirik
+? Dirseği kırılan kişi kolunu dümdüz tutuyor ve bükemiyor. Kol nasıl sabitlenmelidir?
++ Gergin durumda, gövde boyunca
+- Zorla bükülüp boyna asılarak
+- Baş üzerine kaldırılıp bağlanarak
+- Arkaya çekilip sırta bağlanarak
+! Yaralı bölge nasıl bulunduysa öyle sabitlenir. Dirseği zorla bükmek buradaki damar ve sinirlere zarar verebilir.
+
+@ iy902 kirik
+? Dirseği bandajla sabitlenen yaralının eli dolaşım yönünden hangi aralıkla kontrol edilmelidir?
++ 10 dakikada bir
+- 40 dakikada bir
+- 60 dakikada bir
+- 90 dakikada bir
+! Şişlik arttıkça bandaj sıkılaşabilir. Elde solukluk, soğukluk, morarma ve uyuşma olup olmadığına 10 dakikada bir bakılır.
+
+@ iy903 kirik
+? Kırık kol sarılırken parmak uçlarının açıkta bırakılmasının nedeni nedir?
++ Dolaşımı ve duyuyu izleyebilmek
+- Kemiğin daha çabuk kaynamasını sağlamak
+- Yaralının parmaklarını serin tutmak
+- Bandajın daha az kirlenmesini sağlamak
+! Parmakların rengi, sıcaklığı ve hareketi bandajın fazla sıkı olup olmadığını gösterir. Kapalı parmaklarda sorun geç fark edilir.
+
+@ iy904 kirik
+? Orta parmağı kırılan kişide elde atel yoksa parmak nasıl desteklenebilir?
++ Yanındaki sağlam parmakla birlikte sarılarak
+- Avuç içine doğru bükülüp bağlanarak
+- Çekilip düzeltildikten sonra serbest bırakılarak
+- Kökünden iple sıkıca bağlanarak
+! Sağlam parmak doğal bir atel görevi görür. Kırık parmak çekilmez, bandaj da dolaşımı kesecek kadar sıkılmaz.
+
+@ iy905 kirik
+? Leğen kemiği kırığı neden yaşamı tehdit edebilir?
++ Bol miktarda iç kanamaya yol açabilir
+- Solunum yolunu tıkayabilir
+- Beyin kanamasına yol açabilir
+- Vücut sıcaklığını aşırı yükseltir
+! Leğen kemiğinin çevresinde büyük damarlar bulunur. Dışarıdan görülmeyen kanama kısa sürede şoka neden olabilir.
+
+@ iy906 kirik
+? Kırık bacağa atel bağlanırken bandaj nereye gelmemelidir?
++ Kırığın tam üzerine
+- Dizin çevresine
+- Ayak bileğinin çevresine
+- Kırığın üst ve alt kısmına
+! Kırığın üzerindeki bağ kemik uçlarına baskı yapar. Bağlar kırığın üstünden, altından ve komşu eklemlerden geçirilir.
+
+@ iy907 kirik
+? Uyluk kırığı uzun bir tahtayla sabitlenecektir. Tahta vücudun neresine yerleştirilmelidir?
++ Yaralı tarafın dış yanına
+- Sağlam tarafın dış yanına
+- Vücudun ön yüzünün ortasına
+- Sağlam bacağın altına
+! Tahta kırık kemiği desteklemelidir. Bu nedenle yaralı taraftan, gövdeden ayağa kadar uzanacak biçimde konur ve boşluklar doldurulur.
+
+@ iy908 kirik
+? Çıkık omza buzun beze sarılmadan konması hangi zarara yol açabilir?
++ Deride soğuk yanığına
+- Kemikte çatlamaya
+- Eklemde kireçlenmeye
+- Kasta kalıcı kısalmaya
+! Buzun deriye doğrudan değmesi dokuyu dondurabilir. Buz bir beze veya havluya sarılır ve süre sınırlı tutulur.
+
+@ iy909 kirik
+? Yeni burkulan dize masaj yapılması neden önerilmez?
++ Şişliği ve ağrıyı artırır
+- Eklemi soğutarak uyuşturur
+- Eklemi kalıcı olarak kilitler
+- Kan basıncını düşürür
+! Ovmak zedelenen damarlardan daha çok kan ve sıvı sızmasına neden olur. Eklem hareketsiz tutulup dinlendirilir.
+
+@ iy910 kirik
+? Çıkan parmağın ilk yardımcı tarafından çekilerek yerine oturtulması neden yanlıştır?
++ Damar ve sinirleri zedeleyebilir
+- Parmağın duyusunu artırabilir
+- Parmağın derisini soğutabilir
+- Ağrıyı kısa süre maskeleyebilir
+! Çıkıkla birlikte kırık da bulunabilir. Çekmek kemik uçlarını, damarları, sinirleri ve bağları zedeleyebilir.
+
+@ iy911 kirik
+? Yüksekten düşen kişinin bilinci kapalı, solunumu normaldir ve omurga yaralanması düşünülmektedir. Yan çevrilmesi gerekirse nasıl yapılır?
++ Baş, boyun ve gövde aynı hizada tutularak
+- Önce başı, sonra bacakları çevrilerek
+- Yalnızca omzundan çekilip bükülerek
+- Kolundan tutulup hızla döndürülerek
+! Baş ile gövdenin ayrı ayrı dönmesi omuriliği zedeleyebilir. Vücut tek parça gibi çevrilmelidir.
+
+@ iy912 kirik
+? Kaza yapan araçtaki sürücüde omurga yaralanması düşünülüyor. Hangi durumda ekip beklenmeden araçtan çıkarılması gerekir?
++ Araçta yangın başlamışsa
+- Trafik sıkışmışsa
+- Yağmur yağmaya başlamışsa
+- Sürücü boynunun ağrıdığını söylüyorsa
+! Omurga yaralanması şüphesinde kişi oynatılmaz. Yangın gibi yaşamı doğrudan tehdit eden tehlike bunun istisnasıdır.
+
+@ iy913 kirik
+? Aşağıdaki kişilerden hangisine, belirti aranmadan omurga yaralanması varmış gibi davranılmalıdır?
++ Çatıdan düşüp bilinci kapanan kişi
+- Kapıya parmağını sıkıştıran kişi
+- Yemek yaparken elini kesen kişi
+- Ayağına çay dökülen kişi
+! Bilinci kapalı kişi ağrısını veya uyuşmasını söyleyemez. Yüksekten düşmelerde ve trafik kazalarında omurga yaralanması var kabul edilir.
+
+@ iy914 kirik
+? Trafik kazalarında omurganın en sık zarar gören bölümü hangisidir?
++ Boyun
+- Sırt
+- Kuyruk sokumu
+- Sağrı
+! Boyun omurları hareketlidir ve ağır olan başı taşır. Ani savrulma en çok bu bölgeyi zorlar.
+
+@ iy915 kirik
+? Arkadan çarpma kazalarında boyun yaralanması genellikle nasıl oluşur?
++ Başın aniden geriye ve öne savrulmasıyla
+- Ayakların pedallara sertçe basmasıyla
+- Ellerin direksiyonu sıkıca kavramasıyla
+- Gözlerin farlardan aniden kamaşmasıyla
+! Gövde koltukla birlikte öne itilirken baş geride kalır, sonra öne savrulur. Doğru ayarlanmış koltuk başlığı bu hareketi sınırlar.
+
+@ iy916 kirik
+? Omurga yaralanması düşünülen bilinci açık kişinin başı elle nasıl sabitlenir?
++ İki yanından tutulup gövde hizasında
+- Çenesinden çekilip geriye itilerek
+- Alnından bastırılıp öne eğilerek
+- Saçından tutulup yana çevrilerek
+! Amaç boynun hiçbir yöne oynamamasıdır. Baş, ekip gelene kadar bulunduğu eksende iki yandan desteklenir.
+
+@ iy917 kirik
+? Boynunu incittiği düşünülen yaralı, sorulara başını sallayarak yanıt veriyor. İlk yardımcı ne istemelidir?
++ Başını oynatmadan sözle yanıtlamasını
+- Başını daha yavaş sallamasını
+- Doğrulup oturarak konuşmasını
+- Başını yana çevirip susmasını
+! Baş hareketleri boyun omurlarını oynatır. İlk yardımcı, yaralının başını çevirmeden görebileceği bir yerde durmalıdır.
+
+@ iy918 kirik
+? Göğsünü çarpan kişinin belirli bir noktadaki ağrısı öksürünce ve derin soluk alınca artıyor. Bu durum öncelikle neyi düşündürür?
++ Kaburga kırığını
+- Leğen kemiği kırığını
+- Dirsek çıkığını
+- Çene kemiği kırığını
+! Kaburgalar her solukta hareket eder. Kırık olduğunda derin soluk, öksürük ve dokunma ağrıyı artırır.
+
+@ iy919 kirik
+? Kaburga kırığında en çok korkulan ek yaralanma hangisidir?
++ Akciğerin delinmesi
+- Kulak zarının yırtılması
+- Mesanenin delinmesi
+- Diz bağlarının kopması
+! Kırık kemik ucu hemen altındaki akciğeri yaralayabilir. Artan nefes darlığı ve morarma bu yönden uyarıcıdır.
+
+@ iy920 kirik
+? Yüzünü direksiyona çarpan kişi ağzını açmakta zorlanıyor ve dişleri eskisi gibi kapanmıyor. Hangi yaralanma düşünülmelidir?
++ Alt çene kırığı
+- Köprücük kemiği kırığı
+- Kürek kemiği kırığı
+- Boyun kası zorlanması
+! Alt çene kırılınca dişlerin birbirine oturuşu bozulur. Bu yaralılarda solunum yolu da yakından izlenir.
+
+@ iy921 kirik
+? Motosiklet kazasında bacağı kırılan yaralının solunumu durmuştur. Önce hangisi yapılmalıdır?
++ Temel yaşam desteğine başlanmalıdır
+- Bacağa uygun atel hazırlanmalıdır
+- Bacağın şişliğine buz konmalıdır
+- Bacaktaki şekil bozukluğu ölçülmelidir
+! Yaşamı tehdit eden durum her zaman kırıktan önce gelir. Kırık sabitlemesi solunumu ve kalp atımı olan yaralıda yapılır.
+
+@ iy922 kirik
+? Kemik ucu dışarı çıkmış kırıkta kanama vardır. Bası nasıl uygulanmalıdır?
++ Kemiğin çevresine, kemiğe yüklenmeden
+- Kemiğin ucuna tüm güçle bastırarak
+- Kemik ucu içeri itildikten sonra
+- Kemik ucu suyla yıkandıktan sonra
+! Kemik ucuna basmak onu yerinden oynatır ve çevresini keser. Bası temiz bezle yaranın kenarlarına yapılır.
+
+@ iy923 kirik
+? Aşağıdakilerden hangisi kırık kolu sabitlemek için atel olarak uygun değildir?
++ Esnek lastik şerit
+- Rulo yapılmış dergi
+- Düz tahta parçası
+- Dolgulu sert mukavva
+! Atel, kemiğin oynamasını engelleyecek kadar sert olmalıdır. Tek başına esnek lastik harekete izin verir.
+
+@ iy924 kirik
+? İki ilk yardımcı kırık bir ön kolu atele alacaktır. En uygun iş bölümü hangisidir?
++ Biri kolu sabit tutar, diğeri ateli bağlar
+- Biri kolu çeker, diğeri kemiği düzeltir
+- İkisi de ayrı yönlerden kolu çeker
+- Biri kolu bükerken diğeri ateli bağlar
+! Bandaj geçirilirken kırığın üstü ve altı desteklenmelidir. Böylece kemik uçları oynamaz ve yeni hasar oluşmaz.
+
+@ iy925 kirik
+? Tahta atel bağlanırken düğümlerin yerinin doğru seçimi hangisidir?
++ Tahtanın üzerine gelmesi
+- Kırık yerin üzerine gelmesi
+- Kemik çıkıntısının üzerine gelmesi
+- Şişliğin üzerine gelmesi
+! Düğüm sert bir noktadır ve altındaki dokuya baskı yapar. Tahtanın üzerinde olursa baskı deriye ulaşmaz, düğüme kolay erişilir.
+
+@ iy926 kirik
+? Üçgen sargıyla kol askısı yapılırken üçgenin tepe noktası nereye gelmelidir?
++ Dirseğe
+- Boyna
+- Parmak uçlarına
+- Sağlam omza
+! Tepe noktası dirsek tarafında katlanınca kol yana kaymaz. Diğer iki uç boyunda birleştirilip düğümlenir.
+
+@ iy927 kirik
+? Bacağı kırılan yaralı rahat yatmaktadır ve ambulansın birkaç dakikada geleceği öğrenilmiştir. En uygun davranış hangisidir?
++ Bacağı bulunduğu konumda destekleyip beklemek
+- Yaralıyı ambulansın geleceği yola yürütmek
+- Uzun tahta aramak için yaralıyı yalnız bırakmak
+- Bacağı çekip düzeltmeye çalışmak
+! Yardım yakınsa gereksiz hareket ettirmek ağrı ve hasarı artırabilir. Bacağın oynaması önlenir ve yaralı gözlenir.
+
+@ iy928 kirik
+? Çocuklarda kemiğin bazen tam ayrılmayıp bükülerek çatlamasının nedeni nedir?
++ Kemiklerinin daha esnek olması
+- Kemiklerinin daha kuru olması
+- Kaslarının kemikten sert olması
+- Eklemlerinin henüz oluşmaması
+! Çocuk kemiği yaş ağaç dalı gibi esnektir. Şekil bozukluğu belirgin olmasa da ağrı varsa kırık düşünülmelidir.
+
+@ iy929 kirik
+? Kolunda kemik çatlağı saptanan kişiye arkadaşı "Kırık değilmiş, kullanabilirsin" diyor. Bu söz neden yanlıştır?
++ Çatlak da bir kırıktır
+- Çatlak yalnız eklemde olur
+- Çatlak yalnız yaşlılarda olur
+- Çatlak hiç ağrı yapmaz
+! Kemikteki kırılma ve çatlamaların ikisi de kırık sayılır. Sabitlenmeyen çatlak ilerleyip kemiğin ayrılmasına yol açabilir.
+
+@ iy930 kirik
+? Ayağına ağır cisim düşen kişi "Basabiliyorum, demek ki kırık yok" diyor. Doğru yaklaşım hangisidir?
++ Kırık olabileceğini söyleyip dinlendirmek
+- Ayağını zorlayarak yürümesini istemek
+- Kırık bulunmadığını kesin kabul etmek
+- Ayağını sıcak suda uzun süre bekletmek
+! Bazı kırıklarda kişi ağrıyla da olsa basabilir. Emin olunamıyorsa kırık varmış gibi davranılır ve değerlendirme istenir.
+
+@ iy931 kirik
+? Kapalı kırıkta deri yarılmadığı hâlde bölge neden morarır?
++ Doku içine kan sızdığı için
+- Kemik iliği deriyi boyadığı için
+- Deri fazla gerilip kuruduğu için
+- Bölgeye giden kan kesildiği için
+! Kırık uçları çevredeki damarları zedeler. Sızan kan deri altında toplanarak şişlik ve morluk oluşturur.
+
+@ iy932 kirik
+? Burkulan ayak bileğinin bandajla sarılmasının yararı hangisidir?
++ Eklemi destekleyip şişliği sınırlar
+- Kopan bağları hemen onarır
+- Ayağa giden kan akışını durdurur
+- Eklemin daha çok hareket etmesini sağlar
+! Hafif basınçlı sargı sıvı toplanmasını azaltır ve eklemi hareketsiz tutar. Parmaklarda uyuşma olursa gevşetilir.
+
+@ iy933 kirik
+? Dirsek üstünden kırılan kolda el soluk ve soğuktur, bilekten nabız alınamamaktadır. Hiç bandaj yapılmamıştır. Ne düşünülmelidir?
++ Kırığın damarı etkilediği
+- Kırığın iyileştiği
+- Yaralının yalnızca üşüdüğü
+- Elde burkulma olduğu
+! Kırık uçları yakındaki damarı sıkıştırabilir veya yaralayabilir. Elin kansız kalması acildir ve 112'ye bildirilmelidir.
+
+@ iy934 kirik
+? Evde düşen yaşlı kişinin bir bacağı kısalmış ve dışa dönmüş görünüyor, ayağa kalkamıyor. Hangisi düşünülmelidir?
++ Kalça kırığı
+- Ayak bileği burkulması
+- Diz kası yorgunluğu
+- Bel kası zorlanması
+! Bacağın kısa ve dışa dönük durması kalça kırığının tipik görünümüdür. Kişi yürütülmez, bacağı desteklenerek 112 aranır.
+
+@ iy935 kirik
+? Ayak bileği burkulan kişinin ağrısı dinlenmeye ve soğuk uygulamaya rağmen giderek artıyor. Ne yapılmalıdır?
++ Sağlık kuruluşuna götürülmelidir
+- Bileği döndürülerek çalıştırılmalıdır
+- Bileğine sıcak kum sarılmalıdır
+- Birkaç hafta evde beklenmelidir
+! Artan ağrı burkulma sanılan yaralanmanın kırık olabileceğini düşündürür. Kesin ayrım sağlık kuruluşunda yapılır.
+
+@ iy936 kirik
+? Kırık bacağı sabitlenen yaralıda sinirlerin durumunu en iyi hangi soru gösterir?
++ Dokunduğumu hissediyor musun?
+- Bacağını daha önce incittin mi?
+- En son ne zaman yemek yedin?
+- Bacağında eski bir ameliyat izi var mı?
+! Dokunmayı hissetmek ve parmakları oynatabilmek sinirlerin çalıştığını gösterir. Yeni başlayan his kaybı ekibe bildirilir.
+
+@ iy937 kirik
+? İlk yardımcı, kırığı olan kişinin ağrısını azaltmak için en etkili olarak ne yapabilir?
++ Kırık bölgeyi hareketsiz tutmak
+- Kırık bölgeyi kuvvetle ovmak
+- Kırık bölgeye ağırlık bindirmek
+- Kırık bölgeyi sık sık esnetmek
+! Ağrı büyük ölçüde kemik uçlarının oynamasından kaynaklanır. Sabitleme hem ağrıyı hem de çevre dokulardaki hasarı azaltır.
+
+@ iy938 kirik
+? Kolu kırık olan yaralının kazağının çıkarılması zorunlu olmuştur. Kesecek alet yoksa hangi sıra izlenmelidir?
++ Önce sağlam kol, sonra kırık kol
+- Önce kırık kol, sonra sağlam kol
+- İki kol birden yukarı çekilerek
+- Önce kırık kol, sonra baş
+! Sağlam kol çıkınca kazak bollaşır ve kırık koldan fazla oynatmadan sıyrılabilir. Makas varsa giysiyi kesmek daha uygundur.
+
+@ iy939 bilinc
+? Sesli ve ağrılı uyaranların hiçbirine yanıt vermeyen, uyandırılamayan kişinin durumuna ne ad verilir?
++ Koma
+- Bayılayazma
+- Derin uyku
+- Baş dönmesi
+! Uykudaki kişi uyaranla uyanır. Komada ise kişi iç ve dış uyaranların farkında değildir ve uyandırılamaz.
+
+@ iy940 bilinc
+? Bayılmanın (senkop) oluşmasındaki temel neden hangisidir?
++ Beyne giden kan akışının kısa süre azalması
+- Beyindeki bir damarın kalıcı olarak tıkanması
+- Akciğerlere yabancı bir cismin kaçması
+- Omuriliğin boyun bölgesinden zarar görmesi
+! Bayılmada beyin kısa süre yeterli kan alamaz. Kan akışı düzelince bilinç genellikle kendiliğinden geri gelir.
+
+@ iy941 bilinc
+? Bayılma ile koma arasındaki en önemli fark nedir?
++ Bayılmanın kısa sürüp kendiliğinden düzelmesi
+- Bayılmanın yalnızca çocuklarda görülmesi
+- Komada kişinin seslenince kolayca uyanması
+- Komanın yalnızca sıcak havalarda ortaya çıkması
+! Bayılma yüzeysel ve geçici bir bilinç kaybıdır. Komadaki kişi uyaranlarla uyandırılamaz.
+
+@ iy942 bilinc
+? Otobüste bayılan yolcuya yardım edilirken aşağıdakilerden hangisi yapılmamalıdır?
++ Kolonya koklatılması
+- Sıkan yakasının gevşetilmesi
+- Koridora sırtüstü yatırılması
+- Çevresinin boşaltılıp hava almasının sağlanması
+! Keskin kokulu maddeler yarar sağlamaz, soluk yolunu tahriş edebilir. Kişi yatırılır, giysileri gevşetilir ve soluması izlenir.
+
+@ iy943 bilinc
+? Bayılan kişiyi yatırmak yerine sandalyeye oturtmak neden doğru değildir?
++ Beyne kan gitmesi zorlaşır, kişi düşebilir
+- Kan şekeri aniden yükselir, kişi susayabilir
+- Göğüs kafesi genişler, solunum yavaşlayabilir
+- Vücut sıcaklığı artar, kişi çok terleyebilir
+! Yatar durumda beyne kan daha kolay ulaşır. Oturtulan kişi yeniden bilincini yitirip düşerek yaralanabilir.
+
+@ iy944 bilinc
+? Bayılmayı önlemek için yapılan kasları sıkma hareketleri (fiziksel karşı basınç manevraları) hangi kişiye yaptırılmaz?
++ Göğüs ağrısı olana
+- Korku nedeniyle gözü kararana
+- Uzun süre ayakta kalıp sersemleyene
+- Kan aldırırken fenalık hissedene
+! Göğüs ağrısı, kanama ya da kaza öyküsü varsa sorun basit bir bayılma öncesi durum olmayabilir. Bu kişilere kas sıkma hareketleri yaptırılmaz.
+
+@ iy945 bilinc
+? Bayılacak gibi olan kişiye kan basıncını yükseltmek için kollarıyla hangi hareket yaptırılabilir?
++ Ellerini kenetleyip kollarını zıt yönlere çekmek
+- Kollarını gevşek bırakıp iki yana sallamak
+- Ellerini başının üstünde tutup esnemek
+- Parmaklarını açıp bileklerini yavaşça çevirmek
+! Kol kaslarının kuvvetle kasılması kan basıncını yükseltir ve bayılmayı önleyebilir. Gevşek hareketler bu etkiyi yapmaz.
+
+@ iy946 bilinc
+? Aşağıdaki ortamlardan hangisi bayılma olasılığını en çok artırır?
++ Sıcak ve havasız bir odada uzun süre ayakta beklemek
+- Serin bir parkta gölgede oturarak dinlenmek
+- Havalandırılan bir odada yatarak kitap okumak
+- Ilık bir günde ağır adımlarla kısa yürüyüş yapmak
+! Sıcakta damarlar genişler, ayakta kalınca kan bacaklarda toplanır. Beyne giden kan azalabilir.
+
+@ iy947 bilinc
+? Aşağıdaki belirtilerden hangisi bayılmanın yaklaştığını gösterir?
++ Göz kararması ve kulak uğultusu
+- Nefeste çürük elma kokusu
+- Ağzın bir yanında kayma
+- Dilde ısırık izi ve kanama
+! Bayılmadan önce göz kararması, uğultu, solukluk ve soğuk terleme görülebilir. Diğer bulgular başka hastalıkları düşündürür.
+
+@ iy948 bilinc
+? İnme (felç) hangi durum sonucunda ortaya çıkar?
++ Beyindeki bir damarın tıkanması ya da kanaması
+- Kalp kapakçıklarından birinin gürültülü kapanması
+- Akciğerdeki hava yollarının kasılıp daralması
+- Kol ve bacak kaslarının aşırı yorulup kasılması
+! Damar tıkanınca ya da kanayınca beynin o bölgesi beslenemez. Bu yüzden belirtiler aniden başlar.
+
+@ iy949 bilinc
+? İnme şüphesi olan kişinin konuşmasını değerlendirmek için ne istenmelidir?
++ Basit bir cümleyi tekrarlaması
+- Dilini dışarı çıkarıp ısırması
+- Yüksek sesle uzun süre bağırması
+- Bir bardak suyu hızlıca içmesi
+! Kelimeleri yuvarlaması, yanlış söylemesi ya da konuşamaması inme belirtisidir. Yutma bozulmuş olabileceğinden su verilmez.
+
+@ iy950 bilinc
+? Gözlerini kapatıp iki kolunu öne uzatan kişide hangi bulgu inmeyi düşündürür?
++ Bir kolun diğerine göre aşağı kayması
+- İki kolun birden hafifçe titremesi
+- İki elin parmaklarının açık durması
+- İki kolun da aynı yükseklikte kalması
+! İnme genellikle vücudun tek yanında güç kaybı yapar. Kolların eşit durmaması bu nedenle uyarıcıdır.
+
+@ iy951 bilinc
+? İnme şüphesinde kullanılan "yüz, kol, konuşma, nakil" sıralamasında son adım neyi anlatır?
++ Zaman yitirmeden 112'nin aranmasını
+- Kişinin evde yatırılıp izlenmesini
+- Felçli kola masaj yapılmasını
+- Belirtilerin ertesi gün yeniden sınanmasını
+! İnme tedavisinde her dakika önemlidir. Belirtilerden biri bile varsa kişi hızla sağlık kuruluşuna ulaştırılmalıdır.
+
+@ iy952 bilinc
+? Aşağıdaki durumlardan hangisi inme belirtisi olabilir?
++ Aniden görmenin bulanıklaşması ve denge kaybı
+- Uzun yürüyüşten sonra iki baldırda yorgunluk
+- Birkaç gündür süren burun akıntısı ve hapşırma
+- Soğukta kalınca iki elin parmaklarında üşüme
+! İnme aniden başlar. Güç kaybının yanında görme bozukluğu, denge kaybı ve şiddetli baş ağrısı da görülebilir.
+
+@ iy953 bilinc
+? Sara nöbeti sırasında kasılan kol ve bacaklara kuvvetle bastırmanın sakıncası nedir?
++ Kas ve kemik yaralanmasına yol açabilir
+- Nöbetin öteki uzuvlara geçmesine yol açar
+- Kan şekerinin hızla yükselmesine yol açar
+- Kişinin nöbeti uyanıkken yaşamasına yol açar
+! Bastırmak nöbeti durdurmaz, kasılan uzuvda kırık ya da çıkık oluşturabilir. Nöbet kendi sürecine bırakılır.
+
+@ iy954 bilinc
+? Nöbet geçiren kişinin yanındaki ilk yardımcı neden saatine bakmalıdır?
++ Nöbetin süresini belirlemek için
+- Nabız ile solunum sayısını eşitlemek için
+- Kişiye ilaç verme zamanını bulmak için
+- Bir sonraki nöbetin saatini hesaplamak için
+! Beş dakikayı aşan nöbet acil durumdur. Süre bilgisi sağlık ekibi için de önemlidir.
+
+@ iy955 bilinc
+? Kaldırımda nöbet geçiren kişinin başı sert zemine çarpmaktadır. En uygun davranış hangisidir?
++ Başının altına katlanmış bir mont koymak
+- Başını iki elle yere sıkıca bastırmak
+- Kişiyi hemen ayağa kaldırıp duvara dayamak
+- Çenesini açıp ağzına mendil yerleştirmek
+! Yumuşak bir destek baş yaralanmasını önler. Başı bastırmak ya da ağza cisim koymak zarar verir.
+
+@ iy956 bilinc
+? Parkta çimlerin üzerinde nöbet geçiren kişiyi arkadaşları banka taşımak istiyor. Çevrede tehlike yoktur. Ne yapılmalıdır?
++ Yerinde bırakılıp çevresi güvenli hâle getirilmelidir
+- Nöbet bitmeden iki kişiyle banka oturtulmalıdır
+- Kolları ve bacakları bağlanarak taşınmalıdır
+- Sürüklenerek gölge bir yere götürülmelidir
+! Kasılma sırasında taşımak düşme ve yaralanma riskini artırır. Tehlike yoksa kişi yerinden oynatılmaz.
+
+@ iy957 bilinc
+? Sara hastası kişinin nöbeti bitmiş, bilinci açılmadan ikinci bir nöbet başlamıştır. Ne yapılmalıdır?
++ 112 aranmalıdır
+- Bir saat daha beklenmelidir
+- Ağzından ilacı verilmelidir
+- Yüzüne soğuk su dökülmelidir
+! Art arda gelen ve arada bilincin açılmadığı nöbetler yaşamı tehdit edebilir. Bilinci kapalı kişiye ağızdan ilaç verilmez.
+
+@ iy958 bilinc
+? Aşağıdakilerden hangisi sara hastasında nöbeti tetikleyebilir?
++ Uykusuz kalmak ve ilacını kesmek
+- Düzenli uyumak ve öğün atlamamak
+- Hekim kontrolüne zamanında gitmek
+- Serin ve sessiz ortamda dinlenmek
+! Uykusuzluk, uzun süreli açlık ve ilacın hekime sorulmadan bırakılması nöbeti başlatabilir.
+
+@ iy959 bilinc
+? Nöbet geçiren kişinin ağzından pembe renkli, köpüklü tükürük gelmektedir. En olası neden hangisidir?
++ Dilini ısırmış olması
+- Midesinin delinmiş olması
+- Burun kemiğinin kırılması
+- Boyun damarının yırtılması
+! Çene kaslarının kasılmasıyla dil ya da yanak ısırılabilir. Tükürük bu nedenle kanlı görünür.
+
+@ iy960 bilinc
+? Bazı sara hastaları nöbetin geleceğini önceden anlayabilir. Bu ön belirtilere örnek hangisidir?
++ Ortamda olmayan bir kokuyu duymak
+- Bacakta yavaş yavaş şişlik oluşması
+- Ciltte günlerce süren kuruma olması
+- Kulaktan sarı renkli akıntı gelmesi
+! Nöbetten önce olağan dışı koku alma ya da kas seyirmesi görülebilir. Kişi bu sırada güvenli bir yere uzanmalıdır.
+
+@ iy961 bilinc
+? Halka açık yerde nöbeti yeni biten kişi altını ıslatmıştır, şaşkındır. Yaralanması yoktur. Hangi davranış uygundur?
++ Üzerini örtüp kalabalığı uzaklaştırmak
+- Çevredekilerden giysisini soymasını istemek
+- Hemen kaldırıp tuvalete yürütmek
+- Ayılması için yüzüne hafifçe vurmak
+! Nöbette idrar kaçırma istem dışıdır. Kişinin mahremiyeti korunur ve kendine gelene kadar yanında kalınır.
+
+@ iy962 bilinc
+? Ateşli nöbet geçiren çocuğu serinletirken çok soğuk su kullanılması neden önerilmez?
++ Titremeye yol açıp vücut ısısını artırabilir
+- Solunum yolunu tümüyle kapatabilir
+- Kan şekerini hızla yükseltebilir
+- Çocuğun kemiklerini zayıflatabilir
+! Çok soğuk su damarları büzer ve titreme başlatır, titreme ise ısı üretir. Bu yüzden oda sıcaklığında su kullanılır.
+
+@ iy963 bilinc
+? İnsülin kullanan bir şeker hastasında aşağıdakilerden hangisi kan şekerinin düşmesine yol açar?
++ İnsülini yapıp öğünü atlamak
+- İnsülin dozunu yapmayı unutmak
+- Öğünde fazla miktarda tatlı yemek
+- Bütün gün hareketsiz oturmak
+! İnsülin kan şekerini düşürür, yemek yenmezse şeker tehlikeli düzeye inebilir. Diğer durumlar şekeri yükseltir.
+
+@ iy964 bilinc
+? Kan şekeri düşüp bilincini kaybeden kişinin ağzına bal sürmek isteniyor. Buna neden engel olunmalıdır?
++ Bal soluk yolunu tıkayabilir
+- Bal kan şekerini daha da düşürür
+- Bal kişinin uykusunu derinleştirir
+- Bal ağızda insülini etkisizleştirir
+! Bilinci kapalı kişi yutamaz. Ağza konan her şey soluk yoluna kaçabileceği için kişi yan yatırılıp 112 aranır.
+
+@ iy965 bilinc
+? Kan şekerinin çok yükseldiği anlaşılan, bilinci açık hastaya hangisi önerilir?
++ Su içmesi
+- Meyve suyu içmesi
+- Tempolu koşması
+- Bal ve reçel yemesi
+! Yüksek şeker vücuttan su kaybettirir, bu nedenle su içmesi istenir ve 112 aranır. Şekerli gıdalar durumu ağırlaştırır.
+
+@ iy966 bilinc
+? Sürücü terlemekte, peltek konuşmakta ve sarhoş gibi davranmaktadır. Alkol kokusu yoktur, bilekliğinde "şeker hastası" yazmaktadır. Öncelikle ne düşünülür?
++ Kan şekeri düşüklüğü
+- Astım atağı
+- Sıcak yorgunluğu
+- Omurga yaralanması
+! Beyin şekersiz kalınca konuşma ve davranış bozulur. Bu tablo sarhoşlukla karıştırılabilir.
+
+@ iy967 bilinc
+? Nefes darlığı olan kişinin soluk verirken göğsünden ıslık sesi duyulmaktadır. Bu bulgu öncelikle neyi düşündürür?
++ Astım atağını
+- Kan şekeri düşüklüğünü
+- Beyin sarsıntısını
+- Basit bayılmayı
+! Astımda hava yolları daralır, hava dar yoldan geçerken ıslık benzeri ses çıkarır.
+
+@ iy968 bilinc
+? Astım atağı geçiren kişide aşağıdakilerden hangisi durumun ağırlaştığını gösterir?
++ Cümle kuramaması ve dudaklarının morarması
+- İlacından sonra soluğunun rahatlaması
+- Oturur durumda rahat ettiğini söylemesi
+- Uzun cümlelerle yakınmasını anlatması
+! Konuşacak kadar soluk alamamak ve morarma, oksijenin çok azaldığını gösterir. Hemen 112 aranmalıdır.
+
+@ iy969 bilinc
+? Panikle çok hızlı ve derin soluyan kişide ellerin karıncalanması kandaki hangi değişiklikle ilgilidir?
++ Karbondioksidin azalmasıyla
+- Şekerin tehlikeli biçimde artmasıyla
+- Alyuvarların tümüyle yok olmasıyla
+- Karbonmonoksidin birikmesiyle
+! Hızlı soluma karbondioksidin gereğinden fazla atılmasına neden olur. Soluk yavaşlatılınca belirtiler geriler.
+
+@ iy970 bilinc
+? Ağır alerjide (anafilaksi) ölüm tehlikesini doğuran başlıca durum hangisidir?
++ Boğazın şişip soluk yolunun daralması
+- Derideki kaşıntının uykuyu bozması
+- Gözlerin sulanıp görmenin bulanması
+- Burnun tıkanıp koku duyusunun azalması
+! Dil ve boğazdaki şişlik hava geçişini engelleyebilir. Bu nedenle beklenmeden 112 aranır.
+
+@ iy971 bilinc
+? Fındık yedikten sonra ortaya çıkan aşağıdaki belirtilerden hangisinde hemen 112 aranmalıdır?
++ Ses kısıklığı ve dilde şişme
+- Ellerde fındık kokusunun kalması
+- Dişler arasında fındık parçası kalması
+- Ağızda birkaç dakika süren tat değişikliği
+! Ses kısıklığı ve dilde şişme soluk yolunun daraldığını gösterir. Bu ağır alerji belirtisidir.
+
+@ iy972 bilinc
+? Bir kişinin ağrılı uyarana yanıtını anlamak için en uygun uygulama hangisidir?
++ Göğüs kemiğinin üzerine bastırmak
+- Boyun omurlarının üzerine vurmak
+- Göz kapağının üstüne sertçe bastırmak
+- Yaralı kolunu tutup hızla çekmek
+! Göğüs kemiğine ya da iki kaş arasına bastırmak yeterlidir. Diğer uygulamalar yeni yaralanmaya neden olabilir.
+
+@ iy973 bilinc
+? Derlenme pozisyonu aşağıdakilerden hangisine verilmez?
++ Solunumu olmayana
+- Uyandırılamayan ve normal soluyana
+- Nöbeti bitmiş ve derin uykuda olana
+- Alkol alıp bilincini kaybetmiş ve soluyana
+! Derlenme pozisyonu soluyan kişinin hava yolunu korur. Solumayan kişi sırtüstü yatırılıp temel yaşam desteğine başlanır.
+
+@ iy974 bilinc
+? Bilinci kapalı kişi derlenme pozisyonuna getirilirken ilk yardımcı nereye diz çökmelidir?
++ Kişinin çevrileceği yana
+- Kişinin çevrileceği yanın karşısına
+- Kişinin başının arkasına
+- Kişinin ayaklarının ucuna
+! İlk yardımcı kişiyi kendine doğru çevirir. Böylece hareketi kontrol eder ve kişinin yüzüstü düşmesini önler.
+
+@ iy975 bilinc
+? Bilinci kapalı ancak soluyan bir bebek nasıl tutulmalıdır?
++ Kolların arasında, başı aşağı bakacak şekilde
+- Dik oturtulup başı arkaya düşecek şekilde
+- Yatakta sırtüstü, başının altına yastık konarak
+- Ayaklarından tutulup baş aşağı sarkıtılarak
+! Başın aşağıda olması kusmuğun soluk yoluna kaçmasını önler. Bebek bu sırada kolla desteklenir.
+
+@ iy976 bilinc
+? Kalp krizinde ağrı göğsün dışında aşağıdaki yerlerden hangisine de yayılabilir?
++ Çene ve sırta
+- Ayak bileklerine
+- El tırnaklarına
+- Saçlı deriye
+! Ağrı kola, omuza, sırta, boyna, çeneye ve mideye yayılabilir. Çene ya da mide ağrısı bu yüzden hafife alınmamalıdır.
+
+@ iy977 bilinc
+? Kalp krizi şüphesi olan kişinin ambulansa kendi yürümesi neden istenmez?
++ Kalbin oksijen gereksinimi artacağı için
+- Bacak kaslarındaki kan donacağı için
+- Kan şekeri aniden yükseleceği için
+- Akciğerlere giren hava azalacağı için
+! Hareket kalbi daha çok çalıştırır ve hasarı artırabilir. Kişi yarı oturur durumda dinlendirilir.
+
+@ iy978 yanik
+? Yanan bölge sertleşip kömürleşmiş, kas ve kemik dokusu da zarar görmüştür. Bu yanık kaçıncı derecedir?
++ Dördüncü
+- Birinci
+- İkinci
+- Üçüncü
+! Kas ve kemiğe kadar inen, kömürleşmiş yanıklar dördüncü derecedir.
+
+@ iy979 yanik
+? Kabarcık oluşturmayan, yalnızca kızarıklık yapan basit güneş yanığı hangi gruba girer?
++ Birinci derece yanık
+- İkinci derece yanık
+- Üçüncü derece yanık
+- Dördüncü derece yanık
+! Bu yanıkta yalnızca derinin üst tabakası etkilenir. Genellikle bir hafta içinde iyileşir.
+
+@ iy980 yanik
+? Aşağıdakilerden hangisi yanığın ağırlığını belirleyen etkenlerden biri değildir?
++ Yanan kişinin kan grubu
+- Yanığın derinliği
+- Yanığın vücuttaki yaygınlığı
+- Yanan kişinin yaşı
+! Derinlik, yaygınlık, bölge, yaş ve önceki hastalıklar yanığın ağırlığını etkiler. Kan grubunun bu konuda etkisi yoktur.
+
+@ iy981 yanik
+? Küçük bir haşlanma yanığı akan su altında en az kaç dakika soğutulmalıdır?
++ 20
+- 1
+- 3
+- 5
+! Doku, yüzey soğusa bile bir süre daha ısı tutar. En az 20 dakika soğutmak yanığın derinleşmesini ve ağrıyı azaltır.
+
+@ iy982 yanik
+? Yanıkta oluşan su dolu kabarcıkların patlatılması neden sakıncalıdır?
++ Mikropların girmesine yol açar
+- Yanığın soğumasını hızlandırır
+- Yanığı birinci dereceye düşürür
+- Ağrının beyne iletilmesini önler
+! Kabarcığın üzerindeki deri doğal bir örtüdür. Patlatılırsa enfeksiyon riski artar.
+
+@ iy983 yanik
+? Motosikletin sıcak egzoz borusuna değen baldırda oluşan yanık hangi türdendir?
++ Termal (ısı) yanığı
+- Kimyasal yanık
+- Elektrik yanığı
+- Işın yanığı
+! Sıcak cisim, alev, buhar ve sıcak sıvılar ısı yanığı oluşturur. En sık görülen yanık türü budur.
+
+@ iy984 yanik
+? Arızalı makineye dokununca yere yığılan işçinin elinde ve ayağında birer küçük yanık vardır, aradaki deri sağlamdır. Hangi yanık türü düşünülür?
++ Elektrik yanığı
+- Güneş yanığı
+- Haşlanma yanığı
+- Kimyasal yanık
+! Akım bir noktadan girip başka bir noktadan çıkar. Arada kalan dokular dıştan belli olmasa da zarar görmüş olabilir.
+
+@ iy985 yanik
+? Elektrik akımının vücuttan geçmesi kalpte öncelikle hangi soruna yol açabilir?
++ Ritim bozukluğu ve durmaya
+- Kapakçıkların kireçlenmesine
+- Kalp kasının kalınlaşmasına
+- Damarlarda yağ birikmesine
+! Kalp elektriksel uyarılarla çalışır. Dışarıdan gelen akım bu düzeni bozup kalbi durdurabilir.
+
+@ iy986 yanik
+? Yüksek gerilim hattına kapılan kişiyi kuru bir sopayla kurtarmaya çalışmak neden yanlıştır?
++ Akım değmeden de atlayabilir
+- Kuru sopa akımı daha da güçlendirir
+- Sopanın ağırlığı kemikleri kırabilir
+- Kişi sopaya tutunup ayağa kalkabilir
+! Yüksek gerilimde elektrik havadan ve kuru malzemeden geçebilir. Uzak durulur, 112 aranır ve akımın kesilmesi beklenir.
+
+@ iy987 yanik
+? Evde elektriğe kapılan kişi kabloya yapışık durumdadır ve sigortaya ulaşılamamaktadır. Ne yapılabilir?
++ Kablo kuru bir tahtayla uzaklaştırılabilir
+- Kişi ıslak bir havluyla çekilebilir
+- Kablo metal bir maşayla tutulabilir
+- Kişinin ayaklarına kova ile su dökülebilir
+! Kuru tahta ve plastik ev elektriğini iletmez. Su ve metal ise akımı yardım edene ulaştırır.
+
+@ iy988 yanik
+? Elektriğe kapılan kişinin akımla teması kesilmiştir, ortam güvenlidir. Bundan sonra ilk olarak ne yapılmalıdır?
++ Bilinç ve solunumu kontrol edilmelidir
+- Yanık yarasına merhem sürülmelidir
+- Kişi ayağa kaldırılıp yürütülmelidir
+- Akımın nereden geldiği araştırılmalıdır
+! Elektrik çarpması solunum ve kalbi durdurabilir. Yanığın bakımı yaşam bulguları kontrol edildikten sonra gelir.
+
+@ iy989 yanik
+? Elektrik yanığını suyla soğutmadan önce hangisinden kesinlikle emin olunmalıdır?
++ Akımın kesildiğinden
+- Suyun buzlu olduğundan
+- Kişinin yemek yediğinden
+- Yanığın kabarcıklı olduğundan
+! Su elektriği iletir. Akım kesilmeden su kullanmak hem yaralıyı hem yardım edeni tehlikeye atar.
+
+@ iy990 yanik
+? Kimyasal yanığın ısı yanığından en önemli farkı nedir?
++ Madde temizlenene kadar yanmanın ilerlemesi
+- Yalnızca derinin en üst tabakasını etkilemesi
+- Suyla yıkandığında her zaman derinleşmesi
+- Ağrıya ve kabarcığa hiçbir zaman yol açmaması
+! Kimyasal madde deride kaldıkça dokuya zarar vermeyi sürdürür. Temas süresini kısaltmak bu nedenle çok önemlidir.
+
+@ iy991 yanik
+? Üzerine temizlik asidi dökülen kişiye yardım edecek ilk yardımcı önce neyi sağlamalıdır?
++ Maddenin kendisine bulaşmamasını
+- Asidin sirke dökülerek giderilmesini
+- Bulaşan yerin kuru bezle ovulmasını
+- Asidin deride kuruyup kalmasını
+! İlk yardımcı eldiven gibi bir koruyucu kullanmalıdır. Kendisi de yaralanırsa yardım edemez.
+
+@ iy992 yanik
+? Sağ gözüne kimyasal madde sıçrayan kişinin gözü yıkanırken başı nasıl tutulmalıdır?
++ Sağ göz altta kalacak şekilde yana eğik
+- Sol göz altta kalacak şekilde yana eğik
+- Çene göğse değecek şekilde öne eğik
+- İki göz de yukarı bakacak şekilde geriye eğik
+! Etkilenen göz altta kalırsa kirli su sağlam göze akmaz. Yıkama göz pınarından dışa doğru yapılır.
+
+@ iy993 yanik
+? Vücut sıcaklığının 35 °C'nin altına düşmesine ne ad verilir?
++ Hipotermi
+- Sıcak çarpması
+- Yüksek ateş
+- Bölgesel donma
+! Hipotermide bütün vücut soğur ve yaşamsal işlevler yavaşlar. Bölgesel donmada ise belirli bir doku zarar görür.
+
+@ iy994 yanik
+? Soğukta donmadan en çok etkilenen vücut bölgeleri hangileridir?
++ El, ayak parmakları, kulak ve burun
+- Karın, bel ve göğsün ön yüzü
+- Uyluk, kalça ve sırtın alt bölümü
+- Koltuk altı, kasık ve ense
+! Uç bölgeler kalpten uzaktır ve soğukta damarları büzülür. Bu nedenle ilk olarak onlar donar.
+
+@ iy995 yanik
+? Ayak parmakları donmuş kişinin yürütülmesi neden sakıncalıdır?
++ Donmuş dokudaki hasarı artırır
+- Kişinin susamasına neden olur
+- Donan yerin hızla ısınmasını sağlar
+- Ağrı duyusunu kalıcı olarak yok eder
+! Donmuş doku kırılgandır, üzerine basmak zararı büyütür. Kişi olanak varsa taşınmalıdır.
+
+@ iy996 yanik
+? Aşağıdakilerden hangisi donmanın ilk belirtilerindendir?
++ Deride solukluk ve karıncalanma
+- Deride siyah ve kalın kabuk
+- İçi kan dolu büyük kabarcık
+- Dokuda sert ve mor lekeler
+! Başlangıçta bölge soğur, solar, uyuşur ve iğnelenir. Kan dolu kabarcık ve siyah kabuk ileri donmayı gösterir.
+
+@ iy997 yanik
+? Donan parmak çözüldükten sonra kan dolu kabarcıklar ve siyah kabuk oluşmuştur. Bu neyi gösterir?
++ Bazı dokuların öldüğünü
+- Dolaşımın tam düzeldiğini
+- Yalnızca üst derinin üşüdüğünü
+- Parmağın yeterince ısıtıldığını
+! Siyah kabuk ölü dokunun işaretidir. Bu ağır donma sağlık kuruluşunda tedavi edilmelidir.
+
+@ iy998 yanik
+? Soğukta kalan kişinin parmakları donmuş ve yumruk biçiminde kapanmıştır. Nasıl davranılmalıdır?
++ El zorlanmadan ısınmaya bırakılmalıdır
+- Parmaklar tek tek çekilip açılmalıdır
+- Avuç içine sıcak bir taş sıkıştırılmalıdır
+- El sert bir yüzeye vurularak gevşetilmelidir
+! Donmuş parmakları zorla açmak dokuyu yırtabilir. Isındıkça parmaklar kendiliğinden gevşer.
+
+@ iy999 yanik
+? Donması çözülen ayak parmakları temiz bezle nasıl sarılmalıdır?
++ Her parmak ayrı ayrı, gevşekçe
+- Bütün parmaklar bir arada, sıkıca
+- Yalnızca topuk, parmaklar açıkta
+- Bilekten başlanıp kan akışı kesilerek
+! Çözülen dokular hassastır ve birbirine yapışabilir. Parmakların ayrı ve gevşek sarılması zararı azaltır.
+
+@ iy1000 yanik
+? Parmakları donan kişinin ellerini ateşe yaklaştırması neden tehlikelidir?
++ Uyuşan deri yandığını hissetmez
+- Isı, donan parmakları yeniden dondurur
+- Duman, donmayı bütün vücuda yayar
+- Ateş, parmaklardaki terlemeyi durdurur
+! Donan bölgede duyu azalır, kişi yanmayı fark etmez. Bu yüzden doğrudan ısı yerine yavaş ısıtma yapılır.
+
+@ iy1001 yanik
+? Vücut sıcaklığı düşen kişi hemen kapalı bir yere taşınamıyor. Rüzgârdan öncelikle hangi bölgesi korunmalıdır?
++ Baş ve boynu
+- Diz ve baldırı
+- El ve bilekleri
+- Ayak ve topuğu
+! Baş ve boyun açık kaldığında ısı kaybı sürer. Bere, atkı ya da battaniyeyle örtülmesi gerekir.
+
+@ iy1002 yanik
+? Hipotermi belirtileri olan, bilinci açık kişiye içecek nasıl verilmelidir?
++ Ilık ve tatlı, yudum yudum
+- Çok sıcak, bir dikişte
+- Soğuk ve gazlı, bol miktarda
+- Koyu kahve, art arda birkaç fincan
+! Ilık ve şekerli içecek enerji verir. Yudum yudum içmek boğulma ve ağız yanması riskini azaltır.
+
+@ iy1003 yanik
+? Üşüyen kişinin ıslak giysilerinin çıkarılması neden önemlidir?
++ Islak kumaş vücut ısısını hızla uzaklaştırır
+- Islak kumaş solunum yollarını doğrudan tıkar
+- Islak kumaş kan basıncını hemen yükseltir
+- Islak kumaş derinin oksijen almasını sağlar
+! Su ısıyı havadan daha iyi iletir. Islak giysiyle kalan kişi battaniye altında bile ısı kaybeder.
+
+@ iy1004 yanik
+? Sıcak yorgunluğundan farklı olarak ağır sıcak çarpmasında deri genellikle nasıldır?
++ Sıcak, kırmızı ve kuru
+- Soğuk, soluk ve ıslak
+- Serin, sarı ve yağlı
+- Ilık, benekli ve çok terli
+! Sıcak yorgunluğunda bol terleme vardır. Sıcak çarpmasında terleme durabilir ve vücut kendini soğutamaz.
+
+@ iy1005 yanik
+? Sıcak çarpmasında soğutma işlemi vücut sıcaklığı kaç dereceye indiğinde durdurulmalıdır?
++ 38 - 39 °C
+- 30 - 31 °C
+- 32 - 33 °C
+- 34 - 35 °C
+! Soğutma daha uzun sürdürülürse sıcaklık fazla düşebilir. Kişi bu düzeyden sonra izlenmeye devam edilir.
+
+@ iy1006 yanik
+? Sıcak çarpmasında vücuttaki temel sorun nedir?
++ Isı düzenleme mekanizmasının bozulması
+- Kan şekerinin gereğinden fazla düşmesi
+- Derinin güneşte yüzeysel olarak yanması
+- Bacak kaslarının spor sonrası yorulması
+! Vücut terleyerek kendini soğutamaz ve sıcaklık tehlikeli biçimde yükselir. Beyin ve diğer organlar zarar görebilir.
+
+@ iy1007 yanik
+? Sıcak çarpması aşağıdaki kişilerden hangisinde daha kolay gelişir?
++ Bebek ve yaşlılarda
+- Yirmili yaştaki sporcularda
+- Gölgede çalışan yetişkinlerde
+- Bol su içen gençlerde
+! Bebek ve yaşlıların vücudu sıcaklık değişimine daha zor uyum sağlar. Sıcakta daha yakından izlenmelidirler.
+
+@ iy1008 yanik
+? Sıcak havada açık alanda çalışacak kişi için en uygun giysi hangisidir?
++ Açık renkli, bol ve ince
+- Koyu renkli, dar ve kalın
+- Naylon, sıkı ve hava geçirmez
+- Yünlü, uzun ve çok katlı
+! Açık renk ısıyı daha az tutar, bol ve ince kumaş terin buharlaşmasını sağlar.
+
+@ iy1009 yanik
+? Sıcak yorgunluğu geçiren, bilinci açık kişi serin yere alındıktan sonra hangi konuma getirilmelidir?
++ Sırtüstü, bacakları hafif yukarıda
+- Yüzüstü, başı ayaklarından aşağıda
+- Ayakta, sırtı bir duvara dayalı
+- Çömelmiş, başı dizlerinin arasında
+! Bacakların hafifçe kaldırılması kanın beyne dönmesine yardım eder. Kişi bu konumda dinlendirilip serinletilir.
+
+@ iy1010 yanik
+? Sıcak çarpması belirtileri olan kişinin bilinci bulanıktır. Çevredekiler önce termometre arıyor. Doğru davranış hangisidir?
++ Ölçümü beklemeden soğutmaya başlamak
+- Termometre bulunana kadar üzerini örtmek
+- Kişiyi güneşte tutup sıcaklığını izlemek
+- Terleyene kadar sıcak içecekler vermek
+! Bilinç değişikliği varsa soğutmada acele edilmelidir. Ölçüm için beklemek beyin hasarı riskini artırır.
+
+@ iy1011 yanik
+? Uzun süre sıcakta kalan kişide sıcak yorgunluğu gelişmesini en çok kolaylaştıran durum hangisidir?
++ Yeterince sıvı almamak
+- Sık aralıklarla gölgede dinlenmek
+- Geniş kenarlı şapka kullanmak
+- Günün serin saatinde çalışmak
+! Terle kaybedilen sıvı yerine konmazsa vücut kendini soğutmakta zorlanır. Diğer davranışlar riski azaltır.
+
+@ iy1012 yanik
+? Giysisi alev alan kişinin üzerinin battaniyeyle örtülmesi alevi nasıl söndürür?
++ Havayla temasını keserek
+- Giysinin rengini koyulaştırarak
+- Yanan kumaşı ıslatıp soğutarak
+- Kişinin terlemesini artırarak
+! Yanma için oksijen gerekir. Örtü alevin havayla ilişkisini kestiği için yangın söner.
+
+@ iy1013 yanik
+? Yanık kolun sıkı bir bandajla sarılması neden sakıncalıdır?
++ Doku şişince dolaşım engellenir
+- Bandaj, yanığın soğumasını hızlandırır
+- Doku, bandaj altında fazla üşür
+- Bandaj, kabarcıkların kurumasını sağlar
+! Yanan bölgede ödem oluşur. Sıkı bandaj hem kan akışını bozar hem de yaraya yapışabilir.
+
+@ iy1014 yanik
+? Sırtı ve bacakları geniş biçimde haşlanan kişide soğutma nasıl yapılmalıdır?
++ Islatılmış temiz bezlerle örtülerek
+- Buz kalıpları doğrudan üzerine konarak
+- Uzun süre soğuk su dolu küvette tutularak
+- Vantilatör önünde kurumaya bırakılarak
+! Geniş yanıkta akan su ya da küvet fazla ısı kaybettirir. Islak temiz bez yanığı soğuturken bu riski azaltır.
+
+@ iy1015 yanik
+? Aynı genişlikte ve derinlikte bir yanık aşağıdakilerden hangisinde daha ağır seyreder?
++ Bir yaşındaki bebekte
+- On sekiz yaşındaki gençte
+- Yirmi beş yaşındaki sporcuda
+- Otuz yaşındaki sağlıklı yetişkinde
+! Bebeklerin derisi ince, sıvı deposu azdır. Aynı yanık onlarda daha çok sıvı ve ısı kaybına yol açar.
+
+@ iy1016 zehir
+? Zehirli maddelerin vücuda en sık giriş yolu hangisidir?
++ Sindirim yolu
+- Göz yolu
+- Deri yolu
+- Kulak yolu
+! Bozuk besinler, fazla alınan ilaçlar ve ev kimyasalları çoğunlukla ağızdan alınır.
+
+@ iy1017 zehir
+? Kapalı atölyede boya ve tiner kullanan işçinin başı dönmüş, midesi bulanmıştır. Zehirli madde öncelikle hangi yolla alınmıştır?
++ Solunum
+- Sindirim
+- Enjeksiyon
+- Kulak
+! Boya ve tiner buharı havaya karışıp solunur. İşçi temiz havaya çıkarılmalı, ortam havalandırılmalıdır.
+
+@ iy1018 zehir
+? Çıplak elle böcek ilacı hazırlayan çiftçide, ilacı yutmadığı ve solumadığı hâlde zehirlenme belirtileri başlamıştır. Bu nasıl açıklanır?
++ İlaç deriden emilmiştir
+- İlaç kemiklerde birikmiştir
+- İlaç eldeki teri kurutmuştur
+- İlaç eldeki kasları yormuştur
+! Bazı tarım ilaçları sağlam deriden de kana geçer. Bu nedenle eldiven ve koruyucu giysi kullanılır.
+
+@ iy1019 zehir
+? Karbonmonoksitten etkilenen kişinin cilt ve dudaklarında kısa süreli hangi renk görülebilir?
++ Kiraz kırmızısı
+- Limon sarısı
+- Açık yeşil
+- Koyu turuncu
+! Karbonmonoksit kana bağlanınca cilt ve dudaklar kiraz kırmızısı görünebilir. Bu görünüm kişinin iyi olduğu anlamına gelmez.
+
+@ iy1020 zehir
+? Sobalı evde yaşayanların baş ağrısı, hâlsizlik ve bulantısı evden çıkınca geçmekte, eve dönünce yinelemektedir. Karbonmonoksit zehirlenmesi bu durumda en kolay hangi hastalıkla karıştırılır?
++ Griple
+- Bel fıtığıyla
+- Göz tansiyonuyla
+- Deri mantarıyla
+! Belirtiler gribe benzediği için zehirlenme gözden kaçabilir. Yakınmaların kapalı ortamda artması önemli bir uyarıdır.
+
+@ iy1021 zehir
+? Karbonmonoksitten etkilenip temiz havaya çıkarılan kişi kendini iyi hissettiğini söylüyor. Ne yapılmalıdır?
++ Yine de sağlık kuruluşuna götürülmelidir
+- Aynı odaya dönüp uyuması sağlanmalıdır
+- Bir fincan kahve verilip eve yollanmalıdır
+- Tempolu koşturularak gazı atması istenmelidir
+! Gaz kandan hemen temizlenmez, belirtiler yeniden ortaya çıkabilir. Kişinin hastanede izlenmesi gerekir.
+
+@ iy1022 zehir
+? Zehirli gaz soluyan kişi temiz havaya çıkarılmıştır, bilinci açıktır ve nefesi daralmaktadır. Hangi konum uygundur?
++ Yarı oturur
+- Yüzüstü yatar
+- Baş aşağı yatar
+- Ayakta öne eğik
+! Yarı oturur konumda göğüs kafesi daha rahat genişler. Bilinç kapanırsa derlenme pozisyonuna geçilir.
+
+@ iy1023 zehir
+? Çocuk, bulaşık makinesi deterjanını ağzına almış ve hemen tükürmüştür. Bilinci açıktır. Ağzı için ne yapılmalıdır?
++ Suyla çalkalatılıp tükürtülmelidir
+- Limon suyuyla ovularak silinmelidir
+- Ekmek çiğnetilip yutturulmalıdır
+- Kuru bezle sıkıca kapatılmalıdır
+! Ağızda kalan yakıcı madde çalkalanarak uzaklaştırılır, su yutturulmaz. Ardından 114 veya 112 aranır.
+
+@ iy1024 zehir
+? Yakıcı madde içen kişinin kusturulması neden zararlıdır?
++ Yemek borusu ikinci kez yanar
+- Mide, maddeyi daha hızlı sindirir
+- Madde, midede zararsız hâle gelir
+- Kan basıncı düşerek uyku bastırır
+! Madde yukarı çıkarken yemek borusunu ve ağzı yeniden yakar. Soluk yoluna kaçma tehlikesi de vardır.
+
+@ iy1025 zehir
+? Benzin ya da gaz yağı yutan kişi kusturulursa en önemli tehlike hangisidir?
++ Yakıtın akciğerlere kaçması
+- Yakıtın midede donup kalması
+- Yakıtın mide asidini azaltması
+- Yakıtın böbrekleri çok çalıştırması
+! Akaryakıt ürünleri kolayca soluk yoluna kaçar ve ağır akciğer hasarı yapar. Bu yüzden kişi kusturulmaz.
+
+@ iy1026 zehir
+? Zehirlenme için 114 arandığında hangi bilgi öncelikle verilmelidir?
++ Maddenin adı, miktarı ve alındığı saat
+- Maddenin satın alındığı yer ve fiyatı
+- Kişinin mesleği ve öğrenim durumu
+- Kişinin geçirdiği çocukluk hastalıkları
+! Madde, miktar ve zaman bilgisi tehlikenin büyüklüğünü anlamaya yarar. Ambalaj varsa görevliye okunmalıdır.
+
+@ iy1027 zehir
+? Gece yarısı zehirlenme kuşkusu olan bir kişi Ulusal Zehir Danışma Merkezini aramak istiyor. Hangisi doğrudur?
++ Merkez günün her saati hizmet verir
+- Merkez yalnızca mesai saatlerinde çalışır
+- Merkez yalnızca hekimlerin aramasını kabul eder
+- Merkez yalnızca mantar zehirlenmesine bakar
+! Ulusal Zehir Danışma Merkezi (114), her tür zehirlenmede halka ve sağlık çalışanlarına 24 saat hizmet verir.
+
+@ iy1028 zehir
+? Kırdan toplanan mantara batırılan gümüş kaşık kararmadığı için mantarın zehirsiz olduğu söyleniyor. Doğru yaklaşım hangisidir?
++ Bu yönteme güvenmeyip mantarı yememek
+- Mantarı tuzlu suda bekletip yemek
+- Mantarı iyice kaynatıp yemek
+- Önce az miktarda tadına bakmak
+! Ev yöntemleri zehirli mantarı ayırt edemez, pişirmek de zehri güvenilir biçimde yok etmez.
+
+@ iy1029 zehir
+? Aynı mantar yemeğini yiyen dört kişiden biri hastalanmıştır. Diğer üçünün belirtisi yoktur. Ne yapılmalıdır?
++ Onlar da sağlık kuruluşuna başvurmalıdır
+- Belirti çıkana kadar evde beklemelidir
+- Tuzlu su içerek kendilerini kusturmalıdır
+- Kalan yemeği bitirip durumlarını izlemelidir
+! Bazı mantarların belirtileri saatler sonra başlar. Geç başlayan zehirlenmeler karaciğere ağır zarar verebilir.
+
+@ iy1030 zehir
+? Bir depoda birkaç işçinin aynı anda baygın yattığı görülmüştür. İlk yardımcı öncelikle ne düşünmelidir?
++ Ortamda zehirli gaz olabileceğini
+- İşçilerin aynı anda uyuduğunu
+- Her birinin sara hastası olduğunu
+- İşçilerin kalıtsal bir hastalığı olduğunu
+! Birden çok kişi aynı anda etkilenmişse neden ortamda olabilir. Güvenlik sağlanmadan içeri girilmez.
+
+@ iy1031 zehir
+? Yüksek dozda parasetamol içeren ağrı kesici alan kişi ilk saatlerde iyi görünebilir. Sonradan en çok hangi organ zarar görür?
++ Karaciğer
+- Akciğer
+- Dalak
+- Safra kesesi
+! Bu ilaç karaciğerde parçalanır, fazlası karaciğer yetmezliğine yol açabilir. Belirti beklemeden yardım istenmelidir.
+
+@ iy1032 zehir
+? Aşırı alkol alan kişide vücut sıcaklığı ve kan şekeri nasıl değişebilir?
++ İkisi de düşebilir
+- İkisi de hiç değişmez
+- Yalnızca vücut sıcaklığı artar
+- Yalnızca kan şekeri yükselir
+! Alkol damarları genişletip ısı kaybettirir, karaciğerin kana şeker vermesini de engeller. Kişinin üzeri örtülüp izlenmelidir.
+
+@ iy1033 zehir
+? Yaylada yerel bal yiyen kişinin bir süre sonra başı dönmüş, nabzı yavaşlamıştır. Sağlık ekibine özellikle ne söylenmelidir?
++ Yenen balın türü ve miktarı
+- Balın kaç gündür açık olduğu
+- Balın hangi kapta saklandığı
+- Balın alındığı dükkânın adresi
+! Orman gülü nektarından yapılan "deli bal" nabzı ve tansiyonu düşürebilir. Yenen miktarı bilmek tedaviye yardım eder.
+
+@ iy1034 zehir
+? Şofbenli banyoya giren kişinin kapıyı içeriden kilitlememesi neden istenir?
++ Bayılırsa yanına hemen ulaşılabilsin diye
+- Banyodaki su daha çabuk ısınsın diye
+- Şofbenin alevi daha parlak yansın diye
+- Banyodaki buhar aynada birikmesin diye
+! Zehirlenme ve havasızlık hızla bilinç kaybı yapar. Kilitli kapı kurtarmayı geciktirir.
+
+@ iy1035 zehir
+? Tüplü şofben ile tüp arasındaki hortum en fazla kaç santimetre olmalıdır?
++ 125
+- 250
+- 350
+- 500
+! Uzun hortumda bükülme, delinme ve gaz kaçağı riski artar. Bu nedenle 125 santimetreyi aşmamalıdır.
+
+@ iy1036 zehir
+? Küçük ve havalandırılmayan banyoda şofben yandıkça ortamdaki hangi gaz hızla azalır?
++ Oksijen
+- Azot
+- Karbondioksit
+- Karbonmonoksit
+! Yanma oksijeni tüketir. Hava girişi yoksa kişi bayılıp boğulabilir.
+
+@ iy1037 zehir
+? Deriye yapışan kene cımbızla nereden tutulup çekilmelidir?
++ Deriye en yakın yerinden
+- Şişkin gövdesinin ortasından
+- Arka bacaklarının ucundan
+- Gövdesinin en üst noktasından
+! Baş kısmına yakın tutulup yukarı çekilirse kene bütün olarak çıkar. Gövdesi sıkılırsa hastalık etkenleri deriye geçebilir.
+
+@ iy1038 zehir
+? Kene ısırığı neden çoğu zaman geç fark edilir?
++ Isırığı ağrı yapmadığı için
+- Yalnızca uyurken ısırdığı için
+- Deride hiç iz bırakmadığı için
+- Isırdıktan hemen sonra ayrıldığı için
+! Isırık ağrısızdır ve kene deride uzun süre kalabilir. Kırdan dönünce bütün vücut kontrol edilmelidir.
+
+@ iy1039 zehir
+? Ülkemizde kene ısırığıyla bulaşabilen, ateş ve kanamayla seyreden hastalık hangisidir?
++ Kırım-Kongo kanamalı ateşi
+- Akdeniz anemisi
+- Şeker hastalığı
+- Romatizmal ateş
+! Bu hastalığın virüsünü bazı keneler taşır. Kene çıkarılsa bile sağlık kuruluşuna başvurulmalıdır.
+
+@ iy1040 zehir
+? Vücuda yapışan kenenin bekletilmeden çıkarılması neden önemlidir?
++ Kaldıkça hastalık bulaşma riski arttığı için
+- Kaldıkça derinin rengi açıldığı için
+- Kaldıkça kene kendiliğinden küçüldüğü için
+- Kaldıkça ısırık yeri yağ bağladığı için
+! Kene ne kadar uzun süre kan emerse etkenlerin geçme olasılığı o kadar artar.
+
+@ iy1041 zehir
+? Arı soktuktan sonra deride iğnesi görülmektedir. İğne en uygun nasıl çıkarılır?
++ Düz kenarlı bir kartla sıyrılarak
+- Diş ile ısırılıp çekilerek
+- Çevresi jiletle derince kesilerek
+- Üzerine bastırılıp ovularak
+! Kart kenarıyla hızla sıyırmak iğneyi çıkarır. Bastırmak ve kesmek zehrin yayılmasına ya da yaralanmaya yol açabilir.
+
+@ iy1042 zehir
+? Meyve suyu içerken ağzının içinden arı sokan kişi için neden hemen 112 aranır?
++ Şişlik soluk yolunu kapatabilir
+- Ağız içi yarası diş çürütebilir
+- Zehir sesi kalıcı olarak kısabilir
+- Zehir mide duvarını delebilir
+! Dil ve boğazdaki şişlik kısa sürede solumayı engelleyebilir. Kişide alerji olmasa bile bu tehlike vardır.
+
+@ iy1043 zehir
+? Seyir hâlindeyken aracın içine arı giren sürücü ne yapmalıdır?
++ Uygun yerde durup camları açmalıdır
+- Hızını artırıp rüzgârla çıkarmalıdır
+- Direksiyonu bırakıp arıyı kovalamalıdır
+- Camları kapatıp böcek ilacı sıkmalıdır
+! Arıyla uğraşmak dikkati yoldan uzaklaştırır. Önce güvenli biçimde durulur, sonra arının çıkması sağlanır.
+
+@ iy1044 zehir
+? Bacağından yılan ısıran kişiye aşağıdakilerden hangisi yapılmamalıdır?
++ Isırık yerine buz konması
+- Ayakkabısının çıkarılması
+- Uzanıp kıpırdamamasının istenmesi
+- Isırık yerinin temiz bezle örtülmesi
+! Yılan ısırığında soğuk uygulama dokuya ek zarar verebilir. Bu yönüyle arı ve akrep sokmasından ayrılır.
+
+@ iy1045 zehir
+? Yılan ısıran kola turnike bağlanması neden önerilmez?
++ Kolun kansız kalıp zarar görmesine yol açar
+- Yılanın zehrini tümüyle etkisiz hâle getirir
+- Kişinin vücut sıcaklığını hızla yükseltir
+- Isırık izinin görünmesini kolaylaştırır
+! Turnike kan akışını keser, zehrin yoğunlaştığı dokuda ölüm riskini artırır. Dolaşımı engellemeyen bandaj yeterlidir.
+
+@ iy1046 zehir
+? Isıran yılanın zehirli olup olmadığı bilinmiyor. İlk yardımcı nasıl davranmalıdır?
++ Zehirliymiş gibi kabul edip 112'yi aramalıdır
+- Bir gün bekleyip şişliğe göre karar vermelidir
+- Isırık izi küçükse zehirsiz saymalıdır
+- Kişi konuşabiliyorsa evine yollamalıdır
+! Belirtiler gecikebilir. Bu nedenle bütün yılan ısırıkları zehirli sayılarak hareket edilir.
+
+@ iy1047 zehir
+? Isıran yılanı hastaneye götürmek için yakalamaya çalışmak neden yanlıştır?
++ Yeni bir ısırığa yol açabilir
+- Yılanın görülmesi tedaviyi engeller
+- Yılana dokunmak ısırığı kanatır
+- Yılan kaçarsa ısırık derinleşir
+! Yılan yeniden ısırabilir ve yardım gecikir. Güvenli uzaklıktan görünüşünü aklında tutmak yeterlidir.
+
+@ iy1048 zehir
+? Örümcek ısırığından sonra bölge yıkanıp soğuk uygulanmıştır. Hangi durumda gecikmeden sağlık kuruluşuna gidilir?
++ Ağrı artıp uyuşma başlarsa
+- Kızarıklık giderek küçülürse
+- Kaşıntı kısa sürede geçerse
+- Isırık yeri zor fark edilirse
+! Artan ağrı ve uyuşma zehrin etkisinin sürdüğünü düşündürür. Solunum güçlüğü gibi genel belirtilerde 112 aranır.
+
+@ iy1049 zehir
+? Denizanası değen kişinin kolunda yanma vardır. Aşağıdakilerden hangisi yapılmamalıdır?
++ Bölgenin ovulması
+- Sudan çıkmasının sağlanması
+- Yapışan parçaların kartla sıyrılması
+- Bölgenin deniz suyuyla yıkanması
+! Ovmak deride kalan yakıcı hücreleri patlatır ve ağrıyı artırır.
+
+@ iy1050 zehir
+? Evde küçük çocuk varsa temizlik maddeleri nerede saklanmalıdır?
++ Kilitli bir dolapta
+- Lavabonun altındaki açık rafta
+- Mutfak masasının üzerinde
+- Yiyeceklerle aynı dolapta
+! Çocuklar renkli şişeleri içecek sanabilir. Kilitli ve yüksek bir dolap teması önler.
+
+@ iy1051 zehir
+? Zehirlenen kişinin kusmuğuna ve giysisine çıplak elle dokunmak neden tehlikelidir?
++ Zehir yardım eden kişiye de bulaşabilir
+- Zehirlenen kişinin soluk yolu tıkanabilir
+- Kusmuk kuruyunca zehir çoğalabilir
+- Kişinin belirtileri tümüyle silinebilir
+! Zehir vücut salgılarında ve giyside bulunabilir. İlk yardımcı eldiven kullanmalıdır.
+
+@ iy1052 zehir
+? Çocuğa ilaç içirirken ilacın "şeker" diye tanıtılması neden sakıncalıdır?
++ Çocuk ilacı kendi başına yiyebilir
+- İlacın son kullanma tarihi kısalır
+- İlaç midede şekere dönüşebilir
+- Çocuğun tat alma duyusu kaybolur
+! İlacı şeker sanan çocuk bulduğunda fazla miktarda yutabilir. İlaçlar adıyla tanıtılmalı ve kilitli saklanmalıdır.
+
+@ iy1053 zehir
+? Uzun yolda camları kapalı giden araçtaki herkesin başı ağrımaya başlamış, egzoz kokusu duyulmuştur. Sürücü ne yapmalıdır?
++ Durup herkesi araçtan indirmelidir
+- Kaloriferi en yükseğe getirip sürmelidir
+- Oda kokusu sıkıp yola devam etmelidir
+- Yolcuların uyuyup dinlenmesini istemelidir
+! Birden çok kişide aynı anda başlayan baş ağrısı, içeri egzoz gazı sızdığını düşündürür. Araçtan çıkılıp temiz hava alınmalıdır.
+
+@ iy1054 tasima
+? Yaralıyı kaldırırken ona yakın durmak ilk yardımcıya ne sağlar?
++ Beline binen yük azalır
+- Yaralının ağırlığı azalır
+- Yaralının nabzı yavaşlar
+- Kol kasları daha çok yorulur
+! Yük gövdeden uzaklaştıkça bele binen kuvvet artar. Yakın durmak ilk yardımcıyı sakatlanmaktan korur.
+
+@ iy1055 tasima
+? Yaralı taşırken adımlar nasıl olmalıdır?
++ Omuzdan geniş olmayan, yavaş ve düzgün
+- Olabildiğince geniş, hızlı ve sert
+- Parmak ucunda, sık ve sıçrayarak
+- Bir ayağı sürüyerek, uzun ve düzensiz
+! Küçük ve düzgün adımlar dengeyi korur, yaralının sarsılmasını azaltır.
+
+@ iy1056 tasima
+? Yerdeki yaralıyı kaldıracak ilk yardımcının ayakları nasıl durmalıdır?
++ Biri diğerinden biraz önde, yere tam basarak
+- İki topuk bitişik, parmak uçları havada
+- İki ayak çapraz, ağırlık tek topukta
+- Bir ayak havada, diğeri parmak ucunda
+! Ayakların önlü arkalı durması destek yüzeyini genişletir. Böylece kalkarken denge korunur.
+
+@ iy1057 tasima
+? Ekip hâlinde kaldırılan yaralıda "hazır, kaldır" komutunu kim vermelidir?
++ Baş ve boynu tutan kişi
+- Ayak bileklerini tutan kişi
+- Sedyeyi iten en genç kişi
+- Çevrede bekleyen bir izleyici
+! Baş ve boyun en çok dikkat gerektiren bölgedir. Hareketi buradaki sorumlu kişi yönetir.
+
+@ iy1058 tasima
+? Yerde sürüklenerek uzaklaştırılacak yaralının altına battaniye konmasının yararı nedir?
++ Sürtünmeye bağlı yaralanmayı azaltır
+- Yaralının bilincini açık tutar
+- Yaralının kanamasını tümüyle durdurur
+- Yaralının ayağa kalkmasını kolaylaştırır
+! Battaniye deriyi yerden korur ve çekmeyi kolaylaştırır.
+
+@ iy1059 tasima
+? Sürükleme yönteminde yaralı, ayak bileklerinin dışında nereden tutulabilir?
++ Koltuk altlarından
+- Dirseklerinden ve başından
+- El parmaklarından
+- Boynundan ve çenesinden
+! Sürükleme ayak bileklerinden ya da koltuk altlarından tutularak yapılır. Boyundan çekmek omurgaya zarar verir.
+
+@ iy1060 tasima
+? Rentek manevrasında aşağıdaki işlemlerden hangisi en sonra yapılır?
++ Yaralının araçtan dışarı çekilmesi
+- Çevrede yangın tehlikesine bakılması
+- Yaralının bilinç ve solunumunun kontrolü
+- Emniyet kemerinin açılması
+! Önce güvenlik, bilinç ve solunum değerlendirilir, sonra ayaklar kontrol edilip kemer açılır. Çekme işlemi bunlardan sonra gelir.
+
+@ iy1061 tasima
+? Kazada sürücü araçta oturmaktadır, bilinci açıktır, düzgün solumaktadır ve boynu ağrımaktadır. Yangın tehlikesi yoktur. Ne yapılmalıdır?
++ Araçta bırakılıp başı sabit tutulmalıdır
+- Hemen Rentek manevrasıyla çıkarılmalıdır
+- Kendi başına inip yürümesi istenmelidir
+- Arka koltuğa geçip uzanması sağlanmalıdır
+! Tehlike yoksa yaralı yerinden oynatılmaz. Rentek manevrası yalnızca yaşamsal bir tehlike varsa uygulanır.
+
+@ iy1062 tasima
+? Kucakta (önde beşik) taşımada ilk yardımcı çocuğu nerelerinden tutar?
++ Dizlerinin altından ve sırtından
+- Ayak bileklerinden ve ensesinden
+- El bileklerinden ve saçından
+- Karnından ve tek bacağından
+! Bir kol dizlerin altından geçer, diğeri sırtı kavrar. Ağırlık iki kola dağılır ve gövde desteklenir.
+
+@ iy1063 tasima
+? Kucakta taşınan bilinci açık çocuktan kollarını ilk yardımcının boynuna dolaması neden istenir?
++ Kendini daha güvende hissetsin diye
+- Nabzı daha kolay sayılabilsin diye
+- Solunumu daha yavaş olsun diye
+- Bacağındaki kırık düzelsin diye
+! Tutunmak çocuğu rahatlatır, dengeyi de artırır. Bu yöntem omurga yaralanması düşünülmeyen hafif kişilerde kullanılır.
+
+@ iy1064 tasima
+? Yan koltuk desteğiyle yürütülen kişinin bir kolu ilk yardımcının boynundadır. İlk yardımcı boştaki koluyla ne yapar?
++ Kişiyi belinden kavrar
+- Kişinin başını geriye çeker
+- Kişinin dizini yukarı kaldırır
+- Kişinin diğer kolunu tutar
+! Belden destek vermek kişinin dengesini korur. Başı dönerse düşmesi bu sayede önlenir.
+
+@ iy1065 tasima
+? Yürüyebilen hafif yaralıya hem bir hem de iki ilk yardımcının uygulayabildiği taşıma yöntemi hangisidir?
++ Omuzdan destek verme
+- Köprü tekniği
+- Kaşık tekniği
+- Omuzda taşıma
+! Yaralı tek yandan ya da iki yandan desteklenerek yürütülebilir. Kaşık üç, köprü dört kişiyle yapılır.
+
+@ iy1066 tasima
+? Sırtta taşıma yöntemine başlarken ilk yardımcı nasıl durmalıdır?
++ Yaralıya sırtını dönüp çömelerek
+- Yaralının yüzüne bakıp eğilerek
+- Yaralının yanında tek ayak üzerinde
+- Yaralının başucunda dizlerini kilitleyerek
+! Yaralı ilk yardımcının sırtına yaslanır, bacakları kavranır. Kalkarken ağırlık dizlere verilir.
+
+@ iy1067 tasima
+? İki elle yapılan altın beşikte ilk yardımcılar boşta kalan ellerini nereye koyar?
++ Birbirlerinin omzuna
+- Yaralının ensesine
+- Kendi bellerine
+- Yaralının ayak tabanına
+! Omuzlara konan kollar yaralının sırtına destek olur ve geriye düşmesini önler.
+
+@ iy1068 tasima
+? Dört elle altın beşik yönteminde ilk yardımcıların elleri doludur. Düşmemek için yaralının ne yapması gerekir?
++ Kollarını ilk yardımcıların omuzlarına dolamalıdır
+- Ellerini göğsünde birleştirip gözünü kapamalıdır
+- Bacaklarını öne doğru sürekli sallamalıdır
+- Gövdesini geriye doğru iyice bırakmalıdır
+! Bu yöntemde sırtı destekleyen kol yoktur. Bu nedenle yalnızca bilinci açık ve tutunabilen kişide kullanılır.
+
+@ iy1069 tasima
+? Kol ve bacaklardan tutarak taşımada (teskereci yöntemi) öndeki ilk yardımcı yaralıyı nereden kavrar?
++ Dizlerinin altından
+- Ayak parmaklarından
+- Dirseklerinin içinden
+- Kemerinin tokasından
+! Öndeki kişi yaralının bacakları arasında sırtı dönük çömelip dizlerin altından tutar. Arkadaki ise koltuk altlarından kavrar.
+
+@ iy1070 tasima
+? Aşağıdaki yöntemlerden hangisi iki ilk yardımcı ile uygulanır?
++ Teskereci yöntemi
+- Köprü tekniği
+- Kaşık tekniği
+- İtfaiyeci yöntemi
+! Teskereci yönteminde biri koltuk altlarından, diğeri dizlerin altından tutar. İtfaiyeci tek, kaşık üç, köprü dört kişiliktir.
+
+@ iy1071 tasima
+? Aşağıdaki kişilerden hangisi sandalye ile taşınmaya uygun değildir?
++ Bilinci kapalı olan
+- Ayak bileğini burkan
+- Hâlsiz olup yürüyemeyen
+- Ayak parmağı ezilen
+! Bilinci kapalı kişi oturur durumda gövdesini tutamaz ve soluk yolu tıkanabilir. Bu yöntem bilinci açık kişiler içindir.
+
+@ iy1072 tasima
+? Sandalyeyle merdivenden indirilecek kişi taşınmadan önce ne yapılmalıdır?
++ Sandalyeye bağlanarak sabitlenmelidir
+- Ayakları basamaklara değecek şekilde sarkıtılmalıdır
+- Sandalyenin arka bacakları sökülmelidir
+- Sandalyede ayağa kalkıp durması istenmelidir
+! Sandalye eğilince kişi öne kayabilir. Geniş bir kumaş ya da kemerle sabitlemek düşmeyi önler.
+
+@ iy1073 tasima
+? Kaşık tekniğinde yaralı kaldırılmadan önce elleri nereye konur?
++ Göğsünün üzerine
+- Sırtının altına
+- Başının arkasına
+- Yanlara, yere değecek şekilde
+! Eller göğüste birleştirilince kollar sarkmaz ve takılmaz. Yaralı bütün olarak daha güvenli kaldırılır.
+
+@ iy1074 tasima
+? Kaşık tekniğinde üç ilk yardımcı yaralıyı yerden kaldırınca önce nereye alır?
++ Kendi dizlerinin üzerine
+- Kendi omuzlarının üzerine
+- Sedyenin altındaki zemine
+- Karşı yandaki duvarın dibine
+! Yaralı önce dizlere alınır, sonra hep birlikte göğse doğru çevrilip ayağa kalkılır. Aşamalı kaldırma yükü ve sarsıntıyı azaltır.
+
+@ iy1075 tasima
+? Omurga yaralanması düşünülen yaralıyı sedyeye almak için üç ilk yardımcının kullandığı yöntem hangisidir?
++ Karşılıklı durarak kaldırma
+- Altın beşik yöntemi
+- Yan koltuk desteği
+- Sırtta taşıma
+! İki kişi göğüs hizasında karşılıklı, üçüncü kişi dizler hizasında yer alır. Yaralı ekseni bozulmadan düz kaldırılır.
+
+@ iy1076 tasima
+? Boyun yaralanması düşünülen, sırtüstü yatan yaralının altına battaniye serilecektir. Hangi teknik uygundur?
++ Kütük yuvarlama
+- Altın beşik
+- Ayaktan sürükleme
+- İtfaiyeci yöntemi
+! Bu teknikte baş, boyun ve gövde tek parça gibi yana çevrilir. Altına malzeme yerleştirilip yaralı yeniden düz yatırılır.
+
+@ iy1077 tasima
+? Yaralının sedyeye geniş bağlarla sabitlenmesinin temel nedeni nedir?
++ Taşıma sırasında düşmesini önlemek
+- Kırık kemiğin kaynamasını sağlamak
+- Kan basıncını sürekli düşük tutmak
+- Yaralının konuşmasına engel olmak
+! Eğimli ya da bozuk yolda yaralı sedyeden kayabilir. Bağlar soluk almayı zorlaştırmayacak biçimde olmalıdır.
+
+@ iy1078 tasima
+? Sedyeyle merdivenden geçilirken aşağıdakilerden hangisi sağlanmalıdır?
++ Sedyenin olabildiğince yatay tutulması
+- Sedyenin dik konuma getirilmesi
+- Sedyenin basamaklarda sürüklenmesi
+- Sedyenin yan çevrilerek geçirilmesi
+! Yatay konum yaralının kaymasını ve sarsılmasını önler. Bunun için alttaki ve üstteki taşıyıcılar tutma yüksekliğini ayarlar.
+
+@ iy1079 tasima
+? İki kişinin taşıdığı sedyede önde yürüyen ilk yardımcının ek görevi nedir?
++ Yoldaki engelleri haber vermek
+- Yaralının yüzünü sürekli izlemek
+- Arkadakinden bağımsız hızlanmak
+- Sedyeyi tek başına yönlendirmek
+! Arkadaki kişi yolu iyi göremez. Çukur, basamak gibi engeller önceden söylenirse sedye sarsılmaz.
+
+@ iy1080 tasima
+? Sedyeyi dört kişi taşırken sol yanda bulunanlar yürümeye hangi ayakla başlar?
++ Sol ayakla
+- Sağ ayakla
+- Öndeki sağ, arkadaki sol ayakla
+- Öndeki sol, arkadaki sağ ayakla
+! Dört kişilik taşımada soldakiler sol, sağdakiler sağ ayakla başlar. İki kişilik taşımada ise öndeki sağ, arkadaki sol ayakla yürür.
+
+@ iy1081 tasima
+? Hangi durumda sedyenin iki yerine dört kişiyle taşınması daha uygundur?
++ Yol uzun ve engelliyse
+- Yaralı küçük bir çocuksa
+- Ambulans hemen yandaysa
+- Yol kısa ve dümdüzse
+! Uzun ve bozuk yolda taşıyıcılar çabuk yorulur. Dört kişi yükü paylaşır, sedye daha dengeli gider.
+
+@ iy1082 tasima
+? Sedye taşıyan iki kişiden daha güçlü olanı genellikle nerede yer almalıdır?
++ Yaralının baş tarafında
+- Yaralının ayak tarafında
+- Sedyenin birkaç adım önünde
+- Sedyenin birkaç adım gerisinde
+! Vücut ağırlığının büyük bölümü baş ve gövde tarafındadır. Bu nedenle güçlü kişi baş kısmında durur.
+
+@ iy1083 tasima
+? Yalnızca bir battaniyeyle geçici sedye yapılırken battaniyenin kenarları neden rulo yapılır?
++ Sağlam tutma yeri oluşsun diye
+- Battaniye daha çabuk ısınsın diye
+- Yaralının başı yüksekte kalsın diye
+- Battaniyenin boyu uzamış olsun diye
+! Kıvrılan kenarlar elden kaymaz ve yükü daha iyi taşır. Bu sedye kısa mesafeler için uygundur.
+
+@ iy1084 tasima
+? Battaniye ve iki sırıkla sedye yapılırken ilk sırık battaniyenin neresine konur?
++ Üçte birlik kısmına
+- Tam dış kenarına
+- Köşegeni boyunca
+- Tam orta çizgisine
+! Battaniye bu sırığın üzerine katlanır, sonra ikinci sırık yerleştirilir. Yaralının ağırlığı katları sıkıştırarak sedyeyi sağlamlaştırır.
+
+@ iy1085 tasima
+? Hazırlanan geçici sedyenin yaralı yatırılmadan önce denenmesi neden gerekir?
++ Ağırlığı taşıyıp taşımadığı anlaşılsın diye
+- Battaniye yaralı gelene kadar ısınsın diye
+- Sedyenin kumaşı biraz esnesin diye
+- Taşıyıcılar adımlarını saymış olsun diye
+! Yaralı üzerindeyken sedyenin açılması ağır yaralanmaya yol açar. Önce sağlam bir kişiyle ya da yükle denenmelidir.
+
+@ iy1086 tasima
+? Dört kişi sedyeyi dar bir geçitten geçirecektir. İlk yardımcılar nasıl konum almalıdır?
++ Sırtlarını sedyenin iç yanına vererek
+- Sedyeyi başlarının üzerine kaldırarak
+- Sedyeyi bırakıp yaralıyı yürüterek
+- Sedyenin altına girip emekleyerek
+! Böyle durmak kapladıkları genişliği azaltır. Sedye yatay kalır ve yaralı duvara çarpmaz.
+
+@ iy1087 tasima
+? Yalnız olan ilk yardımcı, yerdeki iri yapılı kişiyi kaldıramayacağını anlamıştır. Çevrede tehlike yoktur. Hangi davranış doğrudur?
++ Yerinde bırakıp yardım istemek
+- Bütün gücüyle bir kez denemek
+- Kolundan çekip oturtmaya çalışmak
+- Omzuna alıp birkaç adım taşımak
+! İlk yardımcı kendi sağlığını tehlikeye atmamalıdır. Tehlike yoksa yaralı yerinde kalır, yeterli kişi gelince kaldırılır.
+
+@ iy1088 vucut
+? Kanı vücuttan toplayıp kalbe getiren damarlar hangileridir?
++ Toplardamarlar
+- Atardamarlar
+- Kılcal damarlar
+- Koroner atardamarlar
+! Atardamarlar kanı kalpten uzaklaştırır, toplardamarlar ise kalbe geri getirir.
+
+@ iy1089 vucut
+? İnsan kalbi kaç odacıktan oluşur?
++ 4
+- 2
+- 3
+- 6
+! Kalpte iki kulakçık ve iki karıncık bulunur. Kulakçıklar kanı alır, karıncıklar damarlara pompalar.
+
+@ iy1090 vucut
+? Kanın pıhtılaşarak kanamanın durmasını sağlayan kan elemanları hangileridir?
++ Kan pulcukları (trombositler)
+- Alyuvarlar (eritrositler)
+- Akyuvarlar (lökositler)
+- Sinir hücreleri (nöronlar)
+! Damar yaralanınca kan pulcukları o bölgede kümelenip pıhtı oluşturur. Yaraya bastırmak bu olayı kolaylaştırır.
+
+@ iy1091 vucut
+? Vücudu mikroplara karşı savunan kan hücreleri hangileridir?
++ Akyuvarlar
+- Alyuvarlar
+- Kan pulcukları
+- Yağ hücreleri
+! Akyuvarlar mikropları yok eder ve bağışıklıkta görev alır. Enfeksiyonda sayıları artabilir.
+
+@ iy1092 vucut
+? Solunan havadaki oksijenin kana geçtiği yer neresidir?
++ Akciğerlerdeki hava kesecikleri
+- Soluk borusunun iç yüzeyi
+- Yutağın arka duvarı
+- Burun boşluğundaki kıllar
+! Hava keseciklerinin çevresi kılcal damarlarla sarılıdır. Oksijen kana, karbondioksit havaya burada geçer.
+
+@ iy1093 vucut
+? Göğüs ile karın boşluğunu ayıran ve soluk almada temel görevi yapan kas hangisidir?
++ Diyafram
+- Kalp kası
+- Baldır kası
+- Boyun kası
+! Diyafram kasılınca aşağı iner, göğüs boşluğu genişler ve akciğerlere hava dolar.
+
+@ iy1094 vucut
+? Yutma sırasında lokmanın soluk borusuna kaçmasını önleyen yapı hangisidir?
++ Gırtlak kapağı
+- Mide kapısı
+- Kulak zarı
+- Safra kanalı
+! Gırtlak kapağı yutarken soluk yolunu örter. Konuşarak yemek yemek bu korumayı zorlaştırabilir.
+
+@ iy1095 vucut
+? Omurilik hangi yapının içinde korunur?
++ Omurganın içindeki kanalda
+- Kürek kemiklerinin arasındaki kasta
+- Göğüs kemiğinin içindeki boşlukta
+- Kaburgaların altındaki yağ dokusunda
+! Omurilik omurların ortasındaki kanaldan geçer. Bu yüzden omur kırıkları felce yol açabilir.
+
+@ iy1096 vucut
+? Göğüs kafesi öncelikle hangi organları korur?
++ Kalp ve akciğerleri
+- Böbrek ve idrar torbasını
+- İnce ve kalın bağırsakları
+- Beyin ve beyinciği
+! Kaburgalar ve göğüs kemiği kalp ile akciğerlerin çevresini sarar. Göğse gelen sert darbeler bu organları etkileyebilir.
+
+@ iy1097 vucut
+? Vücudun en uzun kemiği hangisidir?
++ Uyluk kemiği
+- Pazı kemiği
+- Kaval kemiği
+- Ön kol kemiği
+! Uyluk kemiği kalça ile diz arasındadır. Çevresinde büyük damarlar olduğu için kırığında ciddi kanama olabilir.
+
+@ iy1098 vucut
+? Sıcak bir ortamda vücudun terlemesi ne işe yarar?
++ Vücut sıcaklığını düşürmeye
+- Kandaki oksijeni artırmaya
+- Kasları daha hızlı büyütmeye
+- Derinin rengini koyulaştırmaya
+! Ter buharlaşırken deriden ısı alır. Terleme bozulursa sıcak çarpması riski artar.
+
+@ iy1099 vucut
+? Çok üşüyen bir kişinin titremesi vücuda nasıl yarar sağlar?
++ Kaslar kasılarak ısı üretir
+- Kan daha hızlı pıhtılaşır
+- Deri daha fazla terler
+- Mide daha çok asit üretir
+! Titreme istemsiz kas kasılmasıdır. Vücut bu yolla düşen sıcaklığını yükseltmeye çalışır.
+
+@ iy1100 vucut
+? Kasları kemiklere bağlayan sağlam yapılara ne ad verilir?
++ Kiriş (tendon)
+- Bronş
+- Kıkırdak
+- Omurilik
+! Kas kasıldığında kiriş kemiği çeker ve hareket oluşur. Kemiği kemiğe bağlayan yapılar ise bağlardır.
+
+@ iy1101 vucut
+? Aşağıdakilerden hangisi kas-iskelet sisteminin görevlerinden biri değildir?
++ Kandaki atık maddeleri süzmek
+- Vücuda biçim vermek
+- İç organları korumak
+- Hareketi sağlamak
+! Kanı süzme işini boşaltım sistemindeki böbrekler yapar. İskelet ve kaslar destek, koruma ve hareket sağlar.
+
+@ iy1102 vucut
+? Eklemlerde kemik uçlarını kaplayıp sürtünmeyi azaltan doku hangisidir?
++ Kıkırdak
+- Kılcal damar
+- Sinir lifi
+- Yağ bezi
+! Kıkırdak kaygan ve esnektir. Kemik uçlarının birbirine sürtünerek aşınmasını önler.
+
+@ iy1103 vucut
+? Safrayı üreten ve birçok zararlı maddeyi etkisizleştiren organ hangisidir?
++ Karaciğer
+- Kalp
+- Dalak
+- İdrar torbası
+! Karaciğer ilaç ve alkol gibi maddeleri parçalar. Zehirlenmelerde bu nedenle kolay zarar görür.
+
+@ iy1104 vucut
+? İdrarın oluşup vücuttan atılmasında doğru sıra hangisidir?
++ Böbrek, idrar kanalı, idrar torbası
+- İdrar torbası, idrar kanalı, böbrek
+- İdrar kanalı, idrar torbası, böbrek
+- İdrar kanalı, böbrek, idrar torbası
+! Kan böbreklerde süzülür. Oluşan idrar kanallarla torbaya iner ve oradan dışarı atılır.
+
+@ iy1105 vucut
+? Burundan alınan hava akciğerlere hangi sırayla ulaşır?
++ Yutak, gırtlak, soluk borusu, bronş
+- Gırtlak, yutak, bronş, soluk borusu
+- Soluk borusu, bronş, yutak, gırtlak
+- Yutak, soluk borusu, gırtlak, bronş
+! Hava yutak ve gırtlaktan geçip soluk borusuna iner. Soluk borusu iki bronşa ayrılarak akciğerlere girer.
+
+@ iy1106 vucut
+? Yutulan bir lokma mideye hangi yapıdan geçerek ulaşır?
++ Yemek borusundan
+- Soluk borusundan
+- İnce bağırsaktan
+- Safra kanalından
+! Lokma yutaktan yemek borusuna geçer ve mideye iner. Soluk borusu yalnızca hava taşır.
+
+@ iy1107 vucut
+? İnme geçiren kişinin sol kolu ve sol bacağı tutmuyor. Beynin hangi bölümü etkilenmiş olabilir?
++ Sağ yarısı
+- Sol yarısı
+- Yalnızca beyincik
+- Yalnızca omurilik soğanı
+! Beynin her yarısı genellikle vücudun karşı yanını yönetir. Sağ yarıdaki hasar sol yanda güç kaybı yapar.
+
+@ iy1108 vucut
+? Beyin hasarlarının çoğu zaman kalıcı olmasının nedeni nedir?
++ Sinir hücrelerinin kendini yenileyememesi
+- Beyinde hiç kan damarı bulunmaması
+- Beynin oksijene gereksinim duymaması
+- Kafatasının yaşla birlikte incelmesi
+! Ölen sinir hücrelerinin yerine yenisi gelmez. Bu nedenle solunum ve dolaşımın hızla sağlanması çok önemlidir.
+
+@ iy1109 vucut
+? Solunum ve kalp atışı gibi istem dışı yaşamsal işlevleri yöneten merkez nerededir?
++ Omurilik soğanında
+- Göz sinirinde
+- Böbrek üstü bezinde
+- Kol sinirlerinde
+! Omurilik soğanı beyin ile omurilik arasındadır. Bu bölgenin zarar görmesi solunumu durdurabilir.
+
+@ iy1110 vucut
+? Koşan kişinin nabzı neden hızlanır?
++ Kasların oksijen gereksinimi arttığı için
+- Damarlardaki kan miktarı azaldığı için
+- Akciğerler çalışmayı durdurduğu için
+- Beyne giden kan tümüyle kesildiği için
+! Çalışan kaslar daha çok oksijen kullanır. Kalp daha hızlı atarak bu gereksinimi karşılar.
+
+@ iy1111 vucut
+? Yaralının nabzı sayılırken neden başparmak kullanılmaz?
++ Kendi nabzı hissedilip yanılmaya yol açar
+- Başparmak yaralının damarını hemen tıkar
+- Başparmak yaralının derisini fazla soğutur
+- Yaralının nabzı başparmakla yavaşlar
+! Başparmakta belirgin bir atardamar vardır. Bu nedenle nabız iki ya da üç parmak ucuyla alınır.
+
+@ iy1112 vucut
+? Nabzı dakikada 72 olan kişide 10 saniyede yaklaşık kaç atım sayılır?
++ 12
+- 6
+- 18
+- 24
+! Bir dakikada altı tane 10 saniye vardır. 72 sayısı 6'ya bölününce 12 bulunur.
+
+@ iy1113 vucut
+? Şah damarından nabız alınırken boynun iki yanına aynı anda bastırmak neden yanlıştır?
++ Beyne giden kanı azaltabilir
+- Yaralının sesini kalınlaştırabilir
+- Nabzın el bileğine kaymasına yol açabilir
+- Boyun omurlarının yerini değiştirebilir
+! Beyni besleyen büyük atardamarlar boynun iki yanından geçer. İkisine birden bastırmak bayılmaya neden olabilir.
+
+@ iy1114 vucut
+? Aşağıdakilerden hangisi nabız alınabilen bölgelerden biri değildir?
++ Dirseğin arkasındaki kemik çıkıntı
+- Bileğin iç yüzü
+- Boynun yan tarafı
+- Ayağın sırtı
+! Nabız, atardamarın yüzeye yakın geçtiği yerlerde hissedilir. Dirseğin arkasında böyle bir atardamar yoktur.
+
+@ iy1115 vucut
+? Organ ve sistem eşleştirmelerinden hangisi yanlıştır?
++ Böbrek - sindirim sistemi
+- Pankreas - sindirim sistemi
+- Omurilik - sinir sistemi
+- Soluk borusu - solunum sistemi
+! Böbrekler kanı süzüp idrar oluşturur ve boşaltım sistemine aittir.
+
+@ iy1116 vucut
+? Aşağıdakilerden hangisi kanın görevlerinden biri değildir?
++ Besinleri midede parçalamak
+- Oksijeni dokulara taşımak
+- Hormonları ilgili organlara ulaştırmak
+- Atık maddeleri dokulardan uzaklaştırmak
+! Besinleri mide ve bağırsaklar parçalar. Kan, sindirilen maddeleri ve oksijeni dokulara taşır.
+
+@ iy1117 vucut
+? Alyuvar, akyuvar ve kan pulcuklarının üretildiği başlıca yer neresidir?
++ Kemik iliği
+- Mide duvarı
+- Akciğer zarı
+- Kalp kapakçıkları
+! Kan hücreleri özellikle yassı kemiklerin ve uzun kemik uçlarının iliğinde yapılır.
+
+@ iy1118 vucut
+? Kanı kalpten çıkarıp bütün vücuda dağıtan en büyük atardamar hangisidir?
++ Aort
+- Şah damarı
+- Kol atardamarı
+- Uyluk atardamarı
+! Aort kalbin sol karıncığından çıkar ve dallanarak vücuda yayılır. Yırtılması çok ağır iç kanamaya yol açar.
+
+@ iy1119 vucut
+? Bilinci açık kişinin solunumu sayılırken bunun ona önceden söylenmemesi neden daha doğrudur?
++ Farkında olmadan solunumunu değiştirebilir
+- Duyduğu anda vücut sıcaklığı düşebilir
+- Bunu bilmesi bilincini kapatabilir
+- Duyduğu anda soluk yolu tıkanabilir
+! Solunum istemli olarak hızlandırılıp yavaşlatılabilir. Kişi fark etmeden sayılırsa sonuç daha doğru olur.
