@@ -26,10 +26,10 @@
 
 @ mt004 motor
 ? Motorda supapların açılıp kapanmasını sağlayan parça hangisidir?
-+ Kam (eksantrik) mili
-- Volan
-- Karter
-- Buji
++ Kam mili (eksantrik)
+- Volan dişlisi
+- Krank mili
+- Yağ karteri
 ! Kam mili hareketini triger kayışı veya zinciriyle krank milinden alır.
 
 @ mt005 motor
@@ -181,7 +181,7 @@ light: hararet
 
 @ mt023 sogutma
 ? Aşağıdakilerden hangisi motorun hararet yapma nedenlerinden biridir?
-+ Fan kayışının kopması ya da fanın çalışmaması
++ Fan kayışının kopması
 - Lastik havasının fazla olması
 - Silecek suyunun bitmesi
 - Farların açık olması
@@ -279,17 +279,17 @@ light: aku
 @ mt035 elektrik
 ? Araçta sigortanın görevi nedir?
 + Kısa devrede elektrik devresini korumak
-- Aküyü şarj etmek
-- Motoru soğutmak
-- Işık şiddetini artırmak
+- Motor çalışırken aküyü şarj etmek
+- Motor suyunun sıcaklığını düşürmek
+- Farların ışık şiddetini artırmak
 ! Fazla akımda sigorta teli eriyerek devreyi keser ve yangını önler.
 
 @ mt036 elektrik
 ? Sinyal lambalarından biri çok hızlı yanıp sönüyorsa neden ne olabilir?
 + Aynı taraftaki ampullerden biri yanmıştır
-- Motor yağı eksilmiştir
-- Akü yeni değiştirilmiştir
-- Hız sınırı aşılmıştır
+- Motor yağı en alt seviyenin altına inmiştir
+- Akü kısa süre önce yenisiyle değiştirilmiştir
+- Araç yolun hız sınırını aşmıştır
 ! Bir ampul yandığında devredeki akım değişir ve sinyal hızlanır.
 
 @ mt037 fren
@@ -319,10 +319,10 @@ light: fren
 
 @ mt040 fren
 ? Uzun ve dik inişlerde frenlerin aşırı ısınmaması için ne yapılmalıdır?
-+ Vites küçültülerek motor freninden yararlanılmalıdır
-- Vites boşa alınmalıdır
-- Kontak kapatılmalıdır
-- El freni sürekli çekili tutulmalıdır
++ Vites küçültülüp motor freni kullanılmalıdır
+- Vites boşa alınıp araç akışına bırakılmalıdır
+- Kontak kapatılıp yalnız frenle inilmelidir
+- El freni iniş boyunca yarım çekili tutulmalıdır
 ! Sürekli frenleme balataları ısıtıp etkisini azaltır. Boş viteste inişte motor freni kaybolur; bütün yük frenlere biner ve tehlike artar.
 
 @ mt041 fren
@@ -556,10 +556,10 @@ light: kemer
 @ mt069 gosterge
 ? Şekildeki uyarı ışığı yandığında ne yapılmalıdır?
 light: lastik
-+ Lastik hava basınçları kontrol edilmelidir
-- Motor yağı değiştirilmelidir
++ Lastiklerin havası kontrol edilmelidir
+- Motorun yağı ve filtresi değiştirilmelidir
 - Aküye saf su eklenmelidir
-- Farlar ayarlanmalıdır
+- Far yüksekliği yeniden ayarlanmalıdır
 ! Bu ışık lastik basıncının düştüğünü bildirir. Düşük basınç, fren mesafesini ve patlama riskini artırır.
 
 @ mt070 gosterge

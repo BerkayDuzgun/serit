@@ -14,6 +14,7 @@ import 'onboarding.dart';
 import 'practice.dart';
 import 'search.dart';
 import 'settings.dart';
+import 'sign_rush.dart';
 import 'tactics.dart';
 import 'topic_tests.dart';
 
@@ -71,16 +72,15 @@ class HomeTab extends StatelessWidget {
   }
 }
 
-/// Dört dersten sınav dağılımına yakın karışık test; az görülen sorular önce gelir.
+/// Karışık test: tekrar zamanı gelen yanlışlar, zayıf ders ve az görülen sorular.
 void _startMixed(BuildContext context, AppStore s, int n, {bool sceneFirst = false}) {
-  final r = Random();
-  final qs = s.bank.buildExam(r, seenCount: s.seenCount)..shuffle(r);
+  final qs = s.mixedPractice(n, Random());
   if (sceneFirst) {
     // İlk soru, tanıtımda görülen kavşaklardan biri olsun.
     final i = qs.indexWhere((q) => q.scene != null);
     if (i > 0) qs.insert(0, qs.removeAt(i));
   }
-  push(context, PracticeScreen(title: 'Karışık alıştırma', questions: qs.take(n).toList()));
+  push(context, PracticeScreen(title: 'Karışık alıştırma', questions: qs));
 }
 
 /// Dersten 20 soruluk alıştırma; az görülen sorular önce gelir.
@@ -143,6 +143,13 @@ class _Shortcuts extends StatelessWidget {
         'Levhalar',
         'Levha ve göstergeler',
         onOpenSigns,
+        null
+      ),
+      (
+        const SignGlyph(Icons.bolt, color: Yol.sari),
+        'Levha turu',
+        s.rushBest == 0 ? 'Bir dakikada kaç levha?' : 'Rekorun ${s.rushBest} doğru',
+        () => push(context, const SignRushScreen()),
         null
       ),
       (
@@ -382,6 +389,10 @@ class _GoalCard extends StatelessWidget {
             child: const Text('15 karışık soru çöz', textAlign: TextAlign.center),
           ),
         ),
+        if (s.dueMistakes.isNotEmpty) ...[
+          const SizedBox(height: 8),
+          Text('Tekrar zamanı gelen yanlışların da araya girer.', style: context.soft),
+        ],
       ]),
     );
   }

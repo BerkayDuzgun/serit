@@ -243,10 +243,10 @@
 
 @ iy031 tyd
 ? Yetişkinde kalp masajı uygulanırken bası noktası neresidir?
-+ Göğüs kemiğinin alt yarısı, göğsün ortası
-- Sol memenin altı
-- Karnın üst bölümü
-- Köprücük kemiğinin altı
++ Göğsün ortası, göğüs kemiğinin alt yarısı
+- Göğsün sol yanı, meme ucunun hemen altı
+- Karnın üst bölümü, göbeğin hemen üstü
+- Göğsün üst ucu, köprücük kemiklerinin arası
 ! Eller göğsün ortasına, göğüs kemiğinin alt yarısına yerleştirilir; dirsekler bükülmez.
 
 @ iy032 tyd
@@ -259,10 +259,10 @@
 
 @ iy033 tyd
 ? Bebeklere suni solunum nasıl yapılır?
-+ Ağız, bebeğin ağız ve burnunu kaplayacak şekilde
-- Yalnızca burnu kapatılarak ağızdan
-- Yalnızca kulağından
-- Baş tamamen öne eğilerek
++ Ağız, bebeğin ağzını ve burnunu birlikte kaplayarak
+- Burun kapatılıp yalnızca ağzından güçlüce üflenerek
+- Baş tamamen öne eğilip ağzına kısa kısa üflenerek
+- Baş iyice geriye bükülüp ciğer dolusu hava verilerek
 ! Bebeğin yüzü küçük olduğundan ilk yardımcı ağzını hem ağız hem burnun üzerine yerleştirir.
 
 @ iy034 tyd
@@ -299,10 +299,10 @@
 
 @ iy038 tikanma
 ? Tam tıkanma yaşayan, bilinci açık yetişkine öncelikle hangi uygulama yapılır?
-+ Sırtına (kürek kemikleri arasına) 5 kez vurulur
-- Su içirilir
-- Sırtüstü yatırılıp beklenir
-- Kalp masajı yapılır
++ Sırtına, kürek kemikleri arasına 5 kez vurulur
+- Boğazı açılsın diye yudum yudum su içirilir
+- Sırtüstü yatırılıp nefesinin açılması beklenir
+- Yere yatırılıp hemen kalp masajına başlanır
 ! Önce 5 kez sırta vurulur, cisim çıkmazsa Heimlich manevrası (5 karın basısı) uygulanır ve dönüşümlü sürdürülür.
 
 @ iy039 tikanma
@@ -323,18 +323,18 @@
 
 @ iy041 tikanma
 ? Aşağıdakilerden hangisi tam tıkanma belirtisidir?
-+ Kişinin konuşamaması ve ellerini boynuna götürmesi
-- Kişinin yüksek sesle bağırması
-- Kişinin güçlü şekilde öksürmesi
-- Kişinin rahat nefes alması
++ Konuşamama ve ellerini boynuna götürme
+- Yüksek sesle bağırma ve yardım isteme
+- Güçlü öksürme ve arada konuşabilme
+- Rahat nefes alma ve yüzde kızarma
 ! Tam tıkanmada kişi nefes alamaz, konuşamaz, rengi morarır ve ellerini boynuna götürür.
 
 @ iy042 tikanma
 ? Bir yaşından küçük bebekte tam tıkanma varsa ne yapılır?
-+ Yüzüstü ön kola yatırılıp 5 kez sırtına vurulur, sonra 5 göğüs basısı yapılır
-- Ayakta Heimlich manevrası uygulanır
-- Ağzına su damlatılır
-- Karnına kuvvetlice bastırılır
++ Sırtına 5 kez vurulur, sonra 5 göğüs basısı yapılır
+- Ayakta tutulup karnına 5 kez güçlüce bası yapılır
+- Ağzına su damlatılır, sonra sırtı ovularak beklenir
+- Baş aşağı tutulup omuzlarından birkaç kez sarsılır
 ! Bebeklerde karın basısı yapılmaz; 5 sırt vuruşu ile 5 göğüs basısı dönüşümlü uygulanır.
 
 @ iy043 kanama
@@ -355,26 +355,26 @@
 
 @ iy045 kanama
 ? Dış kanamalarda ilk olarak ne yapılır?
-+ Kanayan yer üzerine temiz bir bezle baskı uygulanır
-- Hemen turnike uygulanır
-- Yara üzerine tütün basılır
-- Yara sıcak suyla yıkanır
++ Kanayan yere temiz bir bezle baskı yapılır
+- Kanayan yerin üstüne hemen turnike takılır
+- Yaranın üzerine tütün veya kahve basılır
+- Yara, kanama durana kadar sıcak suyla yıkanır
 ! Önce doğrudan baskı uygulanır. Durmazsa ilk bez kaldırılmadan üzerine ikinci bez konur ve basınç artırılır.
 
 @ iy046 kanama
 ? Kanayan yerin üzerine konan bez kanla ıslandığında ne yapılmalıdır?
-+ Bez kaldırılmadan üzerine ikinci bir bez konmalıdır
-- Bez çıkarılıp yıkanmalıdır
-- Baskı bırakılmalıdır
-- Yaraya buz doğrudan konmalıdır
++ Bez kaldırılmadan üzerine ikinci bez konmalıdır
+- Bez çıkarılıp yerine temiz bir bez konmalıdır
+- Baskı bırakılıp kanın pıhtılaşması beklenmelidir
+- Bez çıkarılıp yaraya doğrudan buz konmalıdır
 ! İlk bez kaldırılırsa oluşan pıhtı bozulur ve kanama yeniden başlar.
 
 @ iy047 kanama
 ? Turnike hangi durumda uygulanabilir?
-+ Baskıyla durdurulamayan ağır uzuv kanamasında
-- Her küçük kesikte
-- Burun kanamasında
-- Karın yaralanmalarında
++ Baskıyla durmayan ağır kol, bacak kanamasında
+- Baskıyla yavaşlayan her türlü küçük kesikte
+- On dakikadan uzun süren burun kanamasında
+- Karın veya göğüsteki delici yaralanmalarda
 ! Turnike son çaredir. Doğrudan bası ve basınçlı bandaj yetmediğinde, uzuv kopmasında ya da tek ilk yardımcının çok sayıda yaralıyla ilgilenmesi gerektiğinde uygulanır.
 
 @ iy048 kanama
@@ -395,18 +395,18 @@
 
 @ iy050 kanama
 ? Burun kanamasında hangisi yapılmalıdır?
-+ Kişi oturtulup başı hafif öne eğilir, burun kanatları sıkılır
-- Kişi sırtüstü yatırılır
-- Kişinin başı geriye yaslanır
-- Buruna su çekilir
++ Oturtulup başı öne eğilir, burun kanatları sıkılır
+- Sırtüstü yatırılıp ensesine soğuk bez konur
+- Başı geriye yaslanıp burnuna pamuk tıkanır
+- Ayakta tutulup burnuna bolca soğuk su çektirilir
 ! Baş geriye alınırsa kan genze akar. Burun kanatları kesintisiz sıkılır: eski ders kitaplarında 5, güncel eğitimde 10-15 dakika. Durmazsa sağlık kuruluşuna gidilir.
 
 @ iy051 kanama
 ? Kopan bir parmak nasıl taşınmalıdır?
-+ Temiz, su geçirmez bir torbada; torba da buzlu su içeren ikinci torbaya konarak
-- Doğrudan buzun içine gömülerek
-- Alkol dolu kavanozda
-- Sıcak suya batırılarak
++ Su geçirmez temiz torbada, buzlu su dolu ikinci torba içinde
+- Beze veya torbaya konmadan, doğrudan buza gömülmüş hâlde
+- Mikrop kapmaması için alkol veya kolonya dolu bir kavanozda
+- Canlı kalması için ılık su doldurulmuş ağzı açık bir kapta
 ! Kopan parça yıkanmaz ve buzla doğrudan temas etmez; donma dokuyu bozar. Torbaya yaralının adı yazılır, yaralı ile aynı araçta gönderilir.
 
 @ iy052 kanama
@@ -451,34 +451,34 @@
 
 @ iy057 bilinc
 ? Bilinci kapalı fakat solunumu olan kazazedeye hangi pozisyon verilir?
-+ Koma (yarı yüzükoyun - yan) pozisyonu
++ Koma (yan yatış) pozisyonu
 - Yarı oturuş pozisyonu
-- Şok pozisyonu
-- Yüzüstü düz yatış
+- Şok pozisyonu (ayaklar yukarıda)
+- Yüzüstü düz yatış pozisyonu
 ! Derlenme pozisyonu da denir. Dilin geriye kaçmasını ve kusmuğun soluk yolunu tıkamasını önler.
 
 @ iy058 bilinc
 ? Bayılacağını hisseden bir kişiye ne yapılmalıdır?
-+ Sırtüstü yatırılıp ayakları yükseltilir, sıkan giysileri gevşetilir
-- Ayakta tutulup yürütülür
-- Yüzüne tokat atılır
-- Soğan koklatılıp kahve içirilir
++ Sırtüstü yatırılıp ayakları yükseltilir
+- Kendine gelsin diye ayakta yürütülür
+- Yüzüne hafifçe tokat atılıp konuşturulur
+- Soğan koklatılıp koyu kahve içirilir
 ! Bayılma, beyne giden kan akışının geçici olarak azalmasıdır. Bacakların kaldırılması kanı beyne yönlendirir.
 
 @ iy059 bilinc
 ? Sara (epilepsi) krizi geçiren kişiye aşağıdakilerden hangisi yapılır?
-+ Kendisini yaralamaması için çevresindeki tehlikeli cisimler uzaklaştırılır
-- Çenesi zorla açılır
-- Kol ve bacakları sıkıca tutulup bağlanır
-- Soğan koklatılır
++ Çevresindeki tehlikeli cisimler uzaklaştırılır
+- Dilini ısırmasın diye çenesi zorla açılır
+- Kasılmasın diye kolları ve bacakları tutulur
+- Ayılması için soğan veya kolonya koklatılır
 ! Kriz kendi sürecini tamamlar; kişi bağlanmaz, ağzı zorla açılmaz, başının altına yumuşak malzeme konur.
 
 @ iy060 bilinc
 ? Ateşli havale geçiren bir çocuğa öncelikle ne yapılmalıdır?
-+ Giysileri çıkarılıp oda sıcaklığındaki suyla ıslatılmış havlularla serinletilir
-- Battaniyeyle sıkıca örtülür
-- Buzlu suya sokulur
-- Ağzından ilaç verilir
++ Giysileri çıkarılıp oda sıcaklığında ıslak havluyla serinletilir
+- Terleyip ateşi düşsün diye kalın bir battaniyeyle sıkıca örtülür
+- Ateşi hızla düşsün diye içi buzlu su dolu küvete oturtulur
+- Nöbet sürerken ağzından şurup ve bolca soğuk su verilir
 ! Vücut sıcaklığı kademeli düşürülür; soğuk ya da buzlu su kullanılmaz. Çocuk yan yatırılır, nöbet durdurulmaya çalışılmaz ve 112 aranır.
 
 @ iy061 bilinc
@@ -507,10 +507,10 @@
 
 @ iy064 kirik
 ? Kırık şüphesi olan bir kazazedede hangisi yapılmalıdır?
-+ Bölge, altındaki ve üstündeki eklemleri içine alacak şekilde tespit edilmelidir
-- Kırık kemik yerine oturtulmalıdır
-- Bölgeye masaj yapılmalıdır
-- Kazazede yürütülmelidir
++ Alt ve üst eklemleri de içine alacak şekilde tespit edilmelidir
+- Kemik elle çekilerek eski yerine oturtulmalı, sonra sarılmalıdır
+- Şişlik insin diye bölgeye masaj yapılıp sıcak uygulanmalıdır
+- Kan dolaşsın diye kazazede yavaş yavaş yürütülmelidir
 ! Kırık yerine oturtulmaya çalışılmaz. Tespit, bulunduğu konumda ve komşu eklemleri de hareketsiz tutacak şekilde yapılır.
 
 @ iy065 kirik
@@ -539,10 +539,10 @@
 
 @ iy068 kirik
 ? Uyluk kemiği kırığında tespit nasıl yapılır?
-+ Sert tespit malzemesi koltuk altından ayak bileğine kadar uzatılır
-- Yalnızca diz bandajlanır
-- Bacak karna doğru bükülür
-- Yalnızca ayak bileği sarılır
++ Sert malzeme koltuk altından ayak bileğine kadar uzatılır
+- Diz elastik bandajla sarılır, kalça serbest bırakılır
+- Bacak karna doğru bükülüp gövdeye geniş bir bezle bağlanır
+- Yalnızca ayak bileği sarılır, bacak yastıkla yükseltilir
 ! Uyluk kemiği vücudun en uzun kemiğidir ve kırığında iç kanama olabilir; kalça ve diz eklemi birlikte sabitlenir.
 
 @ iy069 kirik
@@ -556,9 +556,9 @@
 @ iy070 kirik
 ? Omurga yaralanması şüphesi olan kazazedeye nasıl davranılmalıdır?
 + Baş-boyun-gövde ekseni korunup hareket ettirilmemelidir
-- Hemen oturtulmalıdır
-- Ayağa kaldırılıp yürütülmelidir
-- Başı sağa sola çevrilmelidir
+- Rahat nefes alsın diye hemen oturur duruma getirilmelidir
+- Felç olup olmadığını anlamak için ayağa kaldırılmalıdır
+- Boynu tutulmasın diye başı yavaşça sağa sola çevrilmelidir
 ! Omurilik zarar görürse felç oluşabilir. Hayati tehlike yoksa sağlık ekibi beklenir.
 
 @ iy071 kirik
@@ -571,7 +571,7 @@
 
 @ iy072 yara
 ? Delici göğüs yaralanmasında aşağıdakilerden hangisi yapılmamalıdır?
-+ Yaranın dört kenarından hava çıkamayacak biçimde kapatılması
++ Yaranın dört kenarından sıkıca kapatılması
 - Yaralının yarı oturur duruma getirilmesi
 - Kanama varsa temiz bezle bası uygulanması
 - Yaralının solunumunun sürekli izlenmesi
@@ -579,10 +579,10 @@
 
 @ iy073 yara
 ? Delici karın yaralanmasında dışarı çıkan organlar için ne yapılmalıdır?
-+ İçeri sokulmaya çalışılmadan üzeri geniş, temiz ve nemli bezle örtülmelidir
-- Elle içeri itilmelidir
-- Üzerine tentürdiyot sürülmelidir
-- Üzerine kuru pamuk basılmalıdır
++ İçeri itilmeden geniş, temiz ve nemli bezle örtülmelidir
+- Temiz eldivenle yavaşça karın içine geri itilmelidir
+- Mikrop kapmasın diye üzerine tentürdiyot sürülmelidir
+- Üzerine kuru pamuk basılıp sıkı bir bandajla sarılmalıdır
 ! Organlar içeri itilmez. Bilinç açıksa kişi bacakları bükülü olarak sırtüstü yatırılır, ağızdan bir şey verilmez.
 
 @ iy074 yara
@@ -619,18 +619,18 @@
 
 @ iy078 yanik
 ? Isı ile oluşan yanıklarda ilk yapılması gereken nedir?
-+ Yanan bölge, oda sıcaklığındaki akan suyun altında tutulur
-- Diş macunu sürülür
-- Kabarcıklar patlatılır
-- Yoğurt sürülür
++ Yanan yer oda sıcaklığındaki akan suya tutulur
+- Yanan yere ince bir tabaka diş macunu sürülür
+- Oluşan kabarcıklar temiz bir iğneyle patlatılır
+- Yanan yer yoğurt sürülüp temiz bir bezle sarılır
 ! Yanık en az 20 dakika çeşme suyu altında soğutulur. Yağ, salça, diş macunu gibi maddeler enfeksiyona yol açar.
 
 @ iy079 yanik
 ? Giysisi tutuşmuş bir kişi için ne yapılmalıdır?
-+ Koşması engellenip battaniye ile sarılır ya da yerde yuvarlanması sağlanır
-- Hızlı koşması sağlanır
-- Üzerine benzinli bez atılır
-- Rüzgâra karşı tutulur
++ Koşması engellenip battaniyeyle sarılır
+- Alevler sönsün diye hızla koşması sağlanır
+- Yanan giysileri elle çekilerek yırtılıp çıkarılır
+- Rüzgâra karşı tutulup alevin sönmesi beklenir
 ! Koşmak alevleri büyütür. Battaniye veya yuvarlanma, ateşin havayla temasını keser.
 
 @ iy080 yanik
@@ -643,10 +643,10 @@
 
 @ iy081 yanik
 ? Elektrik çarpmasında ilk yapılması gereken nedir?
-+ Kazazedeye dokunmadan elektrik akımı kesilmelidir
-- Kazazede hemen elle çekilmelidir
-- Kazazedenin üzerine su dökülmelidir
-- Kazazedeye su içirilmelidir
++ Kazazedeye dokunmadan akım kesilmelidir
+- Kazazede elle tutulup hemen çekilmelidir
+- Kazazedenin üzerine bolca su dökülmelidir
+- Kazazedeye kendine gelmesi için su içirilmelidir
 ! Akım kesilmeden dokunmak ilk yardımcıyı da çarpar. Akım kesilemiyorsa kuru tahta gibi yalıtkan bir cisim kullanılır.
 
 @ iy082 yanik
@@ -668,9 +668,9 @@
 @ iy084 yanik
 ? Güneş çarpmasında yapılması gereken hangisidir?
 + Serin ve havadar yere alıp giysilerini gevşetmek
-- Kalın battaniyeye sarmak
-- Güneş altında dinlendirmek
-- Sıcak içecek vermek
+- Terlemesi için kalın bir battaniyeye sarmak
+- Güneş altında sırtüstü yatırıp dinlendirmek
+- Şekerli, sıcak içecekler içirip ayakta tutmak
 ! Kişi sırtüstü yatırılıp bacakları kaldırılır, ıslak bezlerle soğutulur; bilinci açıksa ve kusmuyorsa su veya soda verilir. 112 aranır.
 
 @ iy085 zehir
@@ -699,18 +699,18 @@
 
 @ iy088 zehir
 ? Egzoz gazı kapalı bir garajda neden tehlikelidir?
-+ Renksiz ve kokusuz karbonmonoksit zehirlenmesine yol açar
-- Araç boyasını soldurur
-- Lastikleri eritir
-- Akünün boşalmasına neden olur
++ Kokusuz karbonmonoksit gazı zehirlenmeye yol açar
+- Yoğun kurum aracın boyasını kısa sürede soldurur
+- Sıcak gaz lastikleri yumuşatıp patlamasına yol açar
+- Biriken nem akünün hızla boşalmasına neden olur
 ! Karbonmonoksit kandaki oksijenin yerini alır; fark edilmeden bilinç kaybına ve ölüme neden olabilir.
 
 @ iy089 zehir
 ? Arı sokmasında aşağıdakilerden hangisi yapılır?
-+ İğne görünüyorsa çıkarılır, bölgeye soğuk uygulanır
-- Bölge kesilip kanatılır
-- Bölgeye sıcak çamur sürülür
-- Bölge ağızla emilir
++ İğne görünüyorsa çıkarılır, soğuk uygulanır
+- Bölge kesilip zehrin kanla akması sağlanır
+- Bölgeye ılık çamur sürülüp üzeri sarılır
+- Zehir, bölge ağızla emilerek dışarı alınır
 ! Ağız içinden sokulmada buz emdirilir; alerji öyküsü veya nefes darlığı varsa derhâl 112 aranır.
 
 @ iy090 zehir
@@ -723,10 +723,10 @@
 
 @ iy091 tasima
 ? Yaralı taşınırken ilk yardımcı aşağıdakilerden hangisine dikkat etmelidir?
-+ Ağırlığı kaldırırken sırtını değil bacak kaslarını kullanmaya
++ Sırtını değil bacak kaslarını kullanmaya
 - Dizlerini düz tutup belinden eğilmeye
 - Yaralıdan olabildiğince uzak durmaya
-- Ani ve hızlı dönüşler yapmaya
+- Ani dönüşlerle hızlı hareket etmeye
 ! Yaralıya yakın durulur, dizler bükülür, sırt düz tutulur ve baş-boyun-gövde ekseni korunur.
 
 @ iy092 tasima
@@ -740,9 +740,9 @@
 @ iy093 tasima
 ? Kaza yerindeki yaralı hangi durumda araçtan hemen çıkarılmalıdır?
 + Araçta yangın veya patlama tehlikesi varsa
-- Yaralının kolunda çizik varsa
-- Yaralı konuşabiliyorsa
-- Çevrede çok sayıda araç varsa
+- Yaralının kolunda veya yüzünde çizik varsa
+- Yaralı konuşabiliyor ve su istiyorsa
+- Çevrede yardım edecek çok kişi varsa
 ! Hayati tehlike yoksa yaralı hareket ettirilmez; yangın, patlama ve solunum durması istisnadır.
 
 @ iy094 tasima
@@ -764,9 +764,9 @@
 @ iy096 tasima
 ? Bacağında kırık olan ve bilinci açık bir yaralı nasıl taşınmalıdır?
 + Tespit yapıldıktan sonra sedyeyle, sırtüstü
-- Tek başına yürütülerek
-- Sırtta, bacakları sarkıtılarak
-- Koşturularak
+- Kırık bacağına bastırılarak, yavaş adımlarla
+- Sırtta, iki bacağı aşağı sarkıtılarak
+- Kollarından ve bacaklarından tutulup çekilerek
 ! Kırık bölge taşımadan önce hareketsiz hâle getirilir ve yaralı sedyeyle taşınır.
 
 @ iy097 temel
@@ -788,9 +788,9 @@
 @ iy099 yara
 ? Göze batan yabancı cisim için ne yapılır?
 + Dokunulmaz, göz kapatılıp sağlık kuruluşuna gidilir
-- Göz ovuşturulur
-- Cisim cımbızla çıkarılır
-- Göze kolonya damlatılır
+- Cisim çıkana kadar göz kapağı hafifçe ovuşturulur
+- Cisim temiz bir cımbızla yavaşça çekilip çıkarılır
+- Göze kolonya damlatılıp cismin düşmesi beklenir
 ! Batmış veya metal cisimler çıkarılmaz; göz temiz bir bezle kapatılır. Toz gibi cisimlerde göz kırpıştırılır.
 
 @ iy100 degerlendirme
@@ -803,10 +803,10 @@
 
 @ iy101 temel
 ? Kaza yapan bir aracın üzerine kopan elektrik kablosu düşmüştür. İlk yardımcının doğru davranışı hangisidir?
-+ Araçtan uzak durup çevredekileri uzaklaştırmak ve 112'yi aramak
++ Uzak durup çevredekileri uzaklaştırmak ve 112'yi aramak
 - Kabloyu ıslak bir sopayla araçtan kaldırmak
 - Kapıyı hızla açıp yaralıları dışarı çekmek
-- Aracın üzerine bol su dökerek kabloyu soğutmak
+- Aracın üzerine bol su dökerek elektrikli kabloyu soğutmak
 ! Enerji hattındaki yüksek gerilim araca ve çevresine yayılmış olabilir. Akım yetkililerce kesilmeden araca yaklaşılmaz, kabloya hiçbir cisimle dokunulmaz.
 
 @ iy102 temel
@@ -1251,7 +1251,7 @@
 
 @ iy157 yanik
 ? Karda mahsur kalan araçta bulunan kişi titremekte, zor konuşmakta ve uyuklamaktadır. Aşağıdakilerden hangisi uygundur?
-+ Islak giysilerini değiştirip yavaş yavaş ısıtmak
++ Islak giysilerini değiştirip yavaşça ısıtmak
 - Isınması için alkollü içki vermek
 - Kollarını karla kuvvetlice ovmak
 - Sobanın hemen dibine oturtmak

@@ -49,6 +49,13 @@ void main() {
         expect(q.explanation.length, greaterThan(10), reason: q.id);
       }
     });
+    test('doğru şık uzunluğuyla kendini belli etmiyor', () {
+      for (final q in bank.all.where((q) => q.sign == null && q.sub != 'levha')) {
+        final longest = q.options.skip(1).map((o) => o.length).reduce(max);
+        final right = q.options[0].length;
+        expect(right > longest * 1.35 && right - longest > 12, isFalse, reason: '${q.id}: ${q.options[0]}');
+      }
+    });
     test('görsel başvuruları var olan görsellere gidiyor', () {
       final lights = {for (final l in dashLights) l.id};
       final signs = {for (final s in trafficSigns) s.id};
@@ -245,6 +252,30 @@ void main() {
       return AppStore(prefs, bank, clock: () => t);
     }
 
+    test('karışık çalışma: tekrar eden soru yok, zamanı gelen yanlışlar en çok üçte bir', () async {
+      final s = await make();
+      expect(s.mixedPractice(15, Random(1)).map((q) => q.id).toSet().length, 15);
+      for (final q in bank.of(Topic.motor).take(20)) {
+        s.answer(q.id, false);
+      }
+      final due = {for (final q in s.dueMistakes) q.id};
+      for (var i = 0; i < 20; i++) {
+        final l = s.mixedPractice(15, Random(i));
+        expect(l.map((q) => q.id).toSet().length, 15);
+        expect(l.where((q) => due.contains(q.id)).length, 5);
+        // En zayıf dersten, yanlışların dışında da soru gelir.
+        expect(l.where((q) => q.topic == Topic.motor && !due.contains(q.id)).length, greaterThanOrEqualTo(3));
+      }
+    });
+    test('levha turu rekoru yalnızca artar ve kayıttan okunur', () async {
+      final s = await make();
+      expect(s.recordRush(0), isFalse);
+      expect(s.recordRush(12), isTrue);
+      expect(s.recordRush(12), isFalse);
+      expect(s.recordRush(7), isFalse);
+      await s.flush();
+      expect(AppStore(prefs, bank).rushBest, 12);
+    });
     test('yanlış, farklı zamanlarda iki doğruyla listeden çıkar', () async {
       final s = await make();
       final id = bank.all.first.id;
@@ -427,6 +458,7 @@ void main() {
       final q = bank.all.first;
       AppStore.I.answer(q.id, false);
       AppStore.I.toggleFavorite(q.id);
+      AppStore.I.recordRush(9);
       final prefs = await SharedPreferences.getInstance();
       await prefs.setStringList(drivingListKey, ['kimlik']);
       await Haptics.setEnabled(false);
@@ -434,6 +466,7 @@ void main() {
       await fresh({});
       await Haptics.setEnabled(true);
       AppStore.I.recordTest('eski', 10, 10);
+      AppStore.I.recordRush(20);
       expect(AppStore.I.favorites, isEmpty);
       final b = Backup.parse('İşte yedeğim: $text sağlıcakla');
       expect(b.questions, 1);
@@ -441,6 +474,7 @@ void main() {
       expect(AppStore.I.favorites, contains(q.id));
       expect(AppStore.I.stats[q.id]!.seen, 1);
       expect(AppStore.I.testBest, isEmpty);
+      expect(AppStore.I.rushBest, 9);
       expect(Haptics.enabled, isFalse);
       expect((await SharedPreferences.getInstance()).getStringList(drivingListKey), ['kimlik']);
       await Haptics.setEnabled(true);

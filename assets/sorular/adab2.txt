@@ -698,7 +698,7 @@
 
 @ ta288 iletisim
 ? Dönüşünü tamamladığı hâlde sinyali açık kalan araç, diğer sürücüleri nasıl etkiler?
-+ Aracın döneceği yönünde yanlış beklentiye sokar
++ Döneceğini sandırarak yanıltır
 - Aracın arızalı olduğunu bildirir
 - Geçiş hakkını onlara bırakır
 - Daha uzun mesafe bırakmaya zorlar

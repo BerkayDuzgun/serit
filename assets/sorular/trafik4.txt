@@ -3308,9 +3308,9 @@
 @ tr1414 park
 ? Yerleşim yeri içinde, trafik işaretiyle izin verilmedikçe park edilmesi yasaklanan araçlardan biri hangisidir?
 + Lastik tekerlekli traktör
-- Otomobil
-- Motosiklet
-- Kamyonet
+- Elektrikli otomobil
+- Sepetli motosiklet
+- Kapalı kasa kamyonet
 ! Kanun bu yasağı kamyon, otobüs, bunların katarları, lastik tekerlekli traktör ve iş makineleri için koyar. Küçük araçlar genel park kurallarına uyar.
 
 @ tr1415 park
@@ -3371,7 +3371,7 @@
 
 @ tr1422 park
 ? Yokuşta park eden düz vitesli aracın el freni çekildikten sonra vitese takılmasının yararı nedir?
-+ Motorun direnci tekerleklerin dönmesini zorlaştırır
++ Motorun direnci aracı tutmaya yardım eder
 - Motor yağı daha çabuk soğur
 - Akü bekleme sırasında şarj olur
 - Direksiyon kendiliğinden kilitlenir
@@ -3643,7 +3643,7 @@
 
 @ tr1456 tanim
 ? Bir yolun "ana yol" sayılması için hangisi gerekir?
-+ Geçiş önceliğinin işaretlerle belirlenmiş olması
++ Önceliğin işaretlerle belirlenmesi
 - Şerit sayısının en az dört olması
 - Şehirler arasında uzanıyor olması
 - Yüzeyinin asfaltla kaplanmış olması
@@ -4547,7 +4547,7 @@
 
 @ tr1569 kural
 ? Üç yaşından büyük bir çocuk şehirler arası otobüste kendi koltuğunda oturuyor. Koruma bakımından hangisi doğrudur?
-+ Kemer veya çocuk koltuğu kullanması zorunludur
++ Kemer veya çocuk koltuğu zorunludur
 - Yalnız ön sırada kemer takar
 - Kemer zorunluluğundan muaftır
 - Yalnız gece kemer takar

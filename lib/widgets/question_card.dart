@@ -85,7 +85,7 @@ class QuestionCard extends StatelessWidget {
       for (var i = 0; i < 4; i++)
         Padding(
           padding: const EdgeInsets.only(bottom: 10),
-          child: _Option(
+          child: AnswerOption(
             letter: _letters[i],
             text: q.options[order[i]],
             state: _state(order[i]),
@@ -100,11 +100,11 @@ class QuestionCard extends StatelessWidget {
     ]);
   }
 
-  _OptState _state(int original) {
-    if (!reveal) return selected == original ? _OptState.selected : _OptState.idle;
-    if (original == 0) return _OptState.correct;
-    if (selected == original) return _OptState.wrong;
-    return _OptState.idle;
+  AnswerState _state(int original) {
+    if (!reveal) return selected == original ? AnswerState.selected : AnswerState.idle;
+    if (original == 0) return AnswerState.correct;
+    if (selected == original) return AnswerState.wrong;
+    return AnswerState.idle;
   }
 }
 
@@ -146,12 +146,13 @@ class _Explanation extends StatelessWidget {
   }
 }
 
-enum _OptState { idle, selected, correct, wrong }
+enum AnswerState { idle, selected, correct, wrong }
 
-class _Option extends StatelessWidget {
-  const _Option({required this.letter, required this.text, required this.state, required this.dim, this.onTap});
+/// Harfli cevap şıkkı.
+class AnswerOption extends StatelessWidget {
+  const AnswerOption({super.key, required this.letter, required this.text, required this.state, required this.dim, this.onTap});
   final String letter, text;
-  final _OptState state;
+  final AnswerState state;
 
   /// Cevaptan sonra seçilmemiş yanlış şıklar geri planda kalır.
   final bool dim;
@@ -160,18 +161,18 @@ class _Option extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final color = switch (state) {
-      _OptState.idle => null,
-      _OptState.selected => context.c.primary,
-      _OptState.correct => context.good,
-      _OptState.wrong => context.bad,
+      AnswerState.idle => null,
+      AnswerState.selected => context.c.primary,
+      AnswerState.correct => context.good,
+      AnswerState.wrong => context.bad,
     };
     final ink = dim ? context.c.onSurfaceVariant : context.c.onSurface;
     return Semantics(
       button: onTap != null,
-      selected: state == _OptState.selected,
+      selected: state == AnswerState.selected,
       label: switch (state) {
-        _OptState.correct => 'Doğru cevap',
-        _OptState.wrong => 'Seçtiğiniz yanlış cevap',
+        AnswerState.correct => 'Doğru cevap',
+        AnswerState.wrong => 'Seçtiğiniz yanlış cevap',
         _ => null,
       },
       child: Material(
@@ -191,8 +192,8 @@ class _Option extends StatelessWidget {
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
               child: Row(children: [
                 switch (state) {
-                  _OptState.correct => Icon(Icons.check_circle, color: color, size: 32),
-                  _OptState.wrong => Icon(Icons.cancel, color: color, size: 32),
+                  AnswerState.correct => Icon(Icons.check_circle, color: color, size: 32),
+                  AnswerState.wrong => Icon(Icons.cancel, color: color, size: 32),
                   _ => Container(
                       width: 32,
                       height: 32,

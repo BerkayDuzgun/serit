@@ -919,7 +919,7 @@ light: yag
 
 @ mt615 sogutma
 ? Hararet ibresi kırmızıdayken yola devam edilmesi motorda en çok hangi hasara yol açar?
-+ Silindir kapağının eğilmesine ve contanın yanmasına
++ Silindir kapağı contasının yanmasına
 - Yağ filtresinin sıkışıp küçülmesine
 - Hava filtresinin nemlenip donmasına
 - Marş dişlisinin yağlanıp kaymasına

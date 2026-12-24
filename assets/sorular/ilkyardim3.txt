@@ -4108,9 +4108,9 @@
 @ iy1114 vucut
 ? Aşağıdakilerden hangisi nabız alınabilen bölgelerden biri değildir?
 + Dirseğin arkasındaki kemik çıkıntı
-- Bileğin iç yüzü
-- Boynun yan tarafı
-- Ayağın sırtı
+- Bileğin iç yüzü, başparmak tarafı
+- Boynun yan tarafı, gırtlağın yanı
+- Ayağın üst yüzü, sırt kısmı
 ! Nabız, atardamarın yüzeye yakın geçtiği yerlerde hissedilir. Dirseğin arkasında böyle bir atardamar yoktur.
 
 @ iy1115 vucut

@@ -434,7 +434,7 @@
 
 @ tr655 cevre
 ? Ömrünü tamamlamış otomobil lastikleri için hangisi doğrudur?
-+ Toplanmak üzere yetkili satıcı veya servise bırakılmalıdır
++ Yetkili satıcıya veya servise bırakılmalıdır
 - Isınmak amacıyla açık alanda yakılmalıdır
 - Dere kenarına yığılarak set yapılmalıdır
 - Yol kenarındaki boş araziye bırakılmalıdır

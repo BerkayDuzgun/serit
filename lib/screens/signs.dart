@@ -9,6 +9,7 @@ import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/speak_button.dart';
 import 'practice.dart';
+import 'sign_rush.dart';
 import 'study.dart';
 
 class SignsTab extends StatefulWidget {
@@ -85,6 +86,18 @@ class _SignsTabState extends State<SignsTab> {
               if (words.isEmpty && group == null) ...[
                 const SizedBox(height: 12),
                 _SignOfDay(signOfDay(AppStore.I.now())),
+                const SizedBox(height: 12),
+                Panel(
+                  padding: EdgeInsets.zero,
+                  child: ListTile(
+                    contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+                    leading: const Icon(Icons.bolt),
+                    title: Text('Levha turu', style: context.t.titleMedium),
+                    subtitle: const Text('Bir dakikada kaç levha tanırsın?'),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => push(context, const SignRushScreen()),
+                  ),
+                ),
                 const SizedBox(height: 12),
                 Panel(
                   padding: EdgeInsets.zero,

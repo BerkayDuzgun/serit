@@ -15,7 +15,7 @@ Ehliyet teorik sınavına hazırlık uygulaması. Bütün sorular açık, üyeli
 - Sınavla aynı dağılımda denemeler: 50 soru, 45 dakika, geçme notu 70. 30 sabit deneme, her gün yeni bir sınav, her seferinde yeni deneme ve 20 soruluk mini sınav
 - Her soruda açıklama, yanlışları tekrar çözme ve favoriler
 - Geçiş önceliği, sollama, yaya geçidi, park ve daha fazlası için hareketli sorular
-- Levhalar ve gösterge ışıkları için liste, kart ve test
+- Levhalar ve gösterge ışıkları için liste, kart ve test; bir dakikalık levha turu
 - Sınav günü rehberi, sınav taktikleri ve direksiyon sınavı rehberi
 - Levha, ders ve sorularda arama; Türkçe sesli okuma
 - Günlük hedef, rozetler, ilerleme ve geçme tahmini

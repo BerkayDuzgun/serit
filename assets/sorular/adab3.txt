@@ -1131,7 +1131,7 @@
 
 @ ta542 kavram
 ? Sosyal medyada sık sık "Hız yapmayın." yazan kişi, kendisi hız sınırlarına uymuyor. Bu durumu en iyi hangisi anlatır?
-+ Sözü ile davranışı arasında tutarsızlık olduğunu
++ Sözüyle davranışının çeliştiğini
 - Kurallara içten bağlı olduğunu
 - Kendi hatasını eleştirebildiğini
 - Başkalarına iyi örnek olduğunu

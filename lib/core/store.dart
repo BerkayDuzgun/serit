@@ -194,6 +194,9 @@ class AppStore extends ChangeNotifier {
   /// Konu testi kimliği -> en iyi doğru sayısı (10 üzerinden).
   Map<String, int> testBest = {};
 
+  /// Levha turunda bir dakikadaki en çok doğru.
+  int rushBest = 0;
+
   /// Kazanılan rozetlerin adları.
   Set<String> badges = {};
   ActiveExam? activeExam;
@@ -234,6 +237,7 @@ class AppStore extends ChangeNotifier {
         read(() => knownSigns = Set<String>.from(j['known']));
         // Konu testlerinden önceki kayıtlarda bu alan yoktur.
         read(() => testBest = Map<String, int>.from(j['tests'] ?? const {}));
+        read(() => rushBest = j['rush'] ?? 0);
         read(() => badges = Set<String>.from(j['badges'] ?? const []));
         read(() => examDate = date('examDate'));
         read(() => dailyGoal = j['goal']);
@@ -284,6 +288,7 @@ class AppStore extends ChangeNotifier {
           'read': readLessons.toList(),
           'known': knownSigns.toList(),
           'tests': testBest,
+          'rush': rushBest,
           'badges': badges.toList(),
           'examDate': examDate?.millisecondsSinceEpoch,
           'goal': dailyGoal,
@@ -356,6 +361,28 @@ class AppStore extends ChangeNotifier {
     if (score <= (testBest[id] ?? -1)) return;
     testBest[id] = score;
     _changed();
+  }
+
+  /// Levha turu sonucunu kaydeder; yeni rekorsa true döner.
+  bool recordRush(int correct) {
+    if (correct <= rushBest) return false;
+    rushBest = correct;
+    _changed();
+    return true;
+  }
+
+  /// Karışık çalışma: en çok üçte biri tekrar zamanı gelen yanlışlar, beşte biri en zayıf ders,
+  /// kalanı sınav dağılımına yakın az görülmüş sorulardır.
+  List<Question> mixedPractice(int n, Random r) {
+    final out = dueMistakes.take(n ~/ 3).toList();
+    bool fresh(Question q) => !out.contains(q);
+    final weak = weakestTopic;
+    if (weak != null) {
+      out.addAll(QuestionBank.pick(bank.of(weak).where(fresh), n ~/ 5, r, seenCount));
+    }
+    final rest = bank.buildExam(r, seenCount: seenCount)..shuffle(r);
+    out.addAll(rest.where(fresh).take(n - out.length).toList());
+    return out..shuffle(r);
   }
 
   // --- İlerleme ---
@@ -532,6 +559,7 @@ class AppStore extends ChangeNotifier {
     readLessons = {};
     knownSigns = {};
     testBest = {};
+    rushBest = 0;
     badges = {};
     await _prefs.remove(drivingListKey);
     await saveActiveExam(null);

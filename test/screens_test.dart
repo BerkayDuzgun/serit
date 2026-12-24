@@ -18,10 +18,12 @@ import 'package:serit/screens/guide.dart';
 import 'package:serit/screens/practice.dart';
 import 'package:serit/screens/search.dart';
 import 'package:serit/screens/settings.dart';
+import 'package:serit/screens/sign_rush.dart';
 import 'package:serit/screens/study.dart';
 import 'package:serit/screens/tactics.dart';
 import 'package:serit/screens/topic_tests.dart';
 import 'package:serit/theme.dart';
+import 'package:serit/widgets/common.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 final bank = QuestionBank([
@@ -132,6 +134,35 @@ void main() {
     semantics.dispose();
   });
 
+  testWidgets('levha turu: süre bitince rekor saklanır, yanlışlar listeye eklenmez', (t) async {
+    await setUpStore();
+    screen(t, 320, 1400);
+    var time = Duration.zero;
+    await t.pumpWidget(app(SignRushScreen(elapsed: () => time), scale: 1.3));
+    await t.tap(find.text('Başla'));
+    await t.pump();
+    Question shown() =>
+        bank.byId['lv_${t.widget<SignImage>(find.byType(SignImage)).id}']!;
+    await t.tap(find.text(shown().options[0]));
+    await t.pump(const Duration(milliseconds: 400));
+    expect(find.text('1 doğru'), findsOneWidget);
+    final second = shown();
+    await t.tap(find.text(second.options[1]));
+    await t.pump(const Duration(milliseconds: 400));
+    // Doğrusu okunabilsin diye yanlışta soru hemen değişmez.
+    expect(shown().id, second.id);
+    await t.pump(const Duration(seconds: 2));
+    expect(shown().id, isNot(second.id));
+    time = const Duration(seconds: 61);
+    await t.pump(const Duration(seconds: 2));
+    expect(find.text('Yeni rekor!'), findsOneWidget);
+    expect(find.text(second.options[0]), findsOneWidget);
+    expect(AppStore.I.rushBest, 1);
+    expect(AppStore.I.stats, isEmpty);
+    expect(t.takeException(), isNull);
+    await close(t);
+  });
+
   // Dar ekran ve 2 kat yazı: taşma olursa Flutter hata verir ve test düşer.
   for (final (w, h, scale) in [(320.0, 568.0, 2.0), (360.0, 640.0, 1.3), (412.0, 892.0, 1.0), (900.0, 420.0, 1.0)]) {
     final size = '${w.toInt()}x${h.toInt()} yazı x$scale';
@@ -186,6 +217,7 @@ void main() {
         ('günün sınavı', const DailyScreen()),
         ('konu testleri', const TopicTestsScreen()),
         for (final t in Topic.values) ('${t.title} testleri', TopicTestsScreen(topic: t)),
+        ('levha turu', const SignRushScreen()),
         ('rehber', const GuideScreen()),
         ('başarılar', const AchievementsScreen()),
         ('arama', const SearchScreen()),

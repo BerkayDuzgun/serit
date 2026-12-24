@@ -66,6 +66,7 @@ abstract class Backup {
       check((s['days'] as Map).values.every((v) => v is int && v >= 0));
       // Eski yedeklerde konu testi sonuçları yoktur.
       check((s['tests'] as Map? ?? const {}).values.every((v) => v is int && v >= 0 && v <= 10));
+      check(((s['rush'] ?? 0) as int) >= 0);
       check((s['badges'] as List? ?? const []).every((v) => v is String));
       check((s['goal'] as int) > 0);
       final scale = s['scale'] as num;
@@ -93,6 +94,7 @@ abstract class Backup {
         e.key: !_local.contains(e.key) && b._state.containsKey(e.key) ? b._state[e.key] : e.value,
       // Eski yedekte bu alanlar yoktur; cihazdaki sonuçlar yedeğinkilerle karışmasın.
       'tests': b._state['tests'] ?? const <String, int>{},
+      'rush': b._state['rush'] ?? 0,
       'badges': b._state['badges'] ?? const <String>[],
     });
     // AppStore okuyamadığı kaydı 'state_bozuk' anahtarına kopyalar; sınama için boşaltılıp geri konur.
