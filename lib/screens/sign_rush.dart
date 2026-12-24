@@ -222,7 +222,7 @@ class _SignRushScreenState extends State<SignRushScreen> with WidgetsBindingObse
                 Text('$correct levha tanıdın',
                     style: context.t.displaySmall!.copyWith(fontSize: 34, color: Yol.cizgi)),
                 const SizedBox(height: 10),
-                Text(record ? 'Yeni rekor!' : 'Rekorun ${AppStore.I.rushBest} doğru.',
+                Text(record ? 'Yeni rekor!' : AppStore.I.rushBest == 0 ? 'Yeniden dene, levhalara çabuk alışırsın.' : 'Rekorun ${AppStore.I.rushBest} doğru.',
                     style: context.t.bodyLarge!.copyWith(color: record ? Yol.sari : Yol.cizgiSoluk)),
               ]),
               const SizedBox(height: 16),

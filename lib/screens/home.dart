@@ -157,7 +157,7 @@ class _Shortcuts extends StatelessWidget {
         'Yanlışlarım',
         mistakes == 0 ? 'Yanlışların burada toplanır' : '$mistakes soru listede',
         () => startMistakes(context),
-        due == 0 ? null : '$due hazır'
+        due == 0 ? null : '$due'
       ),
       (
         const SignGlyph(Icons.lightbulb_outline, color: Color(0xFF007F66)),
