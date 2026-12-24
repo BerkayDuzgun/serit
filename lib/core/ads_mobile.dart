@@ -11,15 +11,25 @@ const _banner = String.fromEnvironment('ADMOB_BANNER');
 const _interstitial = String.fromEnvironment('ADMOB_INTERSTITIAL');
 const _rewarded = String.fromEnvironment('ADMOB_REWARDED');
 
-String _id(String real, String testAndroid, String testIos) =>
-    real.isNotEmpty && !kDebugMode ? real : (Platform.isIOS ? testIos : testAndroid);
+// Koşullar sabit olduğundan gerçek kimlikle yapılan yayın derlemesinde test kimlikleri pakete girmez.
+const _realBanner = !kDebugMode && _banner != '';
+const _realInterstitial = !kDebugMode && _interstitial != '';
+const _realRewarded = !kDebugMode && _rewarded != '';
 
-String get _bannerId =>
-    _id(_banner, 'ca-app-pub-3940256099942544/6300978111', 'ca-app-pub-3940256099942544/2934735716');
-String get _interstitialId =>
-    _id(_interstitial, 'ca-app-pub-3940256099942544/1033173712', 'ca-app-pub-3940256099942544/4411468910');
-String get _rewardedId =>
-    _id(_rewarded, 'ca-app-pub-3940256099942544/5224354917', 'ca-app-pub-3940256099942544/1712485313');
+String get _bannerId {
+  if (_realBanner) return _banner;
+  return Platform.isIOS ? 'ca-app-pub-3940256099942544/2934735716' : 'ca-app-pub-3940256099942544/6300978111';
+}
+
+String get _interstitialId {
+  if (_realInterstitial) return _interstitial;
+  return Platform.isIOS ? 'ca-app-pub-3940256099942544/4411468910' : 'ca-app-pub-3940256099942544/1033173712';
+}
+
+String get _rewardedId {
+  if (_realRewarded) return _rewarded;
+  return Platform.isIOS ? 'ca-app-pub-3940256099942544/1712485313' : 'ca-app-pub-3940256099942544/5224354917';
+}
 
 bool get supported =>
     (Platform.isAndroid || Platform.isIOS) && !Platform.environment.containsKey('FLUTTER_TEST');
