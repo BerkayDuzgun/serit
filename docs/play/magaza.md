@@ -32,7 +32,7 @@ HAREKETLİ SORULAR
 İlk kim geçer? Sollanır mı, durulur mu? 100'den fazla kavşak, sollama, yaya geçidi, hemzemin geçit ve park sahnesinde doğru davranışı animasyonla izlersin.
 
 LEVHALAR VE GÖSTERGELER
-Trafik levhalarını ve araç gösterge ışıklarını anlamlarıyla incele, kartlarla ezberle, testle dene. Birbirine karışan levhaları yan yana karşılaştır.
+Trafik levhalarını ve araç gösterge ışıklarını anlamlarıyla incele, kartlarla ezberle, testle dene. Birbirine karışan levhaları yan yana karşılaştır. Levha turunda 60 saniyede kaç levha tanıdığını gör.
 
 KONU ANLATIMLARI VE REHBERLER
 Dört dersten 54 kısa anlatım, sınav taktikleri ve ezber kartları, sınav günü yanında bulunması gerekenler, puanlama ve itiraz adımları tek yerde. Direksiyon sınavı için hareketler, hata türleri ve sınav günü listesi de var.
@@ -75,6 +75,7 @@ Hatalı bulduğun soruyu uygulamadaki bayrak düğmesiyle bildirebilirsin.
 
 - Simge: `docs/ikon.png`, 512x512 PNG
 - Özellik görseli: `ozellik-gorseli.png`, 1024x500. Kaynağı `ozellik-gorseli.svg`; Play SVG kabul etmez.
+- Tablet ekran görüntüleri: `docs/ekran/tablet-*.png`, 1215x2160. Hem 7 inç hem 10 inç alanına yüklenir.
 - Telefon ekran görüntüsü: 2 ile 8 arası, PNG veya JPEG, saydamlık yok. Dik görüntüde en az 1080x1920 önerilir; uzun kenar kısa kenarın 2,3 katını geçemez.
 
 Ekran görüntülerinde gerçek ekranları kullan. Reklam, resmî logo, "en iyi" ya da "1 numara" gibi ifadeler ekleme.
