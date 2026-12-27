@@ -58,6 +58,9 @@ Trafik işaretleri (Karayolları Genel Müdürlüğü): https://www.kgm.gov.tr
 Kurallar değişebilir. Sınavdan önce güncel bilgiyi bu adreslerden kontrol et.
 
 Hatalı bulduğun soruyu uygulamadaki bayrak düğmesiyle bildirebilirsin.
+
+İLK YARDIM NOTU
+İlk yardım dersi ve soruları yalnızca sınava hazırlık içindir. Tıbbi tavsiye değildir, ilk yardım eğitiminin yerini tutmaz. Acil durumda 112'yi ara, sağlık soruların için bir sağlık uzmanına danış.
 ```
 
 ## Diğer alanlar
